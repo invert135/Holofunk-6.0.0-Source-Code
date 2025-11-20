@@ -1,0 +1,98 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(week6day, 0)
+SetBGMEvent(dialogue/week6datingsim, 0, 1.5)
+
+CreateSpriteEvent(1, -1920, 0, OnigiriOgayu/Okayu happy)
+CreateSpriteEvent(1, 200, 0, Nene/Confidant)
+CreateSpriteEvent(1, 500, 0, Aloo/BFHitFace)
+
+#define chrOkayu 0
+#define chrNene 1
+#define chrAloe 2
+
+TweenSpriteAlphaEvent(chrOkayu, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrNene, Nene/Confidant,,true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrOkayu, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrOkayu, false, -500, 0, 0, 0.6, OutQuint, false)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, yummy.aloe.start.0, okayu)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, yummy.aloe.start.1, nene)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, yummy.aloe.start.2, aloe)
+
+ChangeSpriteEvent(chrNene, Nene/Huh,,true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, yummy.aloe.start.3, nene)
+
+ChangeSpriteEvent(chrNene, Nene/Hrumph,,true)
+TextEvent(nene, yummy.aloe.start.4, nene)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu base,)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, yummy.aloe.start.5, okayu)
+
+ChangeSpriteEvent(chrAloe, Aloo/NervSweat,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, yummy.aloe.start.6, aloe)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu wink,)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, yummy.aloe.start.7, okayu)
+
+ChangeSpriteEvent(chrAloe, Aloo/Scared,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, yummy.aloe.start.8, aloe)
+
+ChangeSpriteEvent(chrNene, Nene/Smug,, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, yummy.aloe.start.9, nene)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu base,)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, yummy.aloe.start.10, okayu)
+
+ChangeSpriteEvent(chrAloe, Aloo/NervSweat,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, yummy.aloe.start.11, aloe)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu sad,)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, yummy.aloe.start.12, okayu)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu wink,)
+TextEvent(okayu, yummy.aloe.start.13, okayu)
+
+ChangeSpriteEvent(chrNene, Nene/Smug,, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, yummy.aloe.start.14, nene)
+
+ChangeSpriteEvent(chrAloe, Aloo/Scared,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, yummy.aloe.start.15, aloe)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu happy,)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, yummy.aloe.start.16, okayu)
+
+ChangeSpriteEvent(chrNene, Nene/Confidant,,true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, yummy.aloe.start.17, nene)
+
+ChangeSpriteEvent(chrAloe, Aloo/Wince,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, yummy.aloe.start.18, aloe)
+
+ChangeSpriteEvent(chrAloe, Aloo/Determined,)
+TextEvent(aloe, yummy.aloe.start.19, aloe)

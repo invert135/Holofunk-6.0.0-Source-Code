@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c71d369265e6f152a7eb653561d5bc1, type: 3}
+  m_Name: Event 32
+  m_EditorClassIdentifier:
+  Speaker: botan
+  Text: run_and_gun.foob.start.7
+  TextSound: {fileID: 8300000, guid: f09c9fa2e90644443a2e018835fa05d0, type: 3}
+  TextSoundInterval: 2
+  TextSpeed: 0.025
+  SkipInputEvent: 0

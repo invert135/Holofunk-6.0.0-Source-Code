@@ -1,0 +1,80 @@
+#prefab HololivePersonaFubuki
+
+ChangeBackgroundEvent(stage5mall, 0)
+SetBGMEvent(dialogue/p3_palownianmall, 0, 1.5)
+ChangeDialogueBoxSetEvent(1)
+
+CreateSpriteEvent(1, -600, 0, calli5, DripMas Normal0000)
+CreateSpriteEvent(1, 350, 0, mio, mio_frown0000)
+CreateSpriteEvent(1, 650, 0, foob5, foob_neutral0000)
+CreateSpriteEvent(1, -1800, 0, irys, irys)
+CreateSpriteEvent(1, -350, 0, kiara, DripmasLovestruck.png)
+
+CreateOverlayEvent(0,0,p3_week5evening_fubuki)
+
+#define chrCalliope 0
+#define chrMio 1
+#define chrFubuki 2
+#define chrIrys 3
+#define chrKiara 4
+
+TweenSpriteAlphaEvent(chrIrys, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope, fry_fry_party.foob.start.0, calli)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, fry_fry_party.foob.start.1, boyfriend)
+
+ChangeSpriteFocusEvent(chrCalliope)
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Huh0000)
+TextEvent(calliope, fry_fry_party.foob.start.2, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Normal0000)
+TextEvent(calliope, fry_fry_party.foob.start.3, calli)
+
+ChangeSpriteFocusEvent(chrMio)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+TextEvent(mio, fry_fry_party.foob.start.4, gf)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_sad10000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, fry_fry_party.foob.start.5, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Huh0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope, fry_fry_party.foob.start.6, calli)
+
+TweenSpriteEvent(chrIrys, false, -700, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrCalliope, false, -550, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrKiara, false, -250, 0, 0, 0.8, OutQuint, false)
+TweenSpriteAlphaEvent(chrIrys, 1, 0, 0.6, Linear, true)
+ChangeSpriteFocusEvent(chrIrys)
+TextEvent(irys, fry_fry_party.foob.start.7, irys)
+
+TweenSpriteEvent(chrIrys, false, -1800, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrCalliope, false, -650, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrKiara, false, -350, 0, 0, 0.8, OutQuint, false)
+ChangeSpriteEvent(chrKiara, kiara, DripmasWorry.png)
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Grin0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope, fry_fry_party.foob.start.8, calli)
+
+ChangeSpriteFocusEvent(chrFubuki)
+ChangeSpriteEvent(chrFubuki, foob5, foob_deadinside0000)
+TextEvent(fubuki, fry_fry_party.foob.start.9, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Smug0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope, fry_fry_party.foob.start.10, calli)
+
+ChangeSpriteFocusEvent(chrKiara)
+TextEvent(kiara, fry_fry_party.foob.start.11, kiara)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Gun Sadistic0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope, fry_fry_party.foob.start.12, calli)

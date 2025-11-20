@@ -1,0 +1,160 @@
+{
+	"atlas": "AlooChristmas",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": [
+				-5,
+				24
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": [
+				-12,
+				-2
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": [
+				24,
+				-50
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				-11
+			]
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": [
+				-4,
+				24
+			]
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": [
+				-11,
+				9
+			]
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": [
+				21,
+				-27
+			]
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				-3
+			]
+		},
+		{
+			"name": "idle-fard",
+			"prefix": "BF idle fard",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP-fard",
+			"prefix": "BF NOTE UP alt",
+			"frameRate": 24,
+			"offsets": [
+				-5,
+				24
+			]
+		},
+		{
+			"name": "singRIGHT-fard",
+			"prefix": "BF NOTE RIGHT alt",
+			"frameRate": 24,
+			"offsets": [
+				-12,
+				-2
+			]
+		},
+		{
+			"name": "singDOWN-fard",
+			"prefix": "BF NOTE DOWN alt",
+			"frameRate": 24,
+			"offsets": [
+				24,
+				-50
+			]
+		},
+		{
+			"name": "singLEFT-fard",
+			"prefix": "BF NOTE LEFT alt",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				-11
+			]
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": [
+				-10,
+				-2
+			]
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 430
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 369
+	},			
+	"icon": "aloo",
+	"altIcon": "aloo-old",
+	"playerIcon": "aloo-player",
+	"healthColors": [
+		"0xFFEF71B1"
+	],
+	"trailColor": "0xFFEF71B1",
+	"leftFacing": true,
+	"hasLosing": true,
+	"initAnim": "idle",
+	"deathChar": "aloo"
+}

@@ -1,0 +1,105 @@
+{
+	"atlas": "Furbuki",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "FoobIdle",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP",
+			"prefix": "FoobUp",
+			"frameRate": 24,
+			"offsets": {
+				"x": -19,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "FoobRight",
+			"frameRate": 24,
+			"offsets": {
+				"x": -21,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "FoobDown",
+			"frameRate": 24,
+			"offsets": {
+				"x": -5,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "FoobLeft",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "FoobUpMISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -19,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "FoobRightMISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -21,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "FoobDownMISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -5,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "FoobLeftMISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -131,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 840,
+		"y": 150
+	},
+	"icon": "furbuki",
+	"altIcon": "foob_alt",
+	"opponentPos": {
+		"x": 0,
+		"y": 280
+	},
+	"healthColors": [
+		"0xFF37C0FD"
+	],
+	"trailColor": "0xFF5FC8F3",
+	"leftFacing": true,
+	"initAnim": "idle",
+	"deathChar": "foob",
+	"reflectionOffset": 30
+}

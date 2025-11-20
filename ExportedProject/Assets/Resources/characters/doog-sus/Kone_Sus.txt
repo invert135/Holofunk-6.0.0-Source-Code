@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Kone_Sus.png">
+	<!-- Created with Adobe Animate version 21.0.11.42684 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="KoroneDown0000" x="0" y="0" width="543" height="609" pivotX="-56.5" pivotY="-59.25" frameX="0" frameY="-27" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0001" x="575" y="0" width="543" height="595" frameX="0" frameY="-41" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0002" x="1150" y="0" width="545" height="613" frameX="-4" frameY="-24" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0003" x="1727" y="0" width="539" height="634" frameX="-3" frameY="-3" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0004" x="2298" y="0" width="528" height="637" frameX="-4" frameY="0" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0005" x="2858" y="0" width="528" height="637" frameX="-4" frameY="0" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0006" x="3418" y="0" width="530" height="637" frameX="-4" frameY="0" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0007" x="3418" y="0" width="530" height="637" frameX="-4" frameY="0" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0008" x="2858" y="0" width="528" height="637" frameX="-4" frameY="0" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0009" x="2858" y="0" width="528" height="637" frameX="-4" frameY="0" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0010" x="3418" y="0" width="530" height="637" frameX="-4" frameY="0" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneDown0011" x="3418" y="0" width="530" height="637" frameX="-4" frameY="0" frameWidth="549" frameHeight="637"/>
+	<SubTexture name="KoroneIdle0000" x="3980" y="0" width="485" height="711" pivotX="6.55" pivotY="76.4" frameX="-6" frameY="-15" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0001" x="4497" y="0" width="480" height="707" frameX="-5" frameY="-19" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0002" x="5009" y="0" width="465" height="707" frameX="-4" frameY="-19" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0003" x="5506" y="0" width="473" height="700" frameX="-5" frameY="-26" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0004" x="6011" y="0" width="486" height="697" frameX="-6" frameY="-29" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0005" x="6529" y="0" width="487" height="692" frameX="-6" frameY="-34" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0006" x="7048" y="0" width="510" height="680" frameX="0" frameY="-46" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0007" x="7590" y="0" width="523" height="684" frameX="-1" frameY="-42" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0008" x="0" y="743" width="536" height="699" frameX="-5" frameY="-28" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0009" x="568" y="743" width="544" height="714" frameX="-6" frameY="-14" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0010" x="1144" y="743" width="536" height="729" frameX="-5" frameY="0" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0011" x="1712" y="743" width="531" height="722" frameX="-6" frameY="-5" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0012" x="2275" y="743" width="521" height="719" frameX="-6" frameY="-8" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0013" x="2828" y="743" width="519" height="720" frameX="-6" frameY="-7" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneIdle0014" x="3379" y="743" width="510" height="720" frameX="-6" frameY="-7" frameWidth="550" frameHeight="729"/>
+	<SubTexture name="KoroneLeft0000" x="3921" y="743" width="470" height="679" pivotX="-7.7" pivotY="13.75" frameX="-17" frameY="-35" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0001" x="4423" y="743" width="469" height="680" frameX="0" frameY="-34" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0002" x="4924" y="743" width="454" height="710" frameX="-10" frameY="-4" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0003" x="5410" y="743" width="448" height="711" frameX="-48" frameY="-3" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0004" x="5890" y="743" width="446" height="714" frameX="-48" frameY="0" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0005" x="6368" y="743" width="446" height="714" frameX="-48" frameY="0" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0006" x="6846" y="743" width="444" height="714" frameX="-48" frameY="0" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0007" x="6846" y="743" width="444" height="714" frameX="-48" frameY="0" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0008" x="6368" y="743" width="446" height="714" frameX="-48" frameY="0" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0009" x="6368" y="743" width="446" height="714" frameX="-48" frameY="0" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0010" x="6846" y="743" width="444" height="714" frameX="-48" frameY="0" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneLeft0011" x="6846" y="743" width="444" height="714" frameX="-48" frameY="0" frameWidth="496" frameHeight="714"/>
+	<SubTexture name="KoroneRight0000" x="7322" y="743" width="554" height="711" pivotX="-58.75" pivotY="15.75" frameX="-1" frameY="-6" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0001" x="0" y="1504" width="565" height="717" frameX="-2" frameY="0" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0002" x="597" y="1504" width="555" height="713" frameX="-3" frameY="-4" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0003" x="1184" y="1504" width="539" height="712" frameX="0" frameY="-5" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0004" x="1755" y="1504" width="530" height="715" frameX="0" frameY="-2" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0005" x="2317" y="1504" width="530" height="715" frameX="0" frameY="-2" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0006" x="2879" y="1504" width="529" height="715" frameX="0" frameY="-2" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0007" x="2879" y="1504" width="529" height="715" frameX="0" frameY="-2" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0008" x="2317" y="1504" width="530" height="715" frameX="0" frameY="-2" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0009" x="2317" y="1504" width="530" height="715" frameX="0" frameY="-2" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0010" x="2879" y="1504" width="529" height="715" frameX="0" frameY="-2" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneRight0011" x="2879" y="1504" width="529" height="715" frameX="0" frameY="-2" frameWidth="567" frameHeight="717"/>
+	<SubTexture name="KoroneUp0000" x="3440" y="1504" width="480" height="714" pivotX="-56" pivotY="39.75" frameX="-3" frameY="-22" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0001" x="3952" y="1504" width="480" height="732" frameX="-3" frameY="-4" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0002" x="4464" y="1504" width="488" height="736" frameX="-1" frameY="0" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0003" x="4984" y="1504" width="488" height="713" frameX="-1" frameY="-23" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0004" x="5504" y="1504" width="484" height="719" frameX="0" frameY="-17" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0005" x="6020" y="1504" width="484" height="719" frameX="0" frameY="-17" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0006" x="6536" y="1504" width="484" height="719" frameX="0" frameY="-17" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0007" x="6536" y="1504" width="484" height="719" frameX="0" frameY="-17" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0008" x="6020" y="1504" width="484" height="719" frameX="0" frameY="-17" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0009" x="6020" y="1504" width="484" height="719" frameX="0" frameY="-17" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0010" x="6536" y="1504" width="484" height="719" frameX="0" frameY="-17" frameWidth="489" frameHeight="736"/>
+	<SubTexture name="KoroneUp0011" x="6536" y="1504" width="484" height="719" frameX="0" frameY="-17" frameWidth="489" frameHeight="736"/>
+</TextureAtlas>

@@ -1,0 +1,70 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(week6dusk, 0)
+SetBGMEvent(dialogue/wind, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, OnigiriOgayu/Okayu sad)
+CreateSpriteEvent(1, 200, 0, Nene/Smug)
+CreateSpriteEvent(1, 500, 0, Aloo/Neutral)
+
+#define chrOkayu 0
+#define chrNene 1
+#define chrAloe 2
+
+ChangeSpriteEvent(chrNene, Nene/Smug,,true)
+TweenSpriteAlphaEvent(chrOkayu, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrOkayu, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sinner.aloe.start.0, aloe)
+TextEvent(aloe, sinner.aloe.start.1, aloe)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu sad,)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, sinner.aloe.start.2, okayu)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu ruh roh raggy,)
+TextEvent(okayu, sinner.aloe.start.3, okayu)
+
+ChangeSpriteEvent(chrAloe, Aloo/NervSweat,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sinner.aloe.start.4, aloe)
+
+SetBGMEvent(dialogue/week6datingmad, 0, 0.01)
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/angy_okayu pest,)
+ChangeSpriteEvent(chrAloe, Aloo/MoreNervSweat,)
+ChangeSpriteEvent(chrNene, Nene/Ohshit,, true)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, sinner.aloe.start.5, okayu)
+TextEvent(okayu, sinner.aloe.start.6, okayu)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/angy_okayu base,)
+TextEvent(okayu, sinner.aloe.start.7, okayu)
+
+ChangeSpriteEvent(chrNene, Nene/Jojoreference,, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, sinner.aloe.start.8, nene)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sinner.aloe.start.9, aloe)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, sinner.aloe.start.10, nene)
+
+ChangeSpriteEvent(chrAloe, Aloo/Wince,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sinner.aloe.start.11, aloe)
+
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, sinner.aloe.start.12, okayu)
+
+ChangeSpriteEvent(chrAloe, Aloo/MoreNervSweat,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sinner.aloe.start.13, aloe)

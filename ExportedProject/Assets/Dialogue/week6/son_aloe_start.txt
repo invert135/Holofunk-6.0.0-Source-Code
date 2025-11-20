@@ -1,0 +1,106 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(week6day, 0)
+SetBGMEvent(dialogue/week6datingsim, 0, 1.5)
+
+CreateSpriteEvent(1, -1920, 0, Rob/roberuBase)
+CreateSpriteEvent(1, 1920, 0, Nene/VroomVroom)
+CreateSpriteEvent(1, 1920, 0, Aloo/Hm)
+
+#define chrRoberu 0
+#define chrNene 1
+#define chrAloe 2
+
+TweenSpriteAlphaEvent(chrRoberu, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrRoberu, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrRoberu, false, -400, 0, 0, 0.6, OutQuint, false)
+TweenSpriteEvent(chrAloe, false, 500, 0, 0, 0.6, OutQuint, false)
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.aloe.start.0, roberu)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, Aloo/Huh,)
+TextEvent(aloe, son.aloe.start.1, aloe)
+
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.aloe.start.2, roberu)
+
+// Will need a motorcyle drive-in sound later
+ChangeSpriteEvent(chrNene, Nene/VroomVroom,, true)
+ChangeSpriteEvent(chrRoberu, Rob/roberuScared,)
+ChangeSpriteEvent(chrAloe, Aloo/BFHitFace,)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrNene, false, 200, 0, 0, 0.6, OutQuint, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, son.aloe.start.3, nene)
+
+ChangeSpriteEvent(chrAloe, Aloo/What,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, son.aloe.start.4, aloe)
+
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.aloe.start.5, roberu)
+
+ChangeSpriteEvent(chrAloe, Aloo/Scared,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, son.aloe.start.6, aloe)
+
+ChangeSpriteEvent(chrNene, Nene/ConfidantG,, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, son.aloe.start.7, nene)
+
+ChangeSpriteEvent(chrAloe, Aloo/Hm,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, son.aloe.start.8, aloe)
+
+ChangeSpriteEvent(chrNene, Nene/SmugG,, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, son.aloe.start.9, nene)
+
+ChangeSpriteEvent(chrRoberu, Rob/roberuAnnoyed,)
+ChangeSpriteEvent(chrNene, Nene/Neutral,, true)
+TextEvent(nene, son.aloe.start.10, nene)
+
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.aloe.start.11, roberu)
+
+ChangeSpriteEvent(chrNene, Nene/Hrumph,, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, son.aloe.start.12, nene)
+
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.aloe.start.13, roberu)
+TextEvent(roberu, son.aloe.start.14, roberu)
+
+ChangeSpriteEvent(chrNene, Nene/Smug,, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, son.aloe.start.15, nene)
+
+ChangeSpriteEvent(chrAloe, Aloo/What,,)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, son.aloe.start.16, aloe)
+
+ChangeSpriteFocusEvent(chrRoberu)
+ChangeSpriteEvent(chrRoberu, Rob/roberuHuh,)
+TextEvent(roberu, son.aloe.start.17, roberu)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, son.aloe.start.18, nene)
+
+ChangeSpriteEvent(chrRoberu, Rob/roberuBase,)
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.aloe.start.19, roberu)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, Aloo/NervSweat,)
+TextEvent(aloe, son.aloe.start.20, aloe)
+
+ChangeSpriteEvent(chrAloe, Aloo/Determined,)
+TextEvent(aloe, son.aloe.start.21, aloe)

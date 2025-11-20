@@ -1,0 +1,76 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(week6room, 0)
+SetBGMEvent(dialogue/rooshbotanbgm, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, Korone/Menacing)
+CreateSpriteEvent(1, 200, 0, mio, mio_shock0000)
+CreateSpriteEvent(1, 500, 0, foob, foob_frown0000)
+
+#define chrKorone 0
+#define chrMio 1
+#define chrFubuki 2
+
+TweenSpriteAlphaEvent(chrKorone, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.6, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.6, Linear, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.start.0, mio)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, doog.foob.start.1, fubuki)
+
+TweenSpriteEvent(chrMio, false, 0, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrMio, mio, mio_sus0000)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.start.2, mio)
+
+SetBGMEvent(dialogue/rooshbotanbgm, 1.0, 0)
+TweenSpriteAlphaEvent(chrKorone, 1, 0, 0.6, Linear, false)
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, doog.foob.start.3, fubuki)
+
+TweenSpriteEvent(chrMio, false, 200, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.start.4, mio)
+
+ChangeSpriteEvent(chrKorone, Korone/Menacing,)
+ChangeSpriteFocusEvent(chrKorone)
+TextEvent(korone, doog.foob.start.5, korone)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.start.6, mio)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, doog.foob.start.7, fubuki)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_yes10000)
+TextEvent(fubuki, doog.foob.start.8, fubuki)
+
+ChangeSpriteEvent(chrKorone, Korone/MenacingTeeth,)
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000)
+TextEvent(fubuki, doog.foob.start.9, fubuki)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.start.10, mio)
+
+ChangeSpriteEvent(chrKorone, Korone/Neutral,)
+ChangeSpriteFocusEvent(chrKorone)
+TextEvent(korone, doog.foob.start.11, korone)
+
+SetBGMEvent(dialogue/week6angry, 0, 0.01)
+ChangeSpriteEvent(chrKorone, Korone/Chainsaw2,)
+TextEvent(korone, doog.foob.start.12, korone)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, doog.foob.start.13, fubuki)

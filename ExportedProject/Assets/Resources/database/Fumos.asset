@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fbf6b8dcd80325c48237b707bb5f22, type: 3}
+  m_Name: Fumos
+  m_EditorClassIdentifier:
+  Resources:
+    _data:
+    - key: angie
+      value: {fileID: 1433543581603341, guid: 48f357ac8ae9d0a43aea7da9fc411011, type: 2}
+    - key: arvi
+      value: {fileID: 1252175324483971, guid: 82da2553664a0734bb9a0e5434687a37, type: 2}
+    - key: auric
+      value: {fileID: 1988442709930188, guid: a55fb2fbc670c0940bd0513942c57c68, type: 2}
+    - key: auricscary
+      value: {fileID: 1964840931074033, guid: 140c6c12da0812c448b2e4921061ba0c, type: 2}
+    - key: barry
+      value: {fileID: 0}
+    - key: binpuki
+      value: {fileID: 1851232434269974, guid: 1a2f80b48d20fec4fa06c630e5c8c688, type: 2}
+    - key: blueglue
+      value: {fileID: 1478876801199556, guid: 319eb50e7a375534f8b74d2777462fbc, type: 2}
+    - key: chompo
+      value: {fileID: 1175005650217876, guid: 0ea3c9272ecbff047936428e24a968f9, type: 2}
+    - key: cirno
+      value: {fileID: 1447745974987709, guid: 21d8146c4037c964fa839af9cd601c91, type: 2}
+    - key: codexes
+      value: {fileID: 1646661871037863, guid: f4285f5bd61a3a649946b4d16d9014b5, type: 2}
+    - key: dizzy
+      value: {fileID: 1955169273033569, guid: e0aa69887726c3447a715ee0688f9a43, type: 2}
+    - key: grand
+      value: {fileID: 1898300615029866, guid: 2074dfc47c677a945857514a3821f780, type: 2}
+    - key: haruka
+      value: {fileID: 1913158878448738, guid: e9e637a0e707bc34492d0683c5824f37, type: 2}
+    - key: inkami
+      value: {fileID: 1623045521199942, guid: 73b6a23c587a9294e93771b5600880ae, type: 2}
+    - key: jaxx
+      value: {fileID: 1119317993666253, guid: 0a8f9eee7f99eb340b466deb197c04f3, type: 2}
+    - key: jesus
+      value: {fileID: 1957139542533121, guid: 238159d1861bf2647939dfeb506d86aa, type: 2}
+    - key: jo
+      value: {fileID: 1610957623248083, guid: ee1fd2419094e9f41b21f79400c2c486, type: 2}
+    - key: korone
+      value: {fileID: 1241210469425222, guid: ea637243ac7ba3b41bd8f73be89b1b3c, type: 2}
+    - key: lily
+      value: {fileID: 1196085611826378, guid: aba798c421d86b142b799bdbf7cac2a2, type: 2}
+    - key: makyuni
+      value: {fileID: 1878741764327636, guid: d12a7b4154b747845bd364132417bbb9, type: 2}
+    - key: mico
+      value: {fileID: 1777440102436572, guid: 9e784bef1802f38498a7a0d0c5b8e450, type: 2}
+    - key: noswa
+      value: {fileID: 1495707145562169, guid: 947771f6ef6be0b44ad8f78739f99262, type: 2}
+    - key: polka
+      value: {fileID: 1017469881914843, guid: fd41d5cbff85fa14ca4a60124ba9625f, type: 2}
+    - key: seth
+      value: {fileID: 1275031445365809, guid: a0ce74c788b1b8447a12257a708f13b5, type: 2}
+    - key: tressa
+      value: {fileID: 1532014254407140, guid: 74428d52f72a2094ab2fa7d1410d3eef, type: 2}
+    - key: vanilla
+      value: {fileID: 1207580178817838, guid: 254f504c18120514d9adf58c1031654d, type: 2}
+    - key: zarky
+      value: {fileID: 1106973751631660, guid: 06d30e087cd575a409129a315a7e59ef, type: 2}

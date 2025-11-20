@@ -1,0 +1,100 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(rushia_stage, 0)
+SetBGMEvent(dialogue/rooshbotanbgm, 0, 0.5)
+
+CreateSpriteEvent(1, -500, 0, rushia, dark.png, 0)
+CreateSpriteEvent(1, -500, 0, mio, mio_smile0000, 0)
+CreateSpriteEvent(1, 500, 0, foob, foob_neutral0000, 0)
+
+#define chrRushia 0
+#define chrMio 1
+#define chrFubuki 2
+
+TweenSpriteAlphaEvent(chrRushia, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, false)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, killer_scream.foob.start.0, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, killer_scream.foob.start.1, gf)
+
+ChangeSpriteEvent(chrMio, mio, mio_happy0000, false)
+TextEvent(mio, killer_scream.foob.start.2, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_frown0000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, killer_scream.foob.start.3, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, false)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, killer_scream.foob.start.4, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, killer_scream.foob.start.5, boyfriend)
+
+SetBGMEvent(dialogue/wind, 0, 0)
+TweenSpriteEvent(chrMio, false, 200, 0, 0, 0.8, OutQuint, false)
+ChangeSpriteEvent(chrFubuki, foob, foob_blank0000)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+TweenSpriteAlphaEvent(chrRushia, 1, 0, 0.5, Linear, true)
+ChangeSpriteFocusEvent(chrRushia)
+TextEvent(rushia, killer_scream.foob.start.6, rushia)
+
+ChangeSpriteEvent(chrMio, mio, mio_sus0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, killer_scream.foob.start.7, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+ChangeSpriteEvent(chrRushia, rushia, normal.png)
+ChangeSpriteFocusEvent(chrRushia)
+TextEvent(rushia, killer_scream.foob.start.8, rushia)
+
+ChangeSpriteEvent(chrRushia, rushia, question.png)
+TextEvent(rushia, killer_scream.foob.start.9, rushia)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_frown0000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, killer_scream.foob.start.10, boyfriend)
+
+//TODO: a screen shake here would be nice
+ChangeSpriteEvent(chrFubuki, foob, foob_blank0000)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+ChangeSpriteEvent(chrRushia, rushia, angry.png)
+ChangeSpriteFocusEvent(chrRushia)
+VibrateScreenEvent(0.1, 0.075, 0, 4)
+TextEvent(rushia, killer_scream.foob.start.11, rushia)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, killer_scream.foob.start.12, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, killer_scream.foob.start.13, boyfriend)
+
+ChangeSpriteEvent(chrRushia, rushia, question.png)
+ChangeSpriteFocusEvent(chrRushia)
+TextEvent(rushia, killer_scream.foob.start.14, rushia)
+
+ChangeSpriteEvent(chrRushia, rushia, normal.png)
+TextEvent(rushia, killer_scream.foob.start.15, rushia)
+
+ChangeSpriteEvent(chrMio, mio, mio_sus0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, killer_scream.foob.start.16, gf)
+
+ChangeSpriteEvent(chrRushia, rushia, evil.png)
+ChangeSpriteFocusEvent(chrRushia)
+TextEvent(rushia, killer_scream.foob.start.17, rushia)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, killer_scream.foob.start.18, boyfriend)

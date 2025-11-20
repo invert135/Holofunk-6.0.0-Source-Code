@@ -1,0 +1,244 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1839759706352838
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4591586515057361}
+  - component: {fileID: 212767384556650262}
+  - component: {fileID: 95029177441317645}
+  - component: {fileID: 114435974619149392}
+  m_Layer: 0
+  m_Name: prefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4591586515057361
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1839759706352838}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!212 &212767384556650262
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1839759706352838}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: ef05cd3740a939643a7581e58da3965d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -432952393
+  m_SortingLayer: 1
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 21300000, guid: d203e1b850c61014daa9d57267a2b717, type: 2}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 6.99, y: 6.78}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &95029177441317645
+Animator:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1839759706352838}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8b98aed87ab2adb43bbf9867575cbec7, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorControllerStateOnDisable: 0
+--- !u!114 &114435974619149392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1839759706352838}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69961dbbdcf3331bcd9c6f5555b7d067, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  chartFocus: 1
+  noteHeld: 0
+  missed: 0
+  data:
+    atlas: Foob-Barstool
+    animations:
+    - name: cheer
+      atlas:
+      prefix: GF Cheer
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    - name: sad
+      atlas:
+      prefix: gf sad
+      indices: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c000000
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    - name: danceLeft
+      atlas:
+      prefix: GF Dancing Beat
+      indices: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e000000
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    - name: danceRight
+      atlas:
+      prefix: GF Dancing Beat
+      indices: 0f000000100000001100000012000000130000001400000015000000160000001700000018000000190000001a0000001b0000001c0000001d000000
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    maxAnimFrame: 20
+    speakerChar: 1
+    icon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    altIcon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    playerIcon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    playerAltIcon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    idleAnim:
+    - danceRight
+    - danceLeft
+    idleBeat: 2
+    noteAnims:
+    - singLEFT
+    - singDOWN
+    - singUP
+    - singRIGHT
+    leftFacing: 0
+    healthColors:
+    - {r: 4.3973428E+21, g: 1.1018313E+24, b: 4.1759E-41, a: 2.5E-44}
+    deathCharacter: {fileID: 0}
+    deathSound: {fileID: 0}
+    deathMusicBPM: 100
+    deathMusic: {fileID: 8300000, guid: 84658c6f71ca2fd40992833e08e654b8, type: 3}
+    deathConfirm: {fileID: 8300000, guid: 86fbd8ff49012b1408bd34f6e4053a42, type: 3}
+  type: 0
+  CanIdle: 1
+  NoteAnimLocked: 0
+  currentAnim:
+  currentState:
+  animSuffix:
+  lastBeat: 0
+  losing: 0
+  winning: 0
+  forceWinning: 0
+  forceLosing: 0

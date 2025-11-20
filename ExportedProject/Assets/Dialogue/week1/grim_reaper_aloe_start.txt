@@ -1,0 +1,78 @@
+#prefab Persona
+
+ChangeBackgroundEvent(stage1, 0)
+SetBGMEvent(dialogue/p3_iwatodaidorm, 0, 1.5)
+
+CreateSpriteEvent(1, 500, 0, aloe2, AloeExhausted0000)
+CreateSpriteEvent(1, -300, 0, nene, NeneDefault Cheery0000)
+CreateSpriteEvent(1, -600, 0, calli, Calli Really0000)
+
+CreateOverlayEvent(0,0,p3_week1latenight)
+CreateOverlayEvent(0,0,week1nene)
+TweenSpriteAlphaEvent(1, 0, 0, 0, Linear, false, true)
+
+#define chrCalliope 2
+#define chrAloe 0
+#define chrNene 1
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, grim_reaper.aloe.start.0, calli)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Tired0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, grim_reaper.aloe.start.1, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene_long, grim_reaper.aloe.start.2, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, grim_reaper.aloe.start.3, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Oblivious0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene_long, grim_reaper.aloe.start.4, gf)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+TextEvent(nene_long, grim_reaper.aloe.start.5, gf)
+
+TweenSpriteAlphaEvent(1, 1, 0, 0.25, Linear, true, true)
+WaitForInputEvent()
+TweenSpriteAlphaEvent(1, 0, 0, 0.25, Linear, true, true)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault BruhMoment0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, grim_reaper.aloe.start.7, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene_long, grim_reaper.aloe.start.8, gf)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+TextEvent(nene_long, grim_reaper.aloe.start.9, gf)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Normal0000)
+
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, grim_reaper.aloe.start.10, calli)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLookingAway Tsundere0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, grim_reaper.aloe.start.11, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeSidetilt DeterminedQuiet0000)
+TextEvent(aloe_long, grim_reaper.aloe.start.12, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Grin0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, grim_reaper.aloe.start.13, calli)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, grim_reaper.aloe.start.14, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Smug0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, grim_reaper.aloe.start.15, calli)

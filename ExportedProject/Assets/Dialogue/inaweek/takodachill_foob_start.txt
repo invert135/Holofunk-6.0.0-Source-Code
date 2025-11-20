@@ -1,0 +1,138 @@
+#prefab Ina
+
+ChangeBackgroundEvent(House_Day, 0)
+SetBGMEvent(dialogue/inaweek, 0, 1.5)
+
+CreateSpriteEvent(1, -1920, -200, inaDrip, Ina_Talk.png)
+CreateSpriteEvent(1, 1920, 0, mio, mio_happy0000)
+CreateSpriteEvent(1, 1920, 0, foob, foob_happy10000)
+
+#define chrIna 0
+#define chrMio 1
+#define chrFubuki 2
+
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrMio, mio, mio_happy0000, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+TweenSpriteEvent(chrMio, false, 100, 0, 0, 0.9, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 500, 0, 0, 0.9, OutQuint, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki, true, true)
+TextEvent(fubuki, takodachill.foob.start.0, boyfriend)
+
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrIna, false, -500, -200, 0, 0.9, OutQuint, false)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.foob.start.1, ina)
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TextEvent(ina, takodachill.foob.start.2, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Happy.png)
+TweenSpriteEvent(chrIna, false, -1920, -200, 0.2, 0.9, InQuint, false)
+ChangeSpriteEvent(chrMio, mio, mio_happy0000, true)
+TweenSpriteEvent(chrMio, false, 0, 0, 0.4, 0.9, OutQuint, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, takodachill.foob.start.3, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, takodachill.foob.start.4, boyfriend)
+TextEvent(fubuki, takodachill.foob.start.5, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000)
+TextEvent(fubuki, takodachill.foob.start.6, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, takodachill.foob.start.7, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000)
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TweenSpriteEvent(chrIna, false, -500, -200, 0, 0.9, OutQuint, false)
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+TweenSpriteEvent(chrMio, false, 100, 0, 0, 0.9, OutQuint, false)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.foob.start.8, ina)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, takodachill.foob.start.9, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+TextEvent(fubuki, takodachill.foob.start.10, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+TextEvent(fubuki, takodachill.foob.start.11, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.foob.start.12, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Talk.png)
+TextEvent(ina, takodachill.foob.start.13, ina)
+
+ChangeBackgroundEvent(black, 0.8)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0.8, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0.8, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0.8, Linear, false)
+WaitForSecondsEvent(0.8)
+TextEvent(blank, takodachill.foob.start.14, pixel, 2, 0.03)
+
+
+ChangeBackgroundEvent(House_Day, 0.6)
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Smug.png)
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.6, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.6, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.6, Linear, false)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.foob.start.15, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Sad.png)
+TextEvent(ina, takodachill.foob.start.16, ina)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, takodachill.foob.start.17, gf)
+
+ChangeSpriteEvent(chrMio, mio, mio_happy0000, true)
+TextEvent(mio, takodachill.foob.start.18, gf)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Wink1.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.foob.start.19, ina)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, takodachill.foob.start.20, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+ChangeSpriteEvent(chrMio, mio, mio_sus0000)
+TextEvent(mio, takodachill.foob.start.21, gf)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, takodachill.foob.start.22, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, takodachill.foob.start.23, gf)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.foob.start.24, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Happy.png)
+TextEvent(ina, takodachill.foob.start.25, ina)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, takodachill.foob.start.26, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_happy0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, takodachill.foob.start.27, gf)

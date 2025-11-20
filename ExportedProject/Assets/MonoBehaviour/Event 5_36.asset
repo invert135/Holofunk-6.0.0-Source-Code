@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fab65e9453aca997f3da7fc5cf43505a, type: 3}
+  m_Name: Event 5
+  m_EditorClassIdentifier:
+  SpriteID: 0
+  Alpha: 0
+  Delay: 0
+  Time: 0
+  Ease: 1
+  WaitForCompletion: 1
+  IsOverlay: 0

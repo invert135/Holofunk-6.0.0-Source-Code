@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 851c856639bb3de16f1505b7e01b3427, type: 3}
+  m_Name: NoteSkin
+  m_EditorClassIdentifier:
+  Name: holofunk5key
+  DisplayName: HoloFunk (5 Key)
+  LaneWidth: 160
+  Lanes:
+  - Prefab: {fileID: 1010439268935407, guid: 67461ff5950967746bf5d71cb2c09f46, type: 2}
+    Note: {fileID: 21300000, guid: 56ccea9cadddb8746a135aefb9a6abfd, type: 2}
+    Hold: {fileID: 21300000, guid: 56285a264b60c1447acf54ba487cc284, type: 2}
+    End: {fileID: 21300000, guid: ce49f4e0bfce2e7429debf3cba8c7c85, type: 2}
+    TiledHold: 0
+    HitParticles:
+    - {fileID: 1876553826635726, guid: 548a3c1de880cf24e960b2adfd6d6f77, type: 2}
+  - Prefab: {fileID: 1870918815256883, guid: a4f95b3ed974cf04cb668fae8eec5c0f, type: 2}
+    Note: {fileID: 21300000, guid: c4852ec78d2f97645967cd94dc91ea67, type: 2}
+    Hold: {fileID: 21300000, guid: 327156761435c3848bdf7a96d638e924, type: 2}
+    End: {fileID: 21300000, guid: 5e2864c9c2b6fbf4da57675619531a07, type: 2}
+    TiledHold: 0
+    HitParticles:
+    - {fileID: 1582493655566515, guid: add0e8ce5c1812e42848659fe6df59dc, type: 2}
+  - Prefab: {fileID: 1001974473178890, guid: 91f49b4850ff61244ad1dde88abd1143, type: 2}
+    Note: {fileID: 21300000, guid: bea78a2e30a2f4c4abb37139f250bb47, type: 2}
+    Hold: {fileID: 21300000, guid: 2ee3054bbd04503468296a933dffba86, type: 2}
+    End: {fileID: 21300000, guid: 401209d10fa49b84081b4ca8d0619b72, type: 2}
+    TiledHold: 0
+    HitParticles:
+    - {fileID: 1731037313769576, guid: 505802f79a7988c48b6492594b6bf51b, type: 2}
+  - Prefab: {fileID: 1620921126634889, guid: 34b122a56bf2bcb4c862c3fe0fbdc0b9, type: 2}
+    Note: {fileID: 21300000, guid: 5dbbc3866ab076c4787e7ef3002d595b, type: 2}
+    Hold: {fileID: 21300000, guid: b8c27f8e5c57b064ab18717a9c055772, type: 2}
+    End: {fileID: 21300000, guid: f6b64fa5312c09d4889d7cdb917006e8, type: 2}
+    TiledHold: 0
+    HitParticles:
+    - {fileID: 1290803330321208, guid: 1625d56e6768cc045a843a0488002ddc, type: 2}
+  - Prefab: {fileID: 1923331932483810, guid: 9272777e035a03c4ea14646a7d3a52bd, type: 2}
+    Note: {fileID: 21300000, guid: d247224270c3df5498c7d3c15260f0f2, type: 2}
+    Hold: {fileID: 21300000, guid: f11266ccef528ac4f91e7075c6443e5b, type: 2}
+    End: {fileID: 21300000, guid: 48b81a90f312d0e48b4de6521398ec43, type: 2}
+    TiledHold: 0
+    HitParticles:
+    - {fileID: 1811745243716914, guid: b73aefa8248c19e4c8b858f5dcc2aad5, type: 2}

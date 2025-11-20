@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: Live Again
+  artist: "Original: Calliope Mori\nArrange: GGalactigal"
+  week: 1
+  useVocals: 1
+  isEx: 0
+  freeplayDialogue: 0
+  IgnoreCharacter: 0
+  DisallowPlayOpponent: 0
+  RequireUnlock: 0
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 0
+  NewTag: 0
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: easy
+    chart:
+      m_AssetGUID: 8b5f2d595e99b5046bd3245981ca1455
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Easy
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: normal
+    chart:
+      m_AssetGUID: 3083d07330f104c429e78f0b44ef7914
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Normal
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: 97c9c43220e55e44cb3ddd2105673b42
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Hard
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: legacy
+    chart:
+      m_AssetGUID: 127ba3c9e89dc09458d93a6cff055bb0
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: CoolStalker
+    displayName: Legacy
+    color: {r: 0.16470589, g: 0.85490197, b: 0.84705883, a: 1}
+  initDifficulty: normal
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: calli_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: calli_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: 3df88762c47222741995b31eb2ebb3f0
+    m_SubObjectName: calli
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 1, g: 0.5960785, b: 0.7411765, a: 1}
+  loadingScreen:
+    m_AssetGUID: dc3e93d23196c0b468ee9dede0192430
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 11400000, guid: 8db37fab4dec80c41b781293fea7389b, type: 2}
+  PostSongDialogue: {fileID: 0}

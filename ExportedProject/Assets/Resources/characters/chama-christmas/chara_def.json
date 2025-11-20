@@ -1,0 +1,62 @@
+{
+	"atlas": "ChamaChristmas",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "monster idle",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				-70
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "monster up note",
+			"frameRate": 24,
+			"offsets": [
+				5,
+				-43
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "Monster Right note",
+			"frameRate": 24,
+			"offsets": [
+				-61,
+				-84
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "monster down",
+			"frameRate": 24,
+			"offsets": [
+				20,
+				-140
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "Monster left note",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				-70
+			]
+		}
+	],
+	"scale": 1.0,
+	"opponentPos": {
+		"x": 0,
+		"y": 80
+	},
+	"icon": "chama",
+	"healthColors": [
+		"0xFFF3FF6E"
+	],
+	"trailColor": "0xFFAA0044",
+	"leftFacing": false,
+	"initAnim": "idle"
+}

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1575395517, guid: c88ab7b37c4f350242674d2efd621c19, type: 3}
+  m_Name: URP-Performant-Renderer
+  m_EditorClassIdentifier:
+  debugShaders:
+    debugReplacementPS: {fileID: 4800000, guid: ab1eac41613232f4eabd70c8b612e259, type: 3}
+  m_RendererFeatures: []
+  m_RendererFeatureMap:
+  m_UseNativeRenderPass: 0
+  postProcessData: {fileID: 11400000, guid: 9e22bd7c86c33d8418b657472fbc973f, type: 2}
+  xrSystemData: {fileID: 11400000, guid: c999e2634e9679640959cdb08085bd64, type: 2}
+  shaders:
+    blitPS: {fileID: 4800000, guid: c25fbc8fc66c9e34e8cc7ffe111db063, type: 3}
+    copyDepthPS: {fileID: 4800000, guid: 34383e0c50fd0624c97609b102627740, type: 3}
+    screenSpaceShadowPS: {fileID: 0}
+    samplingPS: {fileID: 4800000, guid: bb1cede10392aca4684361f94b7b9c31, type: 3}
+    stencilDeferredPS: {fileID: 4800000, guid: 46ce0f4329c4a85418ecd10e804099d5, type: 3}
+    fallbackErrorPS: {fileID: 4800000, guid: 08cf2741156833249a77f040be401264, type: 3}
+    materialErrorPS: {fileID: 4800000, guid: f904fdddb077ce74a815e60489b8b004, type: 3}
+    coreBlitPS: {fileID: 4800000, guid: 3c55d588a10c31847831474b27052d5b, type: 3}
+    coreBlitColorAndDepthPS: {fileID: 4800000, guid: 53c00c8413b700148bd4982b73684d1e, type: 3}
+    cameraMotionVector: {fileID: 4800000, guid: 2ee13e8c60b13594b8cf82f9c8639a42, type: 3}
+    objectMotionVector: {fileID: 4800000, guid: 107725da6dc20654581f32ed6400b91d, type: 3}
+  m_AssetVersion: 2
+  m_OpaqueLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_TransparentLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_DefaultStencilState:
+    overrideStencilState: 0
+    stencilReference: 0
+    stencilCompareFunction: 8
+    passOperation: 2
+    failOperation: 0
+    zFailOperation: 0
+  m_ShadowTransparentReceive: 1
+  m_RenderingMode: 0
+  m_DepthPrimingMode: 0
+  m_CopyDepthMode: 0
+  m_AccurateGbufferNormals: 0
+  m_ClusteredRendering: 0
+  m_TileSize: 32
+  m_IntermediateTextureMode: 1

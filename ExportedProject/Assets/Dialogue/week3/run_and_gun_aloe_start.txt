@@ -1,0 +1,175 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stage3, 0)
+SetBGMEvent(dialogue/rooshbotanbgm, 0, 0.5)
+
+CreateSpriteEvent(1, -1920, 0, botan, Smile1.png)
+CreateSpriteEvent(1, -1920, 0, nene, NeneDefault Bliss0000)
+CreateSpriteEvent(1, 1920, 0, aloe2, AloeDefault Neutral0000)
+
+#define chrBotan 0
+#define chrNene 1
+#define chrAloe 2
+
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrAloe, false, 500, 0, 0, 0.8, OutQuint, false)
+
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrNene, false, -500, 0, 0, 0.8, OutQuint, false)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, run_and_gun.aloe.start.0, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Grin0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.1, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault DontWorry0000)
+TextEvent(aloe, run_and_gun.aloe.start.2, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, run_and_gun.aloe.start.3, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.4, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Oblivious0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, run_and_gun.aloe.start.5, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.6, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, run_and_gun.aloe.start.7, gf)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Bliss0000)
+TextEvent(nene, run_and_gun.aloe.start.8, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway Unsure0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.9, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, run_and_gun.aloe.start.10, gf)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Determined0000)
+TextEvent(nene, run_and_gun.aloe.start.11, gf)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.3, Linear, true)
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Flustered0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.12, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, run_and_gun.aloe.start.13, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLookingAway ShySmile0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.14, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning SoDone0000)
+TextEvent(aloe, run_and_gun.aloe.start.15, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Oblivious0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, run_and_gun.aloe.start.16, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Tired0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.17, boyfriend)
+
+TweenSpriteEvent(chrNene, false, 200, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrNene, nene, NeneDefault ObliviousFlip0000, true)
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+TweenSpriteAlphaEvent(chrBotan, 1, 0, 0.2, Linear, false)
+TweenSpriteEvent(chrBotan, false, -500, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.aloe.start.18, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.19, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, run_and_gun.aloe.start.20, gf)
+
+ChangeSpriteEvent(chrBotan, botan, Smile2.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.aloe.start.21, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLookingAway Unsure0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.22, boyfriend)
+
+ChangeSpriteEvent(chrBotan, botan, Neutral2.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.aloe.start.23, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Neutral1.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.aloe.start.24, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+TextEvent(botan, run_and_gun.aloe.start.25, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLookingAway AreYouSure0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.26, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault BruhMoment0000)
+TextEvent(aloe, run_and_gun.aloe.start.27, boyfriend)
+
+ChangeSpriteEvent(chrBotan, botan, Regret2.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.aloe.start.28, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.29, boyfriend)
+
+ChangeSpriteEvent(chrBotan, botan, Regret1.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.aloe.start.30, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+TextEvent(botan, run_and_gun.aloe.start.31, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Tired0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.32, boyfriend)
+
+ChangeSpriteEvent(chrBotan, botan, ConcernedGrin.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.aloe.start.33, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+TextEvent(botan, run_and_gun.aloe.start.34, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLookingAway AreYouSure0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.35, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, run_and_gun.aloe.start.36, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLookingAway ShySmile0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, run_and_gun.aloe.start.37, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeSidetilt Boast0000)
+TextEvent(aloe, run_and_gun.aloe.start.38, boyfriend)

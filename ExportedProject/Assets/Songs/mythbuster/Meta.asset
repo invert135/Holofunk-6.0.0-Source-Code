@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: Misteaveous Mythbuster
+  artist: "Original: Camellia\nArrange: GGalactigal, C013 Huff"
+  week: 2
+  useVocals: 1
+  isEx: 0
+  freeplayDialogue: 0
+  IgnoreCharacter: 0
+  DisallowPlayOpponent: 0
+  RequireUnlock: 0
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 0
+  NewTag: 1
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: easy
+    chart:
+      m_AssetGUID: 43b5151943e62274b9608f033808e86d
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Chompo
+    displayName: Easy
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: normal
+    chart:
+      m_AssetGUID: 2880ea55466e85c41b6bc01af22be546
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Chompo
+    displayName: Normal
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: fc53c19a33bedec44a96892c992e6f40
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Chompo
+    displayName: Hard
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: hell
+    chart:
+      m_AssetGUID: fc53c19a33bedec44a96892c992e6f40
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Chompo
+    displayName: HELL MODE
+    color: {r: 1, g: 0, b: 0, a: 1}
+  initDifficulty: normal
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: amesame_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: amesame_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: 98f04eb04f1dc8740a8cad46843324e8
+    m_SubObjectName: amesame
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 0.372549, g: 0.6235294, b: 1, a: 1}
+  - {r: 1, g: 0.8901961, b: 0.6039216, a: 1}
+  loadingScreen:
+    m_AssetGUID: 3284a95e29f4bfb429fcaac4c63593df
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 11400000, guid: 5fec6ca0ec597a0448a71ec0891efd02, type: 2}
+  PostSongDialogue: {fileID: 0}

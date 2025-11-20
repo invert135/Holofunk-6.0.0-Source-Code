@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: Quadruple Baka!
+  artist: "Original: LamazeP\nArrange: GGalactigal"
+  week: 0
+  useVocals: 1
+  isEx: 0
+  freeplayDialogue: 0
+  IgnoreCharacter: 1
+  DisallowPlayOpponent: 1
+  RequireUnlock: 0
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 1
+  NewTag: 1
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: normal
+    chart:
+      m_AssetGUID: fefaa7a6a01edd842aee169351ff97c2
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Baka
+    color: {r: 0.2156863, g: 0.7529412, b: 0.9921569, a: 1}
+  initDifficulty: normal
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: bakas_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: bakas_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: acb232199462a8f419feadb0ce67418f
+    m_SubObjectName: quadbaka
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 1, g: 0.9137255, b: 0.682353, a: 1}
+  - {r: 1, g: 0.6941177, b: 0.6862745, a: 1}
+  - {r: 0.372549, g: 0.7843137, b: 0.9529412, a: 1}
+  - {r: 0.9372549, g: 0.4431373, b: 0.6941177, a: 1}
+  loadingScreen:
+    m_AssetGUID:
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 0}
+  PostSongDialogue: {fileID: 0}

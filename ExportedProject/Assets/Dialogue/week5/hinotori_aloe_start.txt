@@ -1,0 +1,337 @@
+#prefab HololivePersona
+
+ChangeBackgroundEvent(stage5mall, 0)
+SetBGMEvent(dialogue/p3_palownianmall, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, nene, NeneDefault Grin0000)
+CreateSpriteEvent(1, -500, 0, ina, Smile.png)
+CreateSpriteEvent(1, 500, 0, aloe, AloeDefault BruhMoment0000)
+CreateSpriteEvent(1, -1920, 0, calli5, Casual Smug0000)
+CreateSpriteEvent(1, -1920, 0, kiara, CasualAngry.png)
+
+#define chrNene 0
+#define chrIna 1
+#define chrAloe 2
+#define chrCalliope 3
+#define chrKiara 4
+#define chrAction 5
+
+CreateOverlayEvent(0,0,p3_week5evening)
+TweenSpriteAlphaEvent(0, 0, 0, 0, Linear, true, true)
+
+TweenSpriteAlphaEvent(chrCalliope, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrKiara, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.1, Linear, true)
+TextEvent(aloe, hinotori.aloe.start.0, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrNene, false, true)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.1, Linear, true)
+TextEvent(nene, hinotori.aloe.start.1, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault DontWorry0000)
+TextEvent(aloe, hinotori.aloe.start.2, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrNene, false, true)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+TextEvent(nene, hinotori.aloe.start.3, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+TextEvent(aloe, hinotori.aloe.start.4, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+TweenSpriteEvent(chrNene, false, 100, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrIna, ina, Smile.png)
+TextEvent(ina, hinotori.aloe.start.5, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrNene, false, true)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+TextEvent(nene, hinotori.aloe.start.6, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TweenSpriteEvent(chrNene, false, 100, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+TextEvent(aloe, hinotori.aloe.start.7, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrNene, false, true)
+ChangeSpriteEvent(chrNene, nene, NeneForward Shocked0000)
+TextEvent(nene, hinotori.aloe.start.8, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault BruhMoment0000)
+TextEvent(aloe, hinotori.aloe.start.9, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrNene, false, true)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+TextEvent(nene, hinotori.aloe.start.10, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, hinotori.aloe.start.11, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+ChangeSpriteEvent(chrIna, ina, Normal.png)
+TextEvent(ina, hinotori.aloe.start.12, ina)
+
+ChangeSpriteEvent(chrIna, ina, Smile.png)
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+TextEvent(ina, hinotori.aloe.start.13, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrNene, false, true)
+ChangeSpriteEvent(chrNene, nene, NeneForward Shocked0000, true)
+TweenSpriteEvent(chrNene, false, -200, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrIna, ina, Scared.png)
+TextEvent(nene, hinotori.aloe.start.14, gf)
+
+TweenSpriteEvent(chrNene, false, 200, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrNene, nene, NeneForward HAAH0000)
+TextEvent(nene, hinotori.aloe.start.15, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0.4, Linear, true)
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Shocked0000)
+TextEvent(aloe, hinotori.aloe.start.16, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Flustered0000)
+TextEvent(aloe, hinotori.aloe.start.17, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+TweenSpriteEvent(chrAloe, false, 1920, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrNene, false, 1920, 0, 0, 0.8, OutQuint, false)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0.4, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0.4, Linear, true)
+//TextEvent(, hinotori.aloe.start.18, [action])
+
+TweenSpriteEvent(chrNene, false, -500, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrNene, nene5, NeneDefault Grin0000)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TextEvent(nene, hinotori.aloe.start.19, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+TweenSpriteEvent(chrAloe, false, 500, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLookingAway ShySmile0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, hinotori.aloe.start.20, boyfriend)
+
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Tired0000)
+TextEvent(aloe, hinotori.aloe.start.21, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+ChangeSpriteEvent(chrIna, ina, Ded.png)
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.1, Linear, true)
+TextEvent(ina, hinotori.aloe.start.22, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Shocked0000)
+TextEvent(aloe, hinotori.aloe.start.23, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+TextEvent(ina, hinotori.aloe.start.24, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLookingAway Unsure0000)
+TextEvent(aloe, hinotori.aloe.start.25, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLookingAway AreYouSure0000)
+ChangeSpriteEvent(chrIna, ina, Smile.png)
+TextEvent(ina, hinotori.aloe.start.26, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrIna, ina, Scared.png)
+TweenSpriteEvent(chrIna, false, 500, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrCalliope, 1, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrCalliope, false, -500, 0, 0, 0.4, OutQuint, true)
+TweenSpriteAlphaEvent(0, 1, 0, 0.4, Linear, false, true)
+ChangeDialogueBoxSetEvent(1)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, hinotori.aloe.start.27, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0.1, Linear, true)
+TweenSpriteAlphaEvent(chrKiara, 1, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrKiara, false, -500, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrCalliope, false, 500, 0, 0, 0.4, OutQuint, false)
+TextEvent(kiara, hinotori.aloe.start.28, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+TweenSpriteEvent(chrCalliope, false, -200, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrIna, ina, Smile.png, true)
+TextEvent(ina, hinotori.aloe.start.29, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrKiara, kiara, CasualShocked.png)
+ChangeSpriteEvent(chrIna, ina, Scared.png, true)
+TextEvent(calliope, hinotori.aloe.start.30, calli)
+
+TweenSpriteEvent(chrKiara, false, -1920, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrKiara, 0, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrCalliope, false, -500, 0, 0, 0.4, OutQuint, false)
+TextEvent(calliope, hinotori.aloe.start.31, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TweenSpriteAlphaEvent(chrKiara, 1, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrKiara, false, -500, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrCalliope, false, -200, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrKiara, kiara, CasualWorry.png)
+TextEvent(kiara, hinotori.aloe.start.32, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, Casual Grin0000)
+TextEvent(calliope, hinotori.aloe.start.33, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Casual Smug0000)
+TextEvent(calliope, hinotori.aloe.start.34, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+ChangeSpriteEvent(chrIna, ina, Ded.png, true)
+TextEvent(ina, hinotori.aloe.start.35, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, hinotori.aloe.start.36, calli)
+
+ChangeSpriteEvent(chrKiara, kiara, CasualShocked.png)
+ChangeSpriteEvent(chrIna, ina, Scared.png, true)
+ChangeSpriteEvent(chrCalliope, calli5, CasualGun Sadistic0000)
+TextEvent(calliope, hinotori.aloe.start.37, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+TweenSpriteEvent(chrAloe, false, 1920, 0, 0, 0.8, OutQuint, false)
+TextEvent(ina, hinotori.aloe.start.38, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TextEvent(kiara, hinotori.aloe.start.39, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+TweenSpriteEvent(chrKiara, false, -1920, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrKiara, 0, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrCalliope, false, -500, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrIna, false, 150, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrAloe, false, 500, 0, 0, 0.8, OutQuint, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, hinotori.aloe.start.40, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, Casual Grin0000)
+TextEvent(calliope, hinotori.aloe.start.41, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, CasualGun Angry0000)
+TextEvent(calliope, hinotori.aloe.start.42, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Tired0000)
+TextEvent(aloe, hinotori.aloe.start.43, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, Casual Normal0000)
+TextEvent(calliope, hinotori.aloe.start.44, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Casual Grin0000)
+TextEvent(calliope, hinotori.aloe.start.45, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Casual Smug0000)
+TextEvent(calliope, hinotori.aloe.start.46, calli)
+
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Shocked0000)
+ChangeSpriteEvent(chrCalliope, calli5, CasualGun Angry0000)
+TextEvent(calliope, hinotori.aloe.start.47, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Tired0000)
+TextEvent(aloe, hinotori.aloe.start.48, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe5, AloeSidetilt Flattered0000)
+TextEvent(aloe, hinotori.aloe.start.49, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, Casual Normal0000)
+TextEvent(calliope, hinotori.aloe.start.50, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Casual Grin0000)
+TextEvent(calliope, hinotori.aloe.start.51, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TweenSpriteAlphaEvent(chrKiara, 1, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrCalliope, false, -200, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrKiara, false, -500, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrKiara, kiara, CasualLovestruck.png)
+TextEvent(kiara, hinotori.aloe.start.52, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Flustered0000)
+ChangeSpriteEvent(chrCalliope, calli5, Casual Embarrassed0000)
+TweenSpriteEvent(chrKiara, false, -200, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrCalliope, false, -500, 0, 0, 0.4, OutQuint, false)
+TextEvent(calliope, hinotori.aloe.start.53, calli)
+
+TextEvent(calliope, hinotori.aloe.start.54, calli)
+
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Tired0000)
+ChangeSpriteEvent(chrCalliope, calli5, CasualGun Angry0000)
+TextEvent(calliope, hinotori.aloe.start.55, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe5, AloeDefault DontWorry0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TweenSpriteEvent(chrNene, false, 1920, 0, 0, 0.4, OutQuint, false)
+TextEvent(aloe, hinotori.aloe.start.56, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrNene, false, true)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrNene, false, 200, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrNene, nene5, NeneDefault ObliviousFlip0000, true)
+TextEvent(nene, hinotori.aloe.start.57, gf)
+

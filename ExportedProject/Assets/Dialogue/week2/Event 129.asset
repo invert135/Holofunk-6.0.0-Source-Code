@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2cae1e0bc1ee2e2a11894fc9ff5663a, type: 3}
+  m_Name: Event 129
+  m_EditorClassIdentifier:
+  BGM: {fileID: 8300000, guid: 008321d20cbd0b144ab5ba5d624f030f, type: 3}
+  FadeOut: 0.4
+  FadeIn: 0

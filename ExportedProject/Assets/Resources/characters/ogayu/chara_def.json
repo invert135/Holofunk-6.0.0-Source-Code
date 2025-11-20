@@ -1,0 +1,66 @@
+{
+	"atlas": "Okayu",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "OgayuIdle",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP",
+			"prefix": "Okayu Up",
+			"frameRate": 24,
+			"offsets": {
+				"x": 38,
+				"y": 41
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "Okayu Right",
+			"frameRate": 24,
+			"offsets": {
+				"x": -26,
+				"y": 2
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "OkayuDown",
+			"frameRate": 24,
+			"offsets": {
+				"x": 40,
+				"y": -23
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "OgayuLeft",
+			"frameRate": 24,
+			"offsets": {
+				"x": 145,
+				"y": 16
+			}
+		}
+	],
+	"scale": 1.0,
+	"holdLength": 4.1,
+	"opponentPos": {
+		"x": 100,
+		"y": 90
+	},
+	"healthColors": [
+		{
+			"r": 0.85490196078431372549019607843137,
+			"g": 0.54901960784313725490196078431373,
+			"b": 0.83529411764705882352941176470588,
+			"a": 1
+		}
+	],
+	"leftFacing": false,
+	"idleAnim": ["idle"]
+}

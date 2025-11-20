@@ -1,0 +1,107 @@
+{
+	"atlas": "Cocoa",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "Mom Idle",
+			"next": "idleLoop",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				15
+			]
+		},
+		{
+			"name": "idleLoop",
+			"prefix": "Mom Idle",
+			"loop": true,
+			"indices": [
+				11,
+				12
+			],
+			"frameRate": 12,
+			"offsets": [
+				0,
+				15
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "Mom Up Pose",
+			"frameRate": 24,
+			"offsets": [
+				35,
+				52
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "Mom Pose Left",
+			"frameRate": 24,
+			"offsets": [
+				-30,
+				-80
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "MOM DOWN POSE",
+			"frameRate": 24,
+			"offsets": [
+				20,
+				-200
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "Mom Left Pose",
+			"frameRate": 24,
+			"offsets": [
+				61,
+				-52
+			]
+		},
+		{
+			"name": "singUP-alt",
+			"prefix": "Coco Laugh Up",
+			"frameRate": 24,
+			"offsets": [
+				35,
+				52
+			]
+		},
+		{
+			"name": "singRIGHT-alt",
+			"prefix": "Coco Laugh Right",
+			"frameRate": 24,
+			"offsets": [
+				-30,
+				-89
+			]
+		},
+		{
+			"name": "singDOWN-alt",
+			"prefix": "Coco Laugh Down",
+			"frameRate": 24,
+			"offsets": [
+				20,
+				-200
+			]
+		},
+		{
+			"name": "singLEFT-alt",
+			"prefix": "Coco Laugh Left",
+			"frameRate": 24,
+			"offsets": [
+				61,
+				-52
+			]
+		}
+	],
+	"scale": 1.0,
+	"healthColors": [
+		"0xFFE97A3D"
+	],
+	"leftFacing": false,
+	"initAnim": "idle"
+}

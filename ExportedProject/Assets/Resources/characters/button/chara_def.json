@@ -1,0 +1,272 @@
+{
+	"atlas": "Button",
+	"animations": [
+		{
+			"condition": "opponent",
+			"name": "idle-flip",
+			"prefix": "Pico Idle Dance",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"condition": "opponent",
+			"name": "singUP-flip",
+			"prefix": "pico Up note",
+			"frameRate": 24,
+			"offsets": [
+				-17,
+				19
+			]
+		},
+		{
+			"condition": "opponent",
+			"name": "singRIGHT-flip",
+			"prefix": "Pico Note Right",
+			"frameRate": 24,
+			"offsets": [
+				-54,
+				-8
+			]
+		},
+		{
+			"condition": "opponent",
+			"name": "singDOWN-flip",
+			"prefix": "Pico Down Note",
+			"frameRate": 24,
+			"offsets": [
+				-32,
+				-42
+			]
+		},
+		{
+			"condition": "opponent",
+			"name": "singLEFT-flip",
+			"prefix": "Pico NOTE LEFT",
+			"frameRate": 24,
+			"offsets": [
+				-13,
+				-9
+			]
+		},
+		{
+			"condition": "opponent",
+			"name": "singUPmiss-flip",
+			"prefix": "pico Up note miss",
+			"frameRate": 24,
+			"offsets": [
+				-13,
+				20
+			]
+		},
+		{
+			"condition": "opponent",
+			"name": "singRIGHTmiss-flip",
+			"prefix": "Pico Note Right Miss",
+			"frameRate": 24,
+			"offsets": [
+				-55,
+				-7
+			]
+		},
+		{
+			"condition": "opponent",
+			"name": "singDOWNmiss-flip",
+			"prefix": "Pico Down Note MISS",
+			"frameRate": 24,
+			"offsets": [
+				-20,
+				-32
+			]
+		},
+		{
+			"condition": "opponent",
+			"name": "singLEFTmiss-flip",
+			"prefix": "Pico NOTE LEFT miss",
+			"frameRate": 24,
+			"offsets": [
+				15,
+				-12
+			]
+		},
+		{
+			"condition": "player",
+			"name": "idle",
+			"prefix": "botan Idle Dance",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			],
+			"flipXOverride": "idle-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singUP",
+			"prefix": "botan Up note",
+			"frameRate": 24,
+			"offsets": [
+				-17,
+				19
+			],
+			"flipXOverride": "singUP-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singRIGHT",
+			"prefix": "botan Note Right",
+			"frameRate": 24,
+			"offsets": [
+				-54,
+				-8
+			],
+			"flipXOverride": "singRIGHT-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singDOWN",
+			"prefix": "botan Down Note",
+			"frameRate": 24,
+			"offsets": [
+				-32,
+				-42
+			],
+			"flipXOverride": "singDOWN-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singLEFT",
+			"prefix": "botan NOTE LEFT",
+			"frameRate": 24,
+			"offsets": [
+				-13,
+				-9
+			],
+			"flipXOverride": "singLEFT-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singUPmiss",
+			"prefix": "botan Up note miss",
+			"frameRate": 24,
+			"offsets": [
+				-13,
+				20
+			],
+			"flipXOverride": "singUPmiss-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singRIGHTmiss",
+			"prefix": "botan Note Right Miss",
+			"frameRate": 24,
+			"offsets": [
+				-55,
+				-7
+			],
+			"flipXOverride": "singRIGHTmiss-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singDOWNmiss",
+			"prefix": "botan Down Note MISS",
+			"frameRate": 24,
+			"offsets": [
+				-20,
+				-32
+			],
+			"flipXOverride": "singDOWNmiss-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singLEFTmiss",
+			"prefix": "botan NOTE LEFT miss",
+			"frameRate": 24,
+			"offsets": [
+				15,
+				-12
+			],
+			"flipXOverride": "singLEFTmiss-flip"
+		},
+		{
+			"condition": "player",
+			"name": "hey",
+			"prefix": "botan PEACE!",
+			"frameRate": 24,
+			"offsets": [
+				-4,
+				3
+			]
+		},
+		{
+			"condition": "player",
+			"name": "firstDeath",
+			"prefix": "botan GameOver START",
+			"frameRate": 24,
+			"offsets": [
+				70,
+				106
+			]
+		},
+		{
+			"condition": "player",
+			"name": "deathLoop",
+			"prefix": "botan GameOver LOOP",
+			"frameRate": 24,
+			"offsets": [
+				23,
+				72
+			]
+		},
+		{
+			"condition": "player",
+			"name": "deathConfirm",
+			"prefix": "botan GameOver RETRYCONFIRM",
+			"frameRate": 24,
+			"offsets": [
+				32,
+				166
+			]
+		},
+		{
+			"condition": "player",
+			"name": "scared",
+			"prefix": "botan thunder",
+			"frameRate": 24,
+			"loop": true,
+			"interrupt": false,	
+			"offsets": [
+				-8,
+				-1
+			]
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 360
+	},
+	"opponentPos": {
+		"x": 90,
+		"y": 260
+	},
+	"camPos": {
+		"x": 0,
+		"y": 60
+	},	
+	"icon": "button",
+	"playerIcon": "button_player",
+	"healthColors": [
+		{
+			"r": 0.7529412,
+			"g": 0.7921569,
+			"b": 0.8980392,
+			"a": 1
+		}
+	],
+	"leftFacing": true,
+	"initAnim": "idle",
+	"reflectionOffset": -20.0
+}

@@ -1,0 +1,75 @@
+{
+	"atlas": "NEO-Idle/Coco_SPANG_TONG_NEO_Assets",
+	"animations": [
+		{
+			"atlas": "NEO-Idle/Coco_SPANG_TONG_NEO_Assets",
+			"loop": true,
+			"name": "idle",
+			"prefix": "Neo Idle",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"atlas": "NEO-Poses-1/Coco_SPANG_TONG_NEO_Assets",
+			"name": "singUP",
+			"prefix": "Neo Up",
+			"next": "idle",	
+			"frameRate": 24,
+			"offsets": [
+				-70,
+				20
+			]
+		},
+		{
+			"atlas": "NEO-Poses-2/Coco_SPANG_TONG_NEO_Assets",
+			"name": "singRIGHT",
+			"prefix": "Neo Right",
+			"next": "idle",	
+			"frameRate": 24,
+			"offsets": [
+				-80,
+				80
+			]
+		},
+		{
+			"atlas": "NEO-Poses-1/Coco_SPANG_TONG_NEO_Assets",
+			"name": "singDOWN",
+			"prefix": "Neo Down",
+			"next": "idle",	
+			"frameRate": 24,
+			"offsets": [
+				20,
+				20
+			]
+		},
+		{
+			"atlas": "NEO-Poses-2/Coco_SPANG_TONG_NEO_Assets",
+			"name": "singLEFT",
+			"prefix": "Neo Left",
+			"next": "idle",	
+			"frameRate": 24,
+			"offsets": [
+				130,
+				40
+			]
+		}
+	],
+	"scale": 1.0,
+	"opponentPos": {
+		"x": -150,
+		"y": -1050
+	},
+	"camPos": {
+		"x": 0,
+		"y": 535
+	},	
+	"healthColors": [
+		"0xFFFFAEC8",
+		"0xFFFFF23C"
+	],
+	"leftFacing": false,
+	"initAnim": "idle"
+}

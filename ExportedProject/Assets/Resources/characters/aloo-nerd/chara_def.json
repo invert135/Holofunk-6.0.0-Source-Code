@@ -1,0 +1,129 @@
+{
+	"atlas": "NerdAloo",
+	"animations": [
+		{
+			"name": "danceLeft",
+			"prefix": "AloeDancingBeat",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "danceRight",
+			"prefix": "AloeDancingBeat",
+			"indices": [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "AloeUp",
+			"frameRate": 24,
+			"offsets": [
+				-17,
+				52
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "AloeRight",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				-15
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "AloeDown",
+			"frameRate": 24,
+			"offsets": [
+				-26,
+				-73
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "AloeLeft",
+			"frameRate": 24,
+			"offsets": [
+				48,
+				-33
+			]
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "AloeUpMISS",
+			"frameRate": 24,
+			"offsets": [
+				-17,
+				55
+			],
+			"miss": true,
+			"overrideAnim": "singUP"
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "AloeRightMISS",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				7
+			],
+			"miss": true,
+			"overrideAnim": "singRIGHT"
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "AloeDownMISS",
+			"frameRate": 24,
+			"offsets": [
+				-24,
+				-66
+			],
+			"miss": true,
+			"overrideAnim": "singDOWN"
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "AloeLeftMISS",
+			"frameRate": 24,
+			"offsets": [
+				48,
+				-23
+			],
+			"miss": true,
+			"overrideAnim": "singLEFT"
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 840,
+		"y": 230
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 305
+	},
+	"altIcon": "aloo_alt",
+	"healthColors": [
+		{
+			"r": 0.9372549,
+			"g": 0.4431373,
+			"b": 0.6941177,
+			"a": 1
+		}
+	],
+	"trailColor": "0xFFEF71B1",
+	"leftFacing": true,
+	"idleBeat": 1,
+	"idleAnim": ["danceLeft", "danceRight"],
+	"deathChar": "aloo",
+	"reflectionOffset": -10
+}

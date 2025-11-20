@@ -1,0 +1,73 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stage3, 0)
+SetBGMEvent(dialogue/rooshbotanbgm, 0, 0.5)
+
+CreateSpriteEvent(1, -500, 0, botan, Smile2.png)
+CreateSpriteEvent(1, 0, 0, mio, mio_smile0000)
+CreateSpriteEvent(1, 500, 0, foob, foob_happy20000)
+
+#define chrBotan 0
+#define chrMio 1
+#define chrFubuki 2
+
+ChangeSpriteEvent(chrBotan, botan, Smile2.png, true)
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrBotan, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, false)
+
+ChangeSpriteEvent(chrBotan, botan, Neutral2.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, lioness_pride.foob.end.0, botan)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, lioness_pride.foob.end.1, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, lioness_pride.foob.end.2, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, lioness_pride.foob.end.3, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, lioness_pride.foob.end.4, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_frown0000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, lioness_pride.foob.end.5, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, lioness_pride.foob.end.6, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, lioness_pride.foob.end.7, boyfriend)
+
+ChangeSpriteEvent(chrBotan, botan, Regret1.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, lioness_pride.foob.end.8, botan)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_yes10000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, lioness_pride.foob.end.9, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_happy0000)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, lioness_pride.foob.end.10, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, lioness_pride.foob.end.11, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_shock0000)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, lioness_pride.foob.end.12, gf)

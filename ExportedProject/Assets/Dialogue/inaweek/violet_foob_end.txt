@@ -1,0 +1,79 @@
+#prefab Ina
+
+ChangeBackgroundEvent(House_Night, 0)
+SetBGMEvent(dialogue/inaweek, 0, 1.5)
+
+CreateSpriteEvent(1, -500, -200, inaDrip, Ina_Happy.png)
+CreateSpriteEvent(1, 0, 0, mio, mio_blush0000)
+CreateSpriteEvent(1, 500, 0, foob, foob_happy20000)
+
+#define chrIna 0
+#define chrMio 1
+#define chrFubuki 2
+
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrMio, mio, mio_blush0000, true) // Flipping this rq
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, true)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, violet.foob.end.0, boyfriend)
+
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.foob.end.1, ina)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, violet.foob.end.2, gf)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+TextEvent(mio, violet.foob.end.3, gf)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, violet.foob.end.4, boyfriend)
+
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.foob.end.5, ina)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, violet.foob.end.6, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Heh.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.foob.end.7, ina)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TextEvent(ina, violet.foob.end.8, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Talk.png)
+TextEvent(ina, violet.foob.end.9, ina)
+TextEvent(ina, violet.foob.end.10, ina)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, violet.foob.end.11, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, violet.foob.end.12, gf)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Wink1.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.foob.end.13, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TextEvent(ina, violet.foob.end.14, ina)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, violet.foob.end.15, boyfriend)

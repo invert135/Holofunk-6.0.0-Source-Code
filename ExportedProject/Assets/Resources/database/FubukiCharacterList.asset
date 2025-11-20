@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01489fa47b7642e4ef4cf6d3002bab66, type: 3}
+  m_Name: FubukiCharacterList
+  m_EditorClassIdentifier:
+  Resources:
+  - {fileID: 11400000, guid: 34616e1ed7e73264b9612fcf464f5f58, type: 2}
+  - {fileID: 11400000, guid: fe121448a1c5b684e876d0347e140d6a, type: 2}
+  - {fileID: 11400000, guid: 0717e7b5179e95e40af734b617c658d6, type: 2}
+  - {fileID: 11400000, guid: 50010235e0dd31c4586785ac352128b0, type: 2}
+  - {fileID: 11400000, guid: 7a360dce56bbf8747a6d4d7bd18fab1c, type: 2}

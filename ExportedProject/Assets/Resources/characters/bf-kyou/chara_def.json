@@ -1,0 +1,204 @@
+{
+	"atlas": "TenseiKenji",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": [
+				-29,
+				38
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": [
+				-34,
+				3
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": [
+				-5,
+				75
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": [
+				43,
+				0
+			]
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": [
+				-29,
+				37
+			]
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": [
+				-32,
+				0
+			]
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": [
+				-4,
+				79
+			]
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": [
+				43,
+				-1
+			]
+		},
+		{
+			"name": "idle-win",
+			"prefix": "BF winning idle dance",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},		
+		{
+			"name": "singUP-win",
+			"prefix": "BF NOTE UP Winning",
+			"frameRate": 24,
+			"offsets": [
+				-29,
+				38
+			]
+		},			
+		{
+			"name": "singRIGHT-win",
+			"prefix": "BF NOTE RIGHT Winning",
+			"frameRate": 24,
+			"offsets": [
+				-34,
+				3
+			]
+		},
+		{
+			"name": "singDOWN-win",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": [
+				-5,
+				75
+			]
+		},
+		{
+			"name": "singLEFT-win",
+			"prefix": "BF NOTE LEFT Winning",
+			"frameRate": 24,
+			"offsets": [
+				43,
+				0
+			]
+		},		
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": [
+				26,
+				22
+			]
+		},
+		{
+			"name": "heymiss",
+			"prefix": "BF HEY miss",
+			"frameRate": 24,
+			"offsets": [
+				27,
+				25
+			]
+		},
+		{
+			"name": "firstDeath",
+			"prefix": "BF dies",
+			"frameRate": 24,
+			"offsets": [
+				-12,
+				36
+			]
+		},
+		{
+			"name": "deathLoop",
+			"prefix": "BF Dead Loop",
+			"frameRate": 24,
+			"offsets": [
+				-12,
+				35
+			]
+		},
+		{
+			"name": "deathConfirm",
+			"prefix": "BF Dead confirm",
+			"frameRate": 24,
+			"offsets": [
+				-12,
+				35
+			]
+		},
+		{
+			"name": "scared",
+			"prefix": "BF idle shaking",
+			"frameRate": 24,
+			"loop": true,
+			"interrupt": false,
+			"offsets": [
+				-21,
+				0
+			]
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 430
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 305
+	},		
+	"healthColors": [
+		"0xFF1A3ECB"
+	],
+	"trailColor": "0xFF3967FF",
+	"leftFacing": true,
+	"hasWinning": true,
+	"initAnim": "idle",
+	"reflectionOffset": -110.0
+}

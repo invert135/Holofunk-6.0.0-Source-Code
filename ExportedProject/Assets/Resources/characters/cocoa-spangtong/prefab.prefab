@@ -1,0 +1,262 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1884202069794411
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4168597204975991}
+  - component: {fileID: 212569984681494206}
+  - component: {fileID: 95163958810494972}
+  - component: {fileID: 114051161590993158}
+  m_Layer: 0
+  m_Name: prefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4168597204975991
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884202069794411}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!212 &212569984681494206
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884202069794411}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: c225e953ee650f745be9657fe47e4434, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -432952393
+  m_SortingLayer: 1
+  m_SortingOrder: 2
+  m_Sprite: {fileID: 21300000, guid: bd0f2aa6abfad1841a7e43e681f69d7b, type: 2}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 7.76, y: 17.5}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &95163958810494972
+Animator:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884202069794411}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 39fbf22ec9e8e4a4f9ec57a85ad23724, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorControllerStateOnDisable: 0
+--- !u!114 &114051161590993158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884202069794411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69961dbbdcf3331bcd9c6f5555b7d067, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  chartFocus: 1
+  noteHeld: 0
+  missed: 0
+  data:
+    atlas: NEO-Idle/Coco_SPANG_TONG_NEO_Assets
+    animations:
+    - name: idle
+      atlas: NEO-Idle/Coco_SPANG_TONG_NEO_Assets
+      prefix: Neo Idle
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 1
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    - name: singUP
+      atlas: NEO-Poses-1/Coco_SPANG_TONG_NEO_Assets
+      prefix: Neo Up
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next: idle
+    - name: singRIGHT
+      atlas: NEO-Poses-2/Coco_SPANG_TONG_NEO_Assets
+      prefix: Neo Right
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next: idle
+    - name: singDOWN
+      atlas: NEO-Poses-1/Coco_SPANG_TONG_NEO_Assets
+      prefix: Neo Down
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next: idle
+    - name: singLEFT
+      atlas: NEO-Poses-2/Coco_SPANG_TONG_NEO_Assets
+      prefix: Neo Left
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next: idle
+    maxAnimFrame: 20
+    speakerChar: 0
+    icon:
+      losing: {fileID: 21300000, guid: 12e0d5c92c23cb8489ee0b05b163e156, type: 2}
+      neutral: {fileID: 21300000, guid: 0713d513fe1c5bd4f886918e3030c819, type: 2}
+      winning: {fileID: 21300000, guid: 423bba2ac1a0711438c064ca11dbff70, type: 2}
+    altIcon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    playerIcon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    playerAltIcon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    idleAnim:
+    - idle
+    idleBeat: 2
+    noteAnims:
+    - singLEFT
+    - singDOWN
+    - singUP
+    - singRIGHT
+    leftFacing: 0
+    healthColors:
+    - {r: 1, g: 0.68235296, b: 0.78431374, a: 7.0387604E+28}
+    - {r: 1, g: 0.9490196, b: 0.23529412, a: 1.493543E+19}
+    deathCharacter: {fileID: 0}
+    deathSound: {fileID: 8300000, guid: 05c65bb3c25e7e147932871c8a8dd169, type: 3}
+    deathMusicBPM: 100
+    deathMusic: {fileID: 8300000, guid: 84658c6f71ca2fd40992833e08e654b8, type: 3}
+    deathConfirm: {fileID: 8300000, guid: 86fbd8ff49012b1408bd34f6e4053a42, type: 3}
+  type: 0
+  CanIdle: 1
+  NoteAnimLocked: 0
+  currentAnim:
+  currentState:
+  animSuffix:
+  lastBeat: 0
+  losing: 0
+  winning: 0
+  forceWinning: 0
+  forceLosing: 0

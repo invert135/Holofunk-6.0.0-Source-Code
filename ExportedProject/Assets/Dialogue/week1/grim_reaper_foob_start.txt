@@ -1,0 +1,42 @@
+#prefab Persona
+
+ChangeBackgroundEvent(stage1, 0)
+SetBGMEvent(dialogue/p3_iwatodaidorm, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, calli, Calli Grin0000)
+CreateSpriteEvent(1, 200, 0, mio, mio_happy0000)
+CreateSpriteEvent(1, 500, 0, foob, foob_neutral0000)
+
+CreateOverlayEvent(0,0,p3_week1latenight_fubuki)
+
+#define chrCalliope 0
+#define chrMio 1
+#define chrFubuki 2
+
+ChangeSpriteEvent(chrMio, mio, mio_happy0000, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, grim_reaper.foob.start.0, calli)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Really0000)
+TextEvent(calliope_long, grim_reaper.foob.start.1, calli)
+
+ChangeSpriteFocusEvent(chrMio)
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+TextEvent(mio_long, grim_reaper.foob.start.2, gf)
+
+ChangeSpriteFocusEvent(chrFubuki)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+TextEvent(fubuki_long, grim_reaper.foob.start.3, boyfriend)
+
+ChangeSpriteFocusEvent(chrCalliope)
+ChangeSpriteEvent(chrCalliope, calli, Calli Smug0000)
+TextEvent(calliope_long, grim_reaper.foob.start.4, calli)
+
+ChangeSpriteFocusEvent(chrMio)
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+TextEvent(mio_long, grim_reaper.foob.start.5, gf)

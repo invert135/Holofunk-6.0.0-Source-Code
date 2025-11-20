@@ -1,0 +1,90 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stage1, 0)
+SetBGMEvent(pause, 0, 1.5)
+
+CreateSpriteEvent(1, 1920, 0, aloe2, AloeSidetilt Boast0000)
+CreateSpriteEvent(1, -1920, 0, nene, NeneDefault Cheery0000)
+
+#define chrAloe 0
+#define chrNene 1
+
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrAloe, false, 500, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrNene, false, -500, 0, 0, 0.8, OutQuint, false)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, tutorial.aloe.end.0, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeSidetilt Boast0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, tutorial.aloe.end.1, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+TextEvent(aloe, tutorial.aloe.end.2, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway AreYouSure0000)
+TextEvent(aloe, tutorial.aloe.end.3, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Bliss0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, tutorial.aloe.end.4, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+TextEvent(nene, tutorial.aloe.end.5, gf)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, tutorial.aloe.end.6, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, tutorial.aloe.end.7, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, tutorial.aloe.end.8, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, tutorial.aloe.end.9, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway Unsure0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, tutorial.aloe.end.10, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, tutorial.aloe.end.11, gf)
+TextEvent(nene, tutorial.aloe.end.12, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway ShySmile0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, tutorial.aloe.end.13, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeSidetilt Boast0000)
+TextEvent(aloe, tutorial.aloe.end.14, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, tutorial.aloe.end.15, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, tutorial.aloe.end.16, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Bliss0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, tutorial.aloe.end.17, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault BruhMoment0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, tutorial.aloe.end.18, boyfriend)

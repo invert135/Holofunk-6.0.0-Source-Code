@@ -1,0 +1,90 @@
+#prefab Ina
+
+ChangeBackgroundEvent(House_Night, 0)
+SetBGMEvent(dialogue/inaweek, 0, 1.5)
+
+CreateSpriteEvent(1, -500, -200, inaDrip, Ina_Happy.png)
+CreateSpriteEvent(1, 0, 0, nene, NeneDefault Cheery0000)
+CreateSpriteEvent(1, 500, 0, aloe, AloeSidetilt Flattered0000)
+
+#define chrIna 0
+#define chrNene 1
+#define chrAloe 2
+
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, true)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, violet.aloe.end.0, gf)
+
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.aloe.end.1, ina)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, violet.aloe.end.2, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.aloe.end.3, ina)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeAsideGlance10000)
+TextEvent(ina, violet.aloe.end.4, ina)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, violet.aloe.end.5, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+TextEvent(aloe, violet.aloe.end.6, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Bliss0000, true)
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning SoDone0000)
+TextEvent(aloe, violet.aloe.end.7, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault DontWorry0000)
+TextEvent(aloe, violet.aloe.end.8, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Wink1.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.aloe.end.9, ina)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Spooked0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, violet.aloe.end.10, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Heh.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.aloe.end.11, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TextEvent(ina, violet.aloe.end.12, ina)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, violet.aloe.end.13, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.aloe.end.14, ina)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLookingAway ShySmile0000) 
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, violet.aloe.end.15, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault DontWorry0000)
+TextEvent(aloe, violet.aloe.end.16, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, violet.aloe.end.17, gf)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Happy.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, violet.aloe.end.18, ina)

@@ -1,0 +1,152 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(black, 0)
+SetBGMEvent(dialogue/wind, 0, 1.5)
+
+CreateSpriteEvent(1, 0, 0, mio, mio_shock0000)
+CreateSpriteEvent(1, 500, 0, foob5, foob_sad10000)
+CreateSpriteEvent(1, -1800, 0, haato5, WhenThePizzaRollsAreTooHot0000)
+
+#define chrMio 0
+#define chrFubuki 1
+#define chrHaachama 2
+#define chrAction 3
+
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrHaachama, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.1, Linear, true)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, red_and_black.foob.end.0, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.1, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, red_and_black.foob.end.1, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, red_and_black.foob.end.2, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+ChangeBackgroundEvent(week5doorclosed, 0)
+TextEvent(fubuki, red_and_black.foob.end.3, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrMio, false, 100, 0, 0, 0.2, OutQuint, false)
+TextEvent(mio, red_and_black.foob.end.4, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+TweenSpriteAlphaEvent(chrHaachama, 1, 0, 0.1, Linear, true)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TweenSpriteEvent(chrHaachama, false, -500, 0, 0, 0.7, OutQuint, false)
+TextEvent(haachama, red_and_black.foob.end.5, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+TweenSpriteEvent(chrHaachama, false, -1800, 0, 0, 1.5, OutQuint, false)
+TweenSpriteAlphaEvent(chrHaachama, 0, 0, 0.1, Linear, true)
+TextEvent(mio, red_and_black.foob.end.6, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeBackgroundEvent(week5dooropen, 0)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrFubuki, false, 0, 0, 0, 0.2, OutQuint, false)
+TextEvent(fubuki, red_and_black.foob.end.7, boyfriend)
+
+SoundEvent(dialogue/sounds/undertale, 0.6, false)
+ChangeBackgroundEvent(white, 4.5)
+WaitForSecondsEvent(0.5)
+
+//slow white flash and audio cut here please ^^^^ (yes foob not showing up is intentional)
+
+ChangeBackgroundEvent(black, 0)
+TextEvent(fubuki, red_and_black.foob.end.8, boyfriend)
+
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.1, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, red_and_black.foob.end.9, boyfriend)
+
+ChangeBackgroundEvent(stage5mall, 0)
+TextEvent(fubuki, red_and_black.foob.end.10, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_frown0000)
+TextEvent(fubuki, red_and_black.foob.end.11, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_sad10000)
+TextEvent(fubuki, red_and_black.foob.end.12, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+SetBGMEvent(dialogue/yakuza_why, 0, 1.5)
+//TextEvent(, red_and_black.foob.end.13, [action])
+
+//[action] texts still dont work properly, the unity error says its due to a sound not playing or something
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, red_and_black.foob.end.14, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_sad20000)
+TextEvent(fubuki, red_and_black.foob.end.15, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_shock0000)
+TweenSpriteEvent(chrMio, false, -200, 0, 0, 0.2, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 200, 0, 0, 0.2, OutQuint, false)
+TextEvent(fubuki, red_and_black.foob.end.16, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrMio, mio, mio_sus0000)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.1, Linear, true)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, red_and_black.foob.end.17, gf)
+
+TextEvent(mio, red_and_black.foob.end.18, gf)
+
+TextEvent(mio, red_and_black.foob.end.19, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+ChangeSpriteEvent(chrFubuki, foob5, foob_sad30000)
+TextEvent(fubuki, red_and_black.foob.end.20, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+ChangeSpriteEvent(chrMio, mio, mio_frown0000)
+TextEvent(mio, red_and_black.foob.end.21, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+SetBGMEvent(dialogue/yakuza_sad, 0, 1.5)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, red_and_black.foob.end.22, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+TweenSpriteEvent(chrMio, false, -500, 0, 0, 0.2, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 500, 0, 0, 0.2, OutQuint, false)
+ChangeSpriteEvent(chrMio, mio, mio_smile0000)
+TextEvent(mio, red_and_black.foob.end.23, gf)
+
+ChangeSpriteEvent(chrMio, mio, mio_blush0000)
+TextEvent(mio, red_and_black.foob.end.24, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, red_and_black.foob.end.25, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_happy10000)
+TextEvent(fubuki, red_and_black.foob.end.26, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_happy20000)
+TextEvent(fubuki, red_and_black.foob.end.27, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, red_and_black.foob.end.28, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)

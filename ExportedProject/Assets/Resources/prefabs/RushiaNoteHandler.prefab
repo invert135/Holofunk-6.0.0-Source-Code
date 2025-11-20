@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1336403434001182
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4848528606754877}
+  - component: {fileID: 114245017513293889}
+  m_Layer: 0
+  m_Name: RushiaNoteHandler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4848528606754877
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336403434001182}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114245017513293889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336403434001182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c78181986213ba80978186bb445485, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  deathQuotes:
+  - {fileID: 8300000, guid: 753e2b8ee15665c4eb90649254705f27, type: 3}
+  noteSprites:
+  - {fileID: 21300000, guid: 604e4983ecfea4748bb88f4a592f2d1d, type: 2}
+  - {fileID: 21300000, guid: 29e74afae61a09349937e5a6bd31479f, type: 2}
+  - {fileID: 21300000, guid: 1483c8e9ea5d78341adb49d1bd55dab0, type: 2}
+  - {fileID: 21300000, guid: d6ce7b940eb6b96499971aba5b9233c6, type: 2}
+  tailSprites:
+  - {fileID: 2800000, guid: 3d3e28ff35af7104d811335889913570, type: 3}
+  - {fileID: 2800000, guid: d594c8e235fcb1544984827bbe832032, type: 3}
+  - {fileID: 2800000, guid: 7446c6d0c86c79c4a8dea763cacf8d40, type: 3}
+  - {fileID: 2800000, guid: 5f2de28f4de7b964095e5451e9336591, type: 3}
+  endSprites:
+  - {fileID: 21300000, guid: b5430759a36c09046a89d5c1c41a94be, type: 2}
+  - {fileID: 21300000, guid: 443d1cffd5696364f8acd898cd73fa2a, type: 2}
+  - {fileID: 21300000, guid: c1e53ed93a2f0dc45b4e3d7e018f6473, type: 2}
+  - {fileID: 21300000, guid: e4eaca2a880a85648b2c36a211ed80bc, type: 2}
+  HitDamage: 0.06
+  HoldDamage: 0.016

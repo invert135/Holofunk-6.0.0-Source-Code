@@ -1,0 +1,137 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stage3, 0)
+SetBGMEvent(dialogue/rooshbotanbgm, 0, 0.5)
+
+CreateSpriteEvent(1, -500, 0, botan, Smile2.png)
+CreateSpriteEvent(1, 0, 0, nene, NeneDefault Cheery0000)
+CreateSpriteEvent(1, 500, 0, aloe2, AloeSidetilt Boast0000)
+
+#define chrBotan 0
+#define chrNene 1
+#define chrAloe 2
+
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+ChangeSpriteEvent(chrBotan, botan, Smile2.png, true)
+TweenSpriteAlphaEvent(chrBotan, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, mercd.aloe.end.0, botan)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.1, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, mercd.aloe.end.2, gf)
+
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+ChangeSpriteEvent(chrAloe, aloe, AloeSidetilt Flattered0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.3, boyfriend)
+
+ChangeSpriteEvent(chrBotan, botan, Neutral2.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, mercd.aloe.end.4, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Neutral1.png, true)
+TextEvent(botan, mercd.aloe.end.5, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.6, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, mercd.aloe.end.7, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Smile2.png, true)
+TextEvent(botan, mercd.aloe.end.8, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLookingAway ShySmile0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.9, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, mercd.aloe.end.10, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Grin0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.11, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault BruhMoment0000)
+TextEvent(aloe, mercd.aloe.end.12, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault ObliviousFlip0000, true)
+ChangeSpriteEvent(chrBotan, botan, ConcernedGrin.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, mercd.aloe.end.13, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+TextEvent(botan, mercd.aloe.end.14, botan)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.15, boyfriend)
+
+ChangeSpriteEvent(chrBotan, botan, Neutral1.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, mercd.aloe.end.16, botan)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.17, boyfriend)
+
+ChangeSpriteEvent(chrBotan, botan, Worry.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, mercd.aloe.end.18, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning SoDone0000)
+ChangeSpriteEvent(chrBotan, botan, Neutral2.png, true)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.19, boyfriend)
+
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, mercd.aloe.end.20, botan)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault BruhMoment0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.21, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, mercd.aloe.end.22, gf)
+
+ChangeSpriteEvent(chrBotan, botan, Smile2.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, mercd.aloe.end.23, botan)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, mercd.aloe.end.24, gf)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.25, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning SoDone0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.26, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, mercd.aloe.end.27, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault BruhMoment0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, mercd.aloe.end.28, boyfriend)

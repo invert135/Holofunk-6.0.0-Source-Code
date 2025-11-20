@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc042e88a499bf5e0426c1ac149bf239, type: 3}
+  m_Name: Mio
+  m_EditorClassIdentifier:
+  Name: mio
+  RequireUnlock: 0
+  AllowInStory: 0
+  Icon: {fileID: 21300000, guid: 1c34528a445a2c6409b2ee1b03e34d2b, type: 2}
+  IconSelected: {fileID: 21300000, guid: 4374cb216ed96904d913770053ba7564, type: 2}
+  Sound: {fileID: 8300000, guid: 9a4404b7a859442419916e6b04bf629a, type: 3}
+  Overrides:
+  - Type: 0
+    Target: aloo
+    Replacement: mion
+  - Type: 0
+    Target: aloo-tutorial
+    Replacement: mion
+  - Type: 0
+    Target: aloo-no-necklace
+    Replacement: mion
+  - Type: 0
+    Target: aloo-car
+    Replacement: mion-car
+  - Type: 0
+    Target: aloo-nerd
+    Replacement: furbuki
+  - Type: 0
+    Target: naenae
+    Replacement: mion
+  - Type: 0
+    Target: naenae-speaker
+    Replacement: foob-speaker
+  - Type: 0
+    Target: naenae-speaker-christmas
+    Replacement: foob-speaker
+  - Type: 0
+    Target: naenae-jojo
+    Replacement: furmio
+  - Type: 0
+    Target: aloo-speaker
+    Replacement: foob-speaker
+  - Type: 0
+    Target: aloo-speaker-christmas
+    Replacement: foob-speaker
+  - Type: 0
+    Target: aloe
+    Replacement: mion
+  - Type: 0
+    Target: aloo-4
+    Replacement: mion
+  - Type: 0
+    Target: naenae-speaker-barstool
+    Replacement: foob-speaker-barstool
+  - Type: 0
+    Target: aloo-christmas
+    Replacement: mion
+  SongOverrides:
+  - SongName: totally-real-not-fake-tutorial
+    Stage: stage
+    CharacterCharts:
+    - Spawn: 0
+      Characters:
+      - naenae
+    - Spawn: 1
+      Characters:
+      - mion
+    - Spawn: 2
+      Characters:
+      - foob-speaker
+  - SongName: doog
+    Stage: nene_room
+    CharacterCharts:
+    - Spawn: 0
+      Characters:
+      - doog
+    - Spawn: 1
+      Characters:
+      - foob-ds
+  - SongName: detabarecat
+    Stage: onigiri
+    CharacterCharts:
+    - Spawn: 1
+      Characters:
+      - ogayu
+      - mion
+    - Spawn: 0
+      Characters:
+      - furbuki
+      - foob-ds

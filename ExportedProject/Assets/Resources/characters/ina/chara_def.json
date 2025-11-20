@@ -1,0 +1,77 @@
+{
+	"atlas": "ina-rp",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "Ina Idle",
+			"next": "idleLoop",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "idleLoop",
+			"prefix": "Ina Idle",
+			"loop": true,
+			"indices": [
+				11,
+				12
+			],
+			"frameRate": 12,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "Ina UP",
+			"frameRate": 24,
+			"offsets": [
+				-26,
+				6
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "Ina RIGHT",
+			"frameRate": 24,
+			"offsets": [
+				-24,
+				16
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "Ina DOWN",
+			"frameRate": 24,
+			"offsets": [
+				-3,
+				4
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "Ina LEFT",
+			"frameRate": 24,
+			"offsets": [
+				109,
+				4
+			]
+		}
+	],
+	"icon": "ina-rp",
+	"playerPos": {
+		"x": 760,
+		"y": 150
+	},
+	"scale": 1.0,
+	"holdLength": 6.1,
+	"healthColors": [
+		"0xFF33254C"
+	],
+	"leftFacing": false,
+	"initAnim": "idle"
+}

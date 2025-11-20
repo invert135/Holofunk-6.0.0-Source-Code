@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: Can You Test the Game?
+  artist: GGalactigal
+  week: 0
+  useVocals: 0
+  isEx: 0
+  freeplayDialogue: 0
+  IgnoreCharacter: 1
+  DisallowPlayOpponent: 1
+  RequireUnlock: 1
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 0
+  NewTag: 1
+  ClearFlags:
+  - UNLOCK_CHAR_boyfriend
+  - UNLOCK_CHAR_boyfriend_kyou
+  difficulties:
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: 0e6f7d48adb5d254ca9d28867fe128ab
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Special
+    color: {r: 0, g: 0, b: 0, a: 1}
+  initDifficulty: hard
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: aloo_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: aloo_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: 83b42fe16560f894896e1ec8540ea491
+    m_SubObjectName: nenealoe
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 0.9372549, g: 0.4431373, b: 0.6941177, a: 1}
+  loadingScreen:
+    m_AssetGUID: e5a9dfd9589fd7241ae81023088237fb
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 0}
+  PostSongDialogue: {fileID: 0}

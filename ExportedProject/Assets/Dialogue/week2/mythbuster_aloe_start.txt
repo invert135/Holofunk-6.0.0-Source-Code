@@ -1,0 +1,63 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stage2, 0)
+SetBGMEvent(dialogue/amesame, 0, 0.4)
+
+CreateSpriteEvent(1, -550, 0, gura, GuraNormal0000)
+CreateSpriteEvent(1, -250, 0, ame, AmeNormal0000)
+CreateSpriteEvent(1, 500, 0, nene, NeneDefault Bliss0000)
+
+#define chrGura 0
+#define chrWatson 1
+#define chrNene 2
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Bliss0000, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrGura)
+TextEvent(gura, mythbuster.aloe.start.0, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, mythbuster.aloe.start.1, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraTease0000)
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, mythbuster.aloe.start.2, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteEvent(chrWatson, ame, AmeSaltson A0000)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, mythbuster.aloe.start.3, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, mythbuster.aloe.start.4, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteEvent(chrWatson, ame, AmeSaltson B0000)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, mythbuster.aloe.start.5, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, mythbuster.aloe.start.6, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteEvent(chrWatson, ame, AmeSmug LookingAtGura0000)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, mythbuster.aloe.start.7, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraNani0000)
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, mythbuster.aloe.start.8, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Bliss0000, true)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0, Linear, false)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TextEvent(nene, mythbuster.aloe.start.9, gf)

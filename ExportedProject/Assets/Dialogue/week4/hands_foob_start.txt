@@ -1,0 +1,67 @@
+#prefab Yakuza
+
+ChangeBackgroundEvent(stage4bar, 0)
+SetBGMEvent(dialogue/yakuza_final, 0, 1.5)
+
+CreateSpriteEvent(1, -1800, 0, coco, DripWideGrin.png)
+CreateSpriteEvent(1, 1800, 0, mio, mio_smile0000)
+CreateSpriteEvent(1, 1800, 0, foob, foob_happy10000)
+
+#define chrCoco 0
+#define chrMio 1
+#define chrFubuki 2
+
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+DialogueBoxAnimationEvent(1, LeftSplash, true)
+
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TweenSpriteEvent(chrCoco, false, -500, 0, 0, 0.5, OutQuint, false)
+TextEvent(coco, hands.foob.start.0, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteEvent(chrCoco, coco, DripNormal.png)
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+
+DialogueBoxAnimationEvent(2, RightSplash, true)
+
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.2, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.2, Linear, false)
+TweenSpriteEvent(chrFubuki, false, 800, 0, 0, 1.7, OutQuint, false)
+TweenSpriteEvent(chrMio, false, 500, 0, 0, 2, OutQuint, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, hands.foob.start.1, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+ChangeSpriteEvent(chrMio, mio, mio_blush0000, true)
+TextEvent(mio, hands.foob.start.2, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+ChangeSpriteEvent(chrCoco, coco, DripGrin.png)
+TextEvent(coco, hands.foob.start.3, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+TextEvent(fubuki, hands.foob.start.4, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, DripNormal.png)
+TextEvent(coco, hands.foob.start.5, coco)
+
+ChangeSpriteEvent(chrCoco, coco, DripWideGrin.png)
+TextEvent(coco, hands.foob.start.6, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)

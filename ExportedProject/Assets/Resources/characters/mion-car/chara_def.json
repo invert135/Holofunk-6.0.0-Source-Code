@@ -1,0 +1,180 @@
+{
+	"atlas": "mion",
+	"animations": [
+		{
+			"condition": "player",
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"condition": "player",
+			"name": "danceLeft",
+			"prefix": "BF idle dance",
+			"indices": [0, 2, 4, 6, 8],
+			"frameRate": 12,
+			"offsets": [0, 0]
+		},
+		{
+			"condition": "player",
+			"name": "danceRight",
+			"prefix": "BF idle dance",
+			"indices": [14, 16, 18, 20, 22],
+			"frameRate": 12,
+			"offsets": [0, 0]
+		},
+		{
+			"condition": "player",
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": [
+				-42,
+				12
+			]
+		},
+		{
+			"condition": "player",
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": [
+				-56,
+				1
+			]
+		},
+		{
+			"condition": "player",
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": [
+				-34,
+				-35
+			]
+		},
+		{
+			"condition": "player",
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": [
+				15,
+				0
+			]
+		},
+		{
+			"condition": "player",
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": [
+				-39,
+				12
+			]
+		},
+		{
+			"condition": "player",
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": [
+				-53,
+				17
+			]
+		},
+		{
+			"condition": "player",
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": [
+				-27,
+				-34
+			]
+		},
+		{
+			"condition": "player",
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": [
+				16,
+				10
+			]
+		},
+		{
+			"condition": "player",
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": [
+				-36,
+				12
+			]
+		},
+		{
+			"condition": "player",
+			"name": "firstDeath",
+			"prefix": "BF dies",
+			"frameRate": 24,
+			"offsets": [
+				-9,
+				11
+			]
+		},
+		{
+			"condition": "player",
+			"name": "deathLoop",
+			"prefix": "BF Dead Loop",
+			"frameRate": 24,
+			"offsets": [
+				-8,
+				11
+			]
+		},
+		{
+			"condition": "player",
+			"name": "deathConfirm",
+			"prefix": "BF Dead confirm",
+			"frameRate": 24,
+			"offsets": [
+				-14,
+				11
+			]
+		},
+		{
+			"condition": "player",
+			"name": "scared",
+			"prefix": "BF idle shaking",
+			"frameRate": 24,
+			"loop": true,
+			"interrupt":false,
+			"offsets": [
+				0,
+				-5
+			]
+		}
+	],
+	"scale": 0.9,
+	"playerPos": {
+		"x": 710,
+		"y": 320
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 300
+	},
+	"icon": "mion",
+	"healthColors": [
+		"0xFFA01E1E"
+	],
+	"trailColor": "0xFFA01E1E",
+	"leftFacing": true,
+	"initAnim": "idle",
+	"reflectionOffset": -125.0
+}

@@ -1,0 +1,141 @@
+#prefab Yakuza
+
+ChangeBackgroundEvent(stage3, 0)
+SetBGMEvent(dialogue/wind, 0, 1.5)
+
+CreateSpriteEvent(1, 1920, 0, botan2, ButtonNeutral0000)
+CreateSpriteEvent(1, 1800, 0, nene2, NeneDefault Grin0000)
+CreateSpriteEvent(1, -1920, 0, aloe4, AloeDefault Neutral0000)
+CreateSpriteEvent(1, -1800, 0, coco, DripWideGrin.png)
+CreateSpriteEvent(1, -1920, 0, kanata, Kanata.png0000)
+
+#define chrBotan 0
+#define chrNene 1
+#define chrAloe 2
+#define chrCoco 3
+#define chrKanata 4
+
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrNene, nene2, NeneDefault Grin0000, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrKanata, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+DialogueBoxAnimationEvent(2, RightSplash, true)
+
+TweenSpriteEvent(chrBotan, false, 500, 0, 0, 1, OutQuint, false)
+ChangeSpriteFocusEvent(chrBotan, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning Tired0000, true)
+TextEvent(botan, hands.aloe.start.0, botan)
+ChangeSpriteFocusEvent(chrBotan, false, false)
+
+DialogueBoxAnimationEvent(1, LeftSplash, true)
+
+TweenSpriteEvent(chrAloe, false, -500, 0, 0, 1, OutQuint, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, hands.aloe.start.1, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrBotan, false, true)
+ChangeSpriteEvent(chrBotan, botan2, ButtonConcern0000)
+TextEvent(botan, hands.aloe.start.2, botan)
+ChangeSpriteFocusEvent(chrBotan, false, false)
+
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0.2, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0.2, Linear, false)
+
+DialogueBoxAnimationEvent(1, LeftSplashClose, false)
+DialogueBoxAnimationEvent(2, RightSplashClose, true)
+
+ChangeBackgroundEvent(black, 0.2)
+WaitForSecondsEvent(0.2)
+//TextEvent(, hands.aloe.start.3, [action])
+
+ChangeBackgroundEvent(stage4bar, 0.2)
+SetBGMEvent(dialogue/yakuza_final, 0.25, 1.5)
+WaitForSecondsEvent(0.2)
+
+DialogueBoxAnimationEvent(1, LeftSplash, true)
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TweenSpriteEvent(chrCoco, false, -500, 0, 0, 1.5, OutQuint, false)
+TextEvent(coco, hands.aloe.start.4, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+DialogueBoxAnimationEvent(2, RightSplash, true)
+
+ChangeSpriteEvent(chrCoco, coco, DripNormal.png)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TweenSpriteEvent(chrNene, false, 500, 0, 0, 0.5, OutQuint, false)
+TextEvent(nene, hands.aloe.start.5, gf)
+
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+SetSpritePositionEvent(chrAloe, 1800, 0)
+ChangeSpriteEvent(chrAloe, aloe4, AloeDefault Neutral0000)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0, Linear, true)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TweenSpriteEvent(chrNene, false, 400, 0, 0.2, 0.4, OutQuint, false)
+TweenSpriteEvent(chrAloe, false, 700, 0, 0, 0.5, OutQuint, false)
+TextEvent(aloe, hands.aloe.start.6, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, DripGrin.png)
+TextEvent(coco, hands.aloe.start.7, coco)
+
+ChangeSpriteEvent(chrCoco, coco, DripNormal.png)
+TextEvent(coco, hands.aloe.start.8, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning Teary0000)
+TextEvent(aloe, hands.aloe.start.9, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, DripWideGrin.png)
+TextEvent(coco, hands.aloe.start.10, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning TearySmile0000)
+TextEvent(aloe, hands.aloe.start.11, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrNene, nene2, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TextEvent(nene, hands.aloe.start.12, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, DripGrin.png)
+TextEvent(coco, hands.aloe.start.13, coco)
+
+ChangeSpriteEvent(chrCoco, coco, DripNormal.png, true)
+TextEvent(coco, hands.aloe.start.14, coco)
+
+TweenSpriteEvent(chrKanata, false, -800, 0, 0, 1, OutQuint, false)
+TweenSpriteEvent(chrCoco, false, -500, 0, 0.5, 0.5, OutQuint, false)
+TweenSpriteAlphaEvent(chrKanata, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrKanata, false, true)
+TextEvent(kanata, hands.aloe.start.15, kanata)
+ChangeSpriteFocusEvent(chrKanata, false, false)
+
+TweenSpriteEvent(chrKanata, false, -1800, 0, 0, 1, OutQuint, false)
+TweenSpriteEvent(chrCoco, false, -500, 0, 0, 0.2, OutQuint, false)
+TweenSpriteAlphaEvent(chrKanata, 0, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+ChangeSpriteEvent(chrCoco, coco, DripWideGrin.png)
+TextEvent(coco, hands.aloe.start.16, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe4, AloeSidetilt Boast0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, hands.aloe.start.17, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)

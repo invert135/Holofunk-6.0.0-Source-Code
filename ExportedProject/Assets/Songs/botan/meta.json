@@ -1,0 +1,31 @@
+{
+	"name": "Botan",
+	"artist": "Original: KawaiSprite\nArrange: SaltyHotcakes",
+	"week": 3,
+	"difficulties": [
+		{
+			"name": "easy",
+			"chart": "botan-easy",
+			"charter": "Ninjamuffin99",
+			"displayName": "Easy"
+		},
+		{
+			"name": "normal",
+			"chart": "botan",
+			"charter": "Ninjamuffin99",
+			"displayName": "Normal"
+		},
+		{
+			"name": "hard",
+			"chart": "botan-hard",
+			"charter": "Ninjamuffin99",
+			"displayName": "Hard"
+		}
+	],
+	"initDifficulty": "normal",
+	"icon": "button_foob",
+	"background": "botan",
+	"colors": [
+		"0xFFC5E9F8"
+	]
+}

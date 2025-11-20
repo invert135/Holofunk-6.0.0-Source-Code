@@ -1,0 +1,183 @@
+#prefab HololivePersonaFubuki
+
+ChangeBackgroundEvent(stage5mall, 0)
+SetBGMEvent(dialogue/p3_palownianmall, 0, 1.5)
+ChangeDialogueBoxSetEvent(1)
+
+CreateSpriteEvent(1, 0, 0, ina, Scared.png)
+CreateSpriteEvent(1, -600, 0, calli5, DripMas Normal0000)
+CreateSpriteEvent(1, -350, 0, kiara, DripmasNormal.png)
+CreateSpriteEvent(1, 350, 0, mio, mio_sus0000)
+CreateSpriteEvent(1, 650, 0, foob5, foob_happy20000)
+CreateSpriteEvent(1, -500, 0, haato5, Menacing0000, 0)
+
+CreateOverlayEvent(0,0,p3_week5evening_fubuki)
+
+#define chrIna 0
+#define chrCalliope 1
+#define chrKiara 2
+#define chrMio 3
+#define chrFubuki 4
+#define chrHaachama 5
+
+ChangeSpriteEvent(chrIna, ina, Scared.png, true)
+ChangeSpriteEvent(chrMio, mio, mio_sus0000, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrKiara)
+TextEvent(kiara, red_and_black.foob.start.0, kiara)
+
+TweenSpriteEvent(chrKiara, false, -200, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrKiara, kiara, DripmasLovestruck.png, true)
+TextEvent(kiara, red_and_black.foob.start.1, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Uh0000)
+TextEvent(calliope, red_and_black.foob.start.2, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+ChangeSpriteEvent(chrKiara, kiara, DripmasWorry.png, true)
+TextEvent(kiara, red_and_black.foob.start.3, kiara)
+
+ChangeSpriteEvent(chrKiara, kiara, DripmasAngry.png, true)
+TextEvent(kiara, red_and_black.foob.start.4, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Uh0000)
+TextEvent(calliope, red_and_black.foob.start.5, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+ChangeSpriteEvent(chrKiara, kiara, DripmasWorry.png, true)
+TextEvent(kiara, red_and_black.foob.start.6, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Huh0000)
+TextEvent(calliope, red_and_black.foob.start.7, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+ChangeSpriteEvent(chrKiara, kiara, DripmasAngry.png, true)
+TextEvent(kiara, red_and_black.foob.start.8, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrKiara, kiara, DripmasWorry.png, true)
+TextEvent(calliope, red_and_black.foob.start.9, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Grin0000)
+ChangeSpriteEvent(chrKiara, kiara, DripmasShocked.png, true)
+TextEvent(calliope, red_and_black.foob.start.10, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TextEvent(kiara, red_and_black.foob.start.11, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Huh0000)
+TextEvent(calliope, red_and_black.foob.start.12, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Grin0000)
+TextEvent(calliope, red_and_black.foob.start.13, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Embarrassed0000)
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TweenSpriteEvent(chrKiara, false, -1800, 0, 0.2, 2, OutQuint, false)
+TweenSpriteAlphaEvent(chrKiara, 0, 0.2, 0.4, Linear, false)
+
+TextEvent(kiara, red_and_black.foob.start.14, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas NotLikeThis0000)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TweenSpriteEvent(chrCalliope, false, -1800, 0, 0.2, 2, OutQuint, false)
+TweenSpriteAlphaEvent(chrCalliope, 0, 0.2, 0.4, Linear, false)
+TextEvent(calliope, red_and_black.foob.start.15, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+TweenSpriteEvent(chrMio, false, 200, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 500, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrIna, false, -500, 0, 0, 0.8, OutQuint, false)
+
+// Back to Hololive mode
+TweenSpriteAlphaEvent(0, 0, 0, 0.4, Linear, true, true)
+ChangeDialogueBoxSetEvent(0)
+
+ChangeSpriteEvent(chrIna, ina, Normal.png)
+ChangeSpriteFocusEvent(chrIna, false, true)
+TextEvent(ina, red_and_black.foob.start.16, ina)
+
+ChangeSpriteEvent(chrIna, ina, Smile.png)
+TextEvent(ina, red_and_black.foob.start.17, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, red_and_black.foob.start.18, boyfriend)
+
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0, Linear, true)
+SoundEvent(dialogue/sounds/lights_off, 0.5)
+ChangeBackgroundEvent(black, 0)
+SetBGMEvent(dialogue/wind, 0, 1.5)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_deadinside0000)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+TextEvent(fubuki, red_and_black.foob.start.19, boyfriend)
+
+TextEvent(fubuki, red_and_black.foob.start.20, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, red_and_black.foob.start.21, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+ChangeSpriteEvent(chrFubuki, foob5, foob_happy20000)
+TextEvent(fubuki, red_and_black.foob.start.22, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+ChangeSpriteEvent(chrMio, mio, mio_sus0000, true)
+TextEvent(mio, red_and_black.foob.start.23, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+TweenSpriteAlphaEvent(chrHaachama, 1, 0, 1, Linear, true)
+ChangeBackgroundEvent(stage5hcm, 1)
+SetBGMEvent(dialogue/haachama, 0, 0.5)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+ChangeSpriteEvent(chrHaachama, haato5, HCMUnSmile0000)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+TextEvent(haachama, red_and_black.foob.start.24, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, red_and_black.foob.start.25, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_yes0000)
+TweenSpriteEvent(chrMio, false, 500, 0, 0, 0.5, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 200, 0, 0, 0.5, OutQuint, false)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, red_and_black.foob.start.26, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+ChangeSpriteEvent(chrHaachama, haato5, WhenThePizzaRollsAreTooHot0000)
+ChangeSpriteEvent(chrFubuki, foob5, foob_neutral0000)
+TextEvent(haachama, red_and_black.foob.start.27, haato)
+
+ChangeSpriteEvent(chrHaachama, haato5, Manic0000)
+TextEvent(haachama, red_and_black.foob.start.28, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+ChangeSpriteEvent(chrFubuki, foob5, foob_happy10000)
+TextEvent(fubuki, red_and_black.foob.start.29, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)

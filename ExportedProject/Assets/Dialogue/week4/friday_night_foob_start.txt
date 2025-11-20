@@ -1,0 +1,136 @@
+#prefab Yakuza
+
+ChangeBackgroundEvent(stage3, 0)
+SetBGMEvent(dialogue/wind, 0, 1.5)
+
+CreateSpriteEvent(1, 500, 0, coco, DripSomber.png)
+CreateSpriteEvent(1, -500, 0, kanata, Kanata.png0000)
+CreateSpriteEvent(1, 1800, 0, mio, mio_smile0000)
+CreateSpriteEvent(1, 1800, 0, foob, foob_happy10000)
+
+#define chrCoco 0
+#define chrKanata 1
+#define chrMio 2
+#define chrFubuki 3
+
+ChangeSpriteEvent(chrCoco, coco, DripSomber.png, true)
+
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrKanata, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+DialogueBoxAnimationEvent(2, RightSplash, true)
+
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, friday_night.foob.start.0, coco)
+
+TextEvent(coco, friday_night.foob.start.1, coco)
+
+ChangeSpriteEvent(chrCoco, coco, DripNormal.png, true)
+TextEvent(coco, friday_night.foob.start.2, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+DialogueBoxAnimationEvent(1, LeftSplash, true)
+
+ChangeSpriteFocusEvent(chrKanata, false, true)
+TweenSpriteAlphaEvent(chrKanata, 1, 0, 0.2, Linear, true)
+TextEvent(kanata, friday_night.foob.start.3, kanata)
+
+ChangeSpriteEvent(chrKanata, kanata, KanataSmile0000)
+TextEvent(kanata, friday_night.foob.start.4, kanata)
+ChangeSpriteFocusEvent(chrKanata, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, DripNormal.png, true)
+TextEvent(coco, friday_night.foob.start.5, coco)
+
+ChangeSpriteEvent(chrCoco, coco, DripSomber.png)
+ChangeSpriteEvent(chrKanata, kanata, KanataSuprised0000)
+TextEvent(coco, friday_night.foob.start.6, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+SetBGMEvent(dialogue/yakuza_start, 0, 1.5)
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+TweenSpriteAlphaEvent(chrKanata, 0, 0, 0.2, Linear, false)
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0.2, Linear, true)
+TweenSpriteEvent(chrCoco, false, -500, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.2, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.2, Linear, true)
+TweenSpriteEvent(chrMio, false, 500, 0, 0, 0.5, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 800, 0, 0, 0.5, OutQuint, false)
+TextEvent(fubuki, friday_night.foob.start.7, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, DripGrin.png)
+TextEvent(coco, friday_night.foob.start.8, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+TextEvent(fubuki, friday_night.foob.start.9, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, DripSomber.png)
+TextEvent(coco, friday_night.foob.start.10, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+TextEvent(mio, friday_night.foob.start.11, gf)
+
+TextEvent(mio, friday_night.foob.start.12, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, friday_night.foob.start.13, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, friday_night.foob.start.14, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, friday_night.foob.start.15, coco)
+
+ChangeSpriteEvent(chrCoco, coco, DripGrin.png)
+TextEvent(coco, friday_night.foob.start.16, coco)
+
+ChangeSpriteEvent(chrCoco, coco, DripWideGrin.png)
+TextEvent(coco, friday_night.foob.start.17, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+//TweenSpriteEvent(chrCoco, false, -200, 0, 0, 0.5, OutQuint, false)
+ChangeSpriteEvent(chrKanata, kanata, KanataNeutral0000)
+ChangeSpriteEvent(chrCoco, coco, DripNormal.png)
+TweenSpriteEvent(chrKanata, false, -950, 0, 0, 0, Linear, true)
+TweenSpriteEvent(chrKanata, false, -800, 0, 0, 0.5, OutQuint, false)
+TweenSpriteAlphaEvent(chrKanata, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrKanata, false, true)
+TextEvent(kanata, friday_night.foob.start.18, kanata)
+ChangeSpriteFocusEvent(chrKanata, false, false)
+
+TweenSpriteEvent(chrKanata, false, -950, 0, 0, 0.5, OutQuint, false)
+TweenSpriteAlphaEvent(chrKanata, 0, 0, 0.2, Linear, true)
+ChangeSpriteEvent(chrMio, mio, mio_happy0000)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TweenSpriteEvent(chrMio, false, 400, 0, 0, 0.5, OutQuint, false)
+TweenSpriteEvent(chrCoco, false, -500, 0, 0, 0.5, OutQuint, false)
+TextEvent(mio, friday_night.foob.start.19, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+TextEvent(fubuki, friday_night.foob.start.20, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)

@@ -1,0 +1,158 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(stage2, 0)
+SetBGMEvent(dialogue/amesame, 0, 0.4)
+
+CreateSpriteEvent(1, -1920, 0, gura, GuraNormal0000)
+CreateSpriteEvent(1, -1920, 0, ame, AmeNormal0000)
+CreateSpriteEvent(1, 1920, 0, mio, mio_sus0000)
+CreateSpriteEvent(1, 1920, 0, foob, foob_neutral0000)
+
+CreateOverlayEvent(0, 0, slide1)
+CreateOverlayEvent(0, 0, slide2)
+CreateOverlayEvent(0, 0, slide3)
+CreateOverlayEvent(0, 0, slide4)
+CreateOverlayEvent(0, 0, slide5)
+CreateOverlayEvent(0, 0, slide6)
+TweenSpriteAlphaEvent(0, 0, 0, 0, Linear, true, true)
+TweenSpriteAlphaEvent(1, 0, 0, 0, Linear, true, true)
+TweenSpriteAlphaEvent(2, 0, 0, 0, Linear, true, true)
+TweenSpriteAlphaEvent(3, 0, 0, 0, Linear, true, true)
+TweenSpriteAlphaEvent(4, 0, 0, 0, Linear, true, true)
+TweenSpriteAlphaEvent(5, 0, 0, 0, Linear, true, true)
+
+#define chrGura 0
+#define chrWatson 1
+#define chrMio 2
+#define chrFubuki 3
+
+TweenSpriteAlphaEvent(chrGura, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrWatson, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrMio, mio, mio_sus0000, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteEvent(chrGura, false, -550, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrWatson, false, -250, 0, 0, 0.8, OutQuint, false)
+TweenSpriteAlphaEvent(chrGura, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrWatson, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrWatson)
+TextEvent(amelia, sharkventure.foob.start.0, ame)
+
+ChangeSpriteFocusEvent(chrGura)
+TextEvent(gura, sharkventure.foob.start.1, gura)
+
+ChangeSpriteFocusEvent(chrWatson)
+TextEvent(amelia, sharkventure.foob.start.2, ame)
+
+SoundEvent(dialogue/sounds/lights_off, 0.6, false)
+ChangeBackgroundEvent(black, 0)
+SetBGMEvent(dialogue/silence, 0.4, 0)
+ChangeSpriteEvent(chrGura, gura, GuraSpooked0000)
+ChangeSpriteEvent(chrWatson, ame, AmeSpooked0000)
+ChangeSpriteFocusEvent(chrGura)
+TextEvent(gura, sharkventure.foob.start.3, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+TweenSpriteEvent(chrFubuki, false, 500, 0, 0, 0.8, OutQuint, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, sharkventure.foob.start.4, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraNormal0000)
+ChangeSpriteEvent(chrWatson, ame, AmeNormal0000)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, sharkventure.foob.start.5, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, sharkventure.foob.start.6, boyfriend)
+TextEvent(fubuki, sharkventure.foob.start.7, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+TweenSpriteEvent(chrMio, false, 200, 0, 0, 0.8, OutQuint, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, sharkventure.foob.start.8, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+TweenSpriteAlphaEvent(chrWatson, 0, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrGura, 0, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0.4, Linear, false)
+
+//TextEvent(, sharkventure.foob.start.9, [action])
+TweenSpriteAlphaEvent(0, 1, 0, 0.4, Linear, true, true)
+WaitForInputEvent()
+
+TweenSpriteAlphaEvent(1, 1, 0, 0, Linear, false, true)
+TweenSpriteAlphaEvent(0, 0, 0, 0, Linear, true, true)
+WaitForInputEvent()
+
+TweenSpriteAlphaEvent(2, 1, 0, 0, Linear, false, true)
+TweenSpriteAlphaEvent(1, 0, 0, 0, Linear, true, true)
+WaitForInputEvent()
+
+TweenSpriteAlphaEvent(3, 1, 0, 0, Linear, false, true)
+TweenSpriteAlphaEvent(2, 0, 0, 0, Linear, true, true)
+WaitForInputEvent()
+
+TweenSpriteAlphaEvent(4, 1, 0, 0, Linear, false, true)
+TweenSpriteAlphaEvent(3, 0, 0, 0, Linear, true, true)
+WaitForInputEvent()
+
+TweenSpriteAlphaEvent(4, 0, 0, 0, Linear, false, true)
+TweenSpriteAlphaEvent(5, 1, 0, 0, Linear, true, true)
+WaitForInputEvent()
+
+TweenSpriteAlphaEvent(5, 0, 0, 0.4, Linear, false, true)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_blank0000)
+TweenSpriteAlphaEvent(chrWatson, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrGura, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, sharkventure.foob.start.10, boyfriend)
+
+SetBGMEvent(dialogue/amesame, 0, 0.4)
+ChangeBackgroundEvent(stage2, 0.4)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_frown0000)
+TextEvent(fubuki, sharkventure.foob.start.11, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+TextEvent(mio, sharkventure.foob.start.12, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_glass0000)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, sharkventure.foob.start.13, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraWhat0000)
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, sharkventure.foob.start.14, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_frown0000)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, sharkventure.foob.start.15, boyfriend)
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+TextEvent(fubuki, sharkventure.foob.start.16, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrWatson, ame, AmeHyped0000)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, sharkventure.foob.start.17, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraNani0000)
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, sharkventure.foob.start.18, gura)

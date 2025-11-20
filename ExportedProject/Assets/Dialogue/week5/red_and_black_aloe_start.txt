@@ -1,0 +1,161 @@
+#prefab HololivePersona
+
+ChangeBackgroundEvent(stage5mall, 0)
+SetBGMEvent(dialogue/p3_palownianmall, 0, 1.5)
+ChangeDialogueBoxSetEvent(1)
+
+CreateSpriteEvent(1, 1500, 0, nene5, NeneDefault Grin0000)
+CreateSpriteEvent(1, -600, 0, calli5, DripMas Huh0000)
+CreateSpriteEvent(1, 100, 0, ina, BeardlessScared.png)
+CreateSpriteEvent(1, 500, 0, aloe5, AloeLeaning SoDone0000)
+CreateSpriteEvent(1, -300, 0, kiara, DripmasWorry.png)
+CreateSpriteEvent(1, -1800, 0, haato5, HCMSmile0000)
+
+#define chrNene 0
+#define chrCalliope 1
+#define chrIna 2
+#define chrAloe 3
+#define chrKiara 4
+#define chrHaachama 5
+
+CreateOverlayEvent(0,0,p3_week5evening)
+CreateOverlayEvent(0,0,evoker)
+TweenSpriteAlphaEvent(1, 0, 0, 0, Linear, true, true)
+TweenSpriteAlphaEvent(chrHaachama, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrIna, ina, Ded.png, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrAloe, true, true)
+TextEvent(aloe, red_and_black.aloe.start.0, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, red_and_black.aloe.start.1, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+//TextEvent(, red_and_black.aloe.start.2, [action])
+
+SetBGMEvent(dialogue/silence, 0.5, 0)
+WaitForSecondsEvent(0.5)
+ChangeSpriteEvent(chrIna, ina, BeardlessScared.png, true)
+SoundEvent(dialogue/sounds/rip, 1, true)
+WaitForSecondsEvent(1.5)
+
+SetBGMEvent(dialogue/p3_palownianmall, 0, 1.5)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Uh0000)
+TextEvent(calliope, red_and_black.aloe.start.3, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+TextEvent(ina, red_and_black.aloe.start.4, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Normal0000)
+TextEvent(calliope, red_and_black.aloe.start.5, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrIna, false, true)
+ChangeSpriteEvent(chrIna, ina, BeardlessDed.png, true)
+TextEvent(ina, red_and_black.aloe.start.6, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Huh0000)
+TextEvent(calliope, red_and_black.aloe.start.7, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+ChangeSpriteEvent(chrKiara, kiara, DripmasShocked.png)
+TweenSpriteAlphaEvent(chrKiara, 1, 0, 0.1, Linear, true)
+TextEvent(kiara, red_and_black.aloe.start.8, kiara)
+
+ChangeSpriteEvent(chrKiara, kiara, DripmasAngry.png)
+TextEvent(kiara, red_and_black.aloe.start.9, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Embarrassed0000)
+ChangeSpriteEvent(chrKiara, kiara, DripmasWorry.png)
+TextEvent(calliope, red_and_black.aloe.start.10, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas NotLikeThis0000)
+TweenSpriteEvent(chrCalliope, false, -1800, 0, 0, 2.2, OutQuint, false)
+ChangeSpriteEvent(chrKiara, kiara, DripmasShocked.png, true)
+TextEvent(calliope, red_and_black.aloe.start.11, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TweenSpriteAlphaEvent(chrCalliope, 0, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrKiara, kiara, DripmasAngry.png, true)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0.1, Linear, true)
+TextEvent(kiara, red_and_black.aloe.start.12, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TweenSpriteEvent(chrKiara, false, -1800, 0, 0, 1.2, OutQuint, false)
+TweenSpriteAlphaEvent(chrKiara, 1, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeDefault Neutral0000)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.1, Linear, true)
+TweenSpriteAlphaEvent(0, 0, 0, 0.2, Linear, false, true)
+ChangeDialogueBoxSetEvent(0)
+TextEvent(aloe, red_and_black.aloe.start.13, boyfriend)
+
+SoundEvent(dialogue/sounds/evidence, 0.7, false)
+TweenSpriteAlphaEvent(1, 1, 0, 0.4, Linear, false, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeDefault DontWorry0000)
+TextEvent(aloe, red_and_black.aloe.start.14, boyfriend)
+TweenSpriteAlphaEvent(1, 0, 0, 0.4, Linear, false, true)
+
+ChangeSpriteEvent(chrAloe, aloe5, AloeDefault Grin0000)
+TextEvent(aloe, red_and_black.aloe.start.15, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe5, AloeDefault BruhMoment0000)
+TextEvent(aloe, red_and_black.aloe.start.16, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TweenSpriteEvent(chrHaachama, false, -500, 0, 0, 1, OutQuint, false)
+TweenSpriteEvent(chrAloe, false, 1800, 0, 0, 1, OutQuint, true)
+TweenSpriteAlphaEvent(chrHaachama, 1, 0, 1.5, Linear, false)
+TextEvent(haachama, red_and_black.aloe.start.17, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrNene, nene5, NeneDefault Grin0000, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Shocked0000)
+TweenSpriteEvent(chrHaachama, false, -1800, 0, 0, 1, OutQuint, false)
+TweenSpriteEvent(chrAloe, false, 500, 0, 0, 1, OutQuint, false)
+TweenSpriteEvent(chrNene, false, 200, 0, 0, 1, OutQuint, false)
+TextEvent(aloe, red_and_black.aloe.start.18, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+ChangeSpriteEvent(chrHaachama, haato5, HCMHandsTogether0000)
+TweenSpriteEvent(chrHaachama, false, -500, 0, 0, 1, OutQuint, false)
+TextEvent(haachama, red_and_black.aloe.start.19, haato)
+
+SetBGMEvent(dialogue/silence, 1.5, 0)
+ChangeBackgroundEvent(black, 1.5)
+ChangeSpriteEvent(chrNene, nene5, NeneDefault Spooked0000, true)
+ChangeSpriteEvent(chrHaachama, haato5, HCMUnSmile0000)
+TextEvent(haachama, red_and_black.aloe.start.20, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrHaachama, haato5, HCMNeutral0000)
+ChangeSpriteEvent(chrAloe, aloe5, AloeSidetilt Flattered0000)
+TextEvent(aloe, red_and_black.aloe.start.21, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeBackgroundEvent(stage5hcm, 1.5)
+SetBGMEvent(dialogue/haachama, 0, 0.5)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+ChangeSpriteEvent(chrHaachama, haato5, Manic0000)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Shocked0000)
+TextEvent(haachama, red_and_black.aloe.start.22, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)

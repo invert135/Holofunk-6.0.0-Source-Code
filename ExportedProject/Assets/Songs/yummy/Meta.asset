@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: Yummy!
+  artist: "Original: Nekomata Okayu\nArrange: GGalactigal"
+  week: 7
+  useVocals: 1
+  isEx: 0
+  freeplayDialogue: 0
+  IgnoreCharacter: 1
+  DisallowPlayOpponent: 0
+  RequireUnlock: 1
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 0
+  NewTag: 1
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: easy
+    chart:
+      m_AssetGUID: bf9c4d170ddfa4b4ca2b0dfb0a5b94d1
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Chompo
+    displayName: Easy
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: normal
+    chart:
+      m_AssetGUID: 9e7f651f7e439bf458a43987e68c2660
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Chompo
+    displayName: Normal
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: b926e666ff11f6d4aa94760c32976e0a
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Chompo
+    displayName: Hard
+    color: {r: 0, g: 0, b: 0, a: 1}
+  initDifficulty: normal
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: ogayu_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: ogayu_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: e5d99527135137f4d829d501aa52428b
+    m_SubObjectName: okayu
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 0.854902, g: 0.5490196, b: 0.8352941, a: 1}
+  loadingScreen:
+    m_AssetGUID: fdbfd11c8d223aa47abccaee10ae9f61
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 11400000, guid: f2674958d3e9a434c9a3127ef2270f90, type: 2}
+  PostSongDialogue: {fileID: 0}

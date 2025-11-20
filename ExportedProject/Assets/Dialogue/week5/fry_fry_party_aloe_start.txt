@@ -1,0 +1,193 @@
+#prefab HololivePersona
+
+ChangeBackgroundEvent(stage5mall, 0)
+SetBGMEvent(dialogue/p3_palownianmall, 0, 1.5)
+ChangeDialogueBoxSetEvent(1)
+
+CreateSpriteEvent(1, 300, 0, nene5, NeneDefault Grin0000)
+CreateSpriteEvent(1, 600, 0, aloe5, AloeSidetilt Boast0000)
+CreateSpriteEvent(1, -600, 0, calli5, Dripmas Grin0000)
+CreateSpriteEvent(1, -300, 0, kiara, DripmasLovestruck.png)
+CreateSpriteEvent(1, -1920, 0, ina, Ded.png)
+
+#define chrNene 0
+#define chrAloe 1
+#define chrCalliope 2
+#define chrKiara 3
+#define chrIna 4
+#define chrAction 5
+
+CreateOverlayEvent(0,0,p3_week5evening)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrNene, nene5, NeneDefault Grin0000, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrKiara, true, true)
+TextEvent(kiara, fry_fry_party.aloe.start.0, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, fry_fry_party.aloe.start.1, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, fry_fry_party.aloe.start.2, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+TweenSpriteEvent(chrKiara, false, -300, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteEvent(chrKiara, kiara, DripmasNormal.png, true)
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TextEvent(kiara, fry_fry_party.aloe.start.3, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Huh0000)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Shocked0000)
+ChangeSpriteEvent(chrKiara, kiara, DripmasWorry.png, true)
+TextEvent(calliope, fry_fry_party.aloe.start.4, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Smug0000)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning SoDone0000)
+TextEvent(calliope, fry_fry_party.aloe.start.5, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteEvent(chrKiara, kiara, DripmasShocked.png, true)
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TextEvent(kiara, fry_fry_party.aloe.start.6, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Huh0000)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+ChangeSpriteEvent(chrKiara, kiara, DripmasWorry.png, true)
+TextEvent(calliope, fry_fry_party.aloe.start.7, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Gun Sadistic0000)
+TextEvent(calliope, fry_fry_party.aloe.start.8, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, fry_fry_party.aloe.start.9, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe5, AloeDefault DontWorry0000)
+TextEvent(aloe, fry_fry_party.aloe.start.10, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrNene, nene5, NeneDefault ObliviousFlip0000, true)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TextEvent(nene, fry_fry_party.aloe.start.11, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Huh0000)
+ChangeSpriteEvent(chrKiara, kiara, DripmasWorry.png, true)
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TextEvent(kiara, fry_fry_party.aloe.start.12, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Smug0000)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, fry_fry_party.aloe.start.13, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Gun Angry0000)
+TextEvent(calliope, fry_fry_party.aloe.start.14, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteEvent(chrKiara, kiara, DripmasWorry.png)
+TweenSpriteEvent(chrKiara, false, -300, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeSidetilt Determined0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, fry_fry_party.aloe.start.15, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Huh0000)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, fry_fry_party.aloe.start.16, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe5, AloeSidetilt Flattered0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, fry_fry_party.aloe.start.17, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrNene, nene5, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TextEvent(nene, fry_fry_party.aloe.start.18, gf)
+
+ChangeSpriteEvent(chrNene, nene5, NeneDefault Bliss0000)
+TextEvent(nene, fry_fry_party.aloe.start.19, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, fry_fry_party.aloe.start.20, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, fry_fry_party.aloe.start.21, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrNene, nene5, NeneDefault ObliviousFlip0000, true)
+ChangeSpriteFocusEvent(chrNene, false, true)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning SoDone0000)
+TextEvent(nene, fry_fry_party.aloe.start.22, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteEvent(chrKiara, kiara, DripmasShocked.png, true)
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Gun Sadistic0000)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, fry_fry_party.aloe.start.23, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.1, Linear, true)
+TweenSpriteEvent(chrIna, false, -800, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrCalliope, false, -400, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrKiara, false, -100, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteFocusEvent(chrIna, false, true)
+TextEvent(ina, fry_fry_party.aloe.start.24, ina)
+ChangeSpriteFocusEvent(chrIna, false, false)
+
+TweenSpriteEvent(chrIna, false, -1920, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrCalliope, false, -600, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrKiara, false, -300, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrKiara, kiara, DripmasAngry.png, true)
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TextEvent(kiara, fry_fry_party.aloe.start.25, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, DripMas Normal0000)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, fry_fry_party.aloe.start.26, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+ChangeSpriteEvent(chrKiara, kiara, DripmasLovestruck.png, true)
+TweenSpriteEvent(chrKiara, false, -350, 0, 0, 0.2, OutQuint, false)
+TweenSpriteEvent(chrKiara, false, -250, 0, 0, 0.2, InOutQuint, false)
+TweenSpriteEvent(chrKiara, false, -300, 0, 0, 0.2, OutQuint, true)
+ChangeSpriteFocusEvent(chrKiara, false, true)
+TextEvent(kiara, fry_fry_party.aloe.start.27, kiara)
+ChangeSpriteFocusEvent(chrKiara, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Smug0000)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, fry_fry_party.aloe.start.28, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.1, Linear, true)
+ChangeSpriteEvent(chrKiara, kiara, DripmasNormal.png)
+ChangeSpriteEvent(chrAloe, aloe5, AloeDefault BruhMoment0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, fry_fry_party.aloe.start.29, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Gun Sadistic0000)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning Tired0000)
+TextEvent(aloe, fry_fry_party.aloe.start.30, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrCalliope, calli5, Dripmas Gun Angry0000)
+ChangeSpriteEvent(chrAloe, aloe5, AloeLeaning SoDone0000)
+ChangeSpriteFocusEvent(chrCalliope, false, true)
+TextEvent(calliope, fry_fry_party.aloe.start.31, calli)
+ChangeSpriteFocusEvent(chrCalliope, false, false)

@@ -1,0 +1,199 @@
+{
+    "atlas": "SpeakerFoob",
+    "animations": [
+        {
+            "name": "cheer",
+            "prefix": "GF Cheer",
+            "frameRate": 24,
+            "offsets": [
+                0,
+                47
+            ]
+        },
+        {
+            "name": "singLEFT",
+            "prefix": "GF left note",
+            "interrupt": false,
+            "frameRate": 24,
+            "offsets": [
+                0,
+                28
+            ]
+        },
+        {
+            "name": "singRIGHT",
+            "prefix": "GF Right Note",
+            "interrupt": false,
+            "frameRate": 24,
+            "offsets": [
+                0,
+                29
+            ]
+        },
+        {
+            "name": "singUP",
+            "prefix": "GF Up Note",
+            "interrupt": false,
+            "frameRate": 24,
+            "offsets": [
+                0,
+                38
+            ]
+        },
+        {
+            "name": "singDOWN",
+            "prefix": "GF Down Note",
+            "interrupt": false,
+            "frameRate": 24,
+            "offsets": [
+                0,
+                33
+            ]
+        },
+        {
+            "name": "sad",
+            "prefix": "gf sad",
+            "indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+            ],
+            "frameRate": 24,
+            "offsets": [
+                -2,
+                30
+            ]
+        },
+        {
+            "name": "danceLeft",
+            "prefix": "GF Dancing Beat",
+            "indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+            ],
+            "frameRate": 24,
+            "offsets": [
+                0,
+                31
+            ]
+        },
+        {
+            "name": "danceRight",
+            "prefix": "GF Dancing Beat",
+            "indices": [
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29
+            ],
+            "frameRate": 24,
+            "offsets": [
+                0,
+                31
+            ]
+        },
+        {
+            "name": "hairBlow",
+            "prefix": "GF Dancing Beat Hair blowing",
+            "indices": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "frameRate": 24,
+            "loop": true,
+            "interrupt": false,
+            "offsets": [
+                1,
+                31
+            ]
+        },
+        {
+            "name": "hairFall",
+            "prefix": "GF Dancing Beat Hair Landing",
+            "interrupt": false,
+            "danced": true,
+            "next": "danceRight",
+            "indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+            ],
+            "frameRate": 24,
+            "offsets": [
+                1,
+                31
+            ]
+        },
+        {
+            "name": "scared",
+            "prefix": "GF FEAR",
+            "frameRate": 24,
+            "loop": true,
+            "interrupt": false,
+            "offsets": [
+                -2,
+                31
+            ]
+        }
+    ],
+    "scale": 1,
+    "speakerPos": {
+        "x": 400,
+        "y": 180
+    },
+    "speakerChar": true,
+    "holdLength": 4.1,
+    "icon": "foob",
+    "altIcon": "foob-old",
+    "healthColors": [
+        "0xFF5FC8F3"
+    ],
+    "leftFacing": false,
+    "idleAnim": ["danceRight","danceLeft"],
+    "reflectionOffset": -60
+}

@@ -1,0 +1,49 @@
+#prefab Persona
+
+ChangeBackgroundEvent(stage1, 0)
+SetBGMEvent(dialogue/p3_iwatodaidorm, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, calli, Calli Grin0000)
+CreateSpriteEvent(1, 500, 0, aloe2, AloeLeaning Tired0000)
+
+CreateOverlayEvent(0,0,p3_week1evening)
+
+#define chrCalliope 0
+#define chrAloe 1
+
+TweenSpriteAlphaEvent(chrCalliope, 1, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, rip.aloe.start.0, calli)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLeaning Tired0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, rip.aloe.start.1, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Normal0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, rip.aloe.start.2, calli)
+TextEvent(calliope_long, rip.aloe.start.3, calli)
+TextEvent(calliope_long, rip.aloe.start.4, calli)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Grin0000)
+TextEvent(calliope_long, rip.aloe.start.5, calli)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, rip.aloe.start.6, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Grin0000)
+TextEvent(aloe_long, rip.aloe.start.7, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Grin0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, rip.aloe.start.8, calli)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeSidetilt Boast0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, rip.aloe.start.9, boyfriend)

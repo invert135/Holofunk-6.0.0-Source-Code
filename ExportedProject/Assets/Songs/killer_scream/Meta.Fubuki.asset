@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta.Fubuki
+  m_EditorClassIdentifier:
+  name: Killer Scream
+  artist: GGalactigal
+  week: -1
+  useVocals: 1
+  isEx: 0
+  freeplayDialogue: 1
+  IgnoreCharacter: 0
+  DisallowPlayOpponent: 0
+  RequireUnlock: 0
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 1
+  NewTag: 1
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: 1476ed971a9c97d4c936caa46fd77d98
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Chompo
+    displayName: Death
+    color: {r: 1, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: legacy
+    chart:
+      m_AssetGUID: 16ffa522733b8464fa1dd1e822eba38a
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Legacy
+    color: {r: 0.16470589, g: 0.85490197, b: 0.84705883, a: 1}
+  initDifficulty: normal
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: roosh_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: roosh_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: 2002765bac016044c93f464882600424
+    m_SubObjectName: rushia
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 0.09019608, g: 1, b: 0.6980392, a: 1}
+  loadingScreen:
+    m_AssetGUID: dcce1aa1ab62e064b8f76c4152047d40
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 11400000, guid: 4f23394205e382243b1f63e069200db6, type: 2}
+  PostSongDialogue: {fileID: 0}

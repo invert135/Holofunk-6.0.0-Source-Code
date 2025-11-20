@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: HAACHAMA EX
+  artist: GGalactigal
+  week: 2
+  useVocals: 1
+  isEx: 1
+  freeplayDialogue: 0
+  IgnoreCharacter: 0
+  DisallowPlayOpponent: 0
+  RequireUnlock: 0
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 0
+  NewTag: 0
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: 4a7182de77cf58c45805630dfe8b6cb1
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Chama
+    color: {r: 1, g: 0, b: 0, a: 1}
+  initDifficulty: hard
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: chama_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: chama_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: 81bc84a7a9a0dbf48b5342748629cb21
+    m_SubObjectName: haachama
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 0.96862745, g: 0.77254903, b: 0.34509805, a: 1}
+  loadingScreen:
+    m_AssetGUID: f7ce2152b8bf3c2498c3545cb840049a
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 0}
+  PostSongDialogue: {fileID: 0}

@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1211564128131835
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4162750950029039}
+  - component: {fileID: 114548324938868331}
+  m_Layer: 0
+  m_Name: DoogChainsawNoteHandler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4162750950029039
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1211564128131835}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114548324938868331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1211564128131835}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d31a544784bb87f98741799029656d7, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  Sprites:
+  - {fileID: 21300000, guid: 5ff5e7cd3af58f541ab1fe3b0cec59e6, type: 2}
+  - {fileID: 21300000, guid: aa29f0bb494b4a0439ceffceb1dd20e7, type: 2}
+  - {fileID: 21300000, guid: a2a6d847ad5de2346831c120b28e3b5b, type: 2}
+  - {fileID: 21300000, guid: de827459be8de0a47b012fbbffa90f09, type: 2}
+  - {fileID: 21300000, guid: ca9a19df9ab653b4ab7c7e1f6783c9ec, type: 2}
+  PulseSprites:
+  - {fileID: 21300000, guid: b8dda523a3f1fc3458656292dbb693b6, type: 2}
+  - {fileID: 21300000, guid: 6e42fb8c824f3a448bade14f7aea70fd, type: 2}
+  - {fileID: 21300000, guid: 7a41bf3064147e44d8786a4f6f419a5c, type: 2}
+  - {fileID: 21300000, guid: e8821b11bcf73554ebe707813e417c5d, type: 2}
+  - {fileID: 21300000, guid: 0806e58e82418894fa6ead1a5a574df1, type: 2}
+  AttackSound: {fileID: 8300000, guid: aa461f15de80710439bc7ecd4b078717, type: 3}
+  AttackSoundVolume: 0.62
+  DodgeSound: {fileID: 8300000, guid: 4ac61ace2d3da4c4eaa456bb02a5edee, type: 3}
+  DodgeSoundVolume: 0.8
+  DamageSound: {fileID: 8300000, guid: fd693cd682f567549928f8790a6bf2d6, type: 3}
+  DamageSoundVolume: 1
+  Damage: 0.25
+  DamageShakeAmount: 6
+  DamageShakeDistance: 0.16
+  HealthShakeDistance: 35
+  KoroneAnimation: chainsawAttack
+  AnimationDelay: -0.05
+  AttackSoundDelay: 0
+  KoroneAnimLockout: 0.5
+  AloeAnimationDelay: 20
+  AloeDodgeLockout: 0.2
+  AloeDamageLockout: 0.2

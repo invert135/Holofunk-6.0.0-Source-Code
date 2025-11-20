@@ -1,0 +1,63 @@
+{
+	"atlas": "Dad",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "Dad idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"useBPMSpeed": true
+		},
+		{
+			"name": "singUP",
+			"prefix": "Dad Sing Note UP",
+			"frameRate": 24,
+			"offsets": {
+				"x": -12,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "Dad Sing Note RIGHT",
+			"frameRate": 24,
+			"offsets": {
+				"x": -28,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "Dad Sing Note DOWN",
+			"frameRate": 24,
+			"offsets": {
+				"x": -1,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "Dad Sing Note LEFT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 27,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"holdLength": 6.1,
+	"healthColors": [
+		{
+			"r": 0.89803921568627450980392156862745,
+			"g": 0.67450980392156862745098039215686,
+			"b": 0.71372549019607843137254901960784,
+			"a": 1
+		}
+	],
+	"leftFacing": false,
+	"idleAnim": ["idle"]
+}

@@ -1,0 +1,53 @@
+#prefab Yakuza
+
+ChangeBackgroundEvent(stage4day, 0)
+SetBGMEvent(dialogue/yakuza_start, 0, 0.4)
+
+CreateSpriteEvent(1, 500, 0, aloe4, AloeLeaning Shocked0000)
+CreateSpriteEvent(1, -500, 0, coco, DripWideGrin.png)
+
+#define chrAloe 0
+#define chrCoco 1
+
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, false)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+DialogueBoxAnimationEvent(2, RightSplash, true)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, gangimari.aloe.start.0, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+DialogueBoxAnimationEvent(1, LeftSplash, true)
+
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, gangimari.aloe.start.1, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning Tired0000)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0, Linear, false)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, gangimari.aloe.start.2, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrCoco, coco, DripGrin.png)
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0, Linear, false)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, gangimari.aloe.start.3, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning Shocked0000)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0, Linear, false)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, gangimari.aloe.start.4, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrCoco, coco, DripWideGrin.png)
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0, Linear, false)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, gangimari.aloe.start.5, coco)

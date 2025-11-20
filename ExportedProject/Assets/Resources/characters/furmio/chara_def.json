@@ -1,0 +1,78 @@
+{
+	"atlas": "FurryMio",
+	"animations": [
+		{
+			"name": "sad",
+			"prefix": "MioPout",
+			"frameRate": 24,
+			"offsets": [
+				-19,
+				21
+			]
+		},
+		{
+			"name": "danceLeft",
+			"prefix": "MioDancingBeat",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "danceRight",
+			"prefix": "MioDancingBeat",
+			"indices": [
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29
+			],
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"scale": 0.94,
+	"speakerPos": {
+		"x": 500,
+		"y": 100
+	},
+	"speakerChar": true,
+	"healthColors": [
+		"0xFFA01E1E"
+	],
+	"leftFacing": false,
+	"idleAnim": ["danceRight", "danceLeft"],
+	"reflectionOffset": -80
+}

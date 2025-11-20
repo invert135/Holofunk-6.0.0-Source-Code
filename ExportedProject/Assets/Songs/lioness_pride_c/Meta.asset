@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: Lioness' Pride (Camellia Mix)
+  artist: "Original: Camellia\nArrange: GGalactigal"
+  week: 4
+  useVocals: 1
+  isEx: 0
+  freeplayDialogue: 0
+  IgnoreCharacter: 1
+  DisallowPlayOpponent: 0
+  RequireUnlock: 0
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 0
+  NewTag: 1
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: easy
+    chart:
+      m_AssetGUID: ad335d244ff69a049b63c4d970b8f55c
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Easy
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: normal
+    chart:
+      m_AssetGUID: 23a6687358cfee84f9c873822824d237
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Normal
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: 34f4b259165fc6c4fb33ab76d97670e4
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Hard
+    color: {r: 0, g: 0, b: 0, a: 1}
+  initDifficulty: normal
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: camellia_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: camellia_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: ce8af72571c75274e8c66d35d0779f5b
+    m_SubObjectName: camellia
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 0.8352941, g: 0.37254903, b: 0.3372549, a: 1.14314185E+27}
+  loadingScreen:
+    m_AssetGUID: 5d221bcdd3a67f047aaa08bc658c3ac4
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 11400000, guid: 6ac2ef8212227eb4fb5efcad6d3fe930, type: 2}
+  PostSongDialogue: {fileID: 11400000, guid: 341ed0541a666de4595461bb91bf433f, type: 2}

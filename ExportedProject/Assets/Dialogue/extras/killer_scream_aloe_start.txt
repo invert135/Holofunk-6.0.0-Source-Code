@@ -1,0 +1,101 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(rushia_stage, 0)
+SetBGMEvent(dialogue/rooshbotanbgm, 0, 0.5)
+
+CreateSpriteEvent(1, -500, 0, rushia, dark.png, 0)
+CreateSpriteEvent(1, -500, 0, nene, NeneDefault Grin0000, 0)
+CreateSpriteEvent(1, 500, 0, aloe, AloeDefault Neutral0000, 0)
+
+#define chrRushia 0
+#define chrNene 1
+#define chrAloe 2
+
+TweenSpriteAlphaEvent(chrRushia, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, false)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, killer_scream.aloe.start.0, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, killer_scream.aloe.start.1, gf)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, false)
+TextEvent(nene, killer_scream.aloe.start.2, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault BruhMoment0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, killer_scream.aloe.start.3, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault ObliviousFlip0000, false)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, killer_scream.aloe.start.4, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Tired0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, killer_scream.aloe.start.5, boyfriend)
+
+SetBGMEvent(dialogue/wind, 0, 0)
+TweenSpriteEvent(chrNene, false, 200, 0, 0, 0.8, OutQuint, false)
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Shocked0000)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Spooked0000, true)
+TweenSpriteAlphaEvent(chrRushia, 1, 0, 0.5, Linear, true)
+ChangeSpriteFocusEvent(chrRushia)
+TextEvent(hidden, killer_scream.aloe.start.6, rushia)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, killer_scream.aloe.start.7, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+ChangeSpriteEvent(chrRushia, rushia, normal.png)
+ChangeSpriteFocusEvent(chrRushia)
+TextEvent(rushia, killer_scream.aloe.start.8, rushia)
+
+ChangeSpriteEvent(chrRushia, rushia, question.png)
+TextEvent(rushia, killer_scream.aloe.start.9, rushia)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Tired0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, killer_scream.aloe.start.10, boyfriend)
+
+//TODO: a screen shake here would be nice
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Shocked0000)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Spooked0000, true)
+ChangeSpriteEvent(chrRushia, rushia, angry.png)
+ChangeSpriteFocusEvent(chrRushia)
+VibrateScreenEvent(0.1, 0.075, 0, 4)
+TextEvent(rushia, killer_scream.aloe.start.11, rushia)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, killer_scream.aloe.start.12, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, killer_scream.aloe.start.13, boyfriend)
+
+ChangeSpriteEvent(chrRushia, rushia, question.png)
+ChangeSpriteFocusEvent(chrRushia)
+TextEvent(rushia, killer_scream.aloe.start.14, rushia)
+
+ChangeSpriteEvent(chrRushia, rushia, normal.png)
+TextEvent(rushia, killer_scream.aloe.start.15, rushia)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, killer_scream.aloe.start.16, gf)
+
+ChangeSpriteEvent(chrRushia, rushia, evil.png)
+ChangeSpriteFocusEvent(chrRushia)
+TextEvent(rushia, killer_scream.aloe.start.17, rushia)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning SoDone0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, killer_scream.aloe.start.18, boyfriend)

@@ -1,0 +1,90 @@
+{
+	"name": "Fry Fry Party",
+	"artist": "Original: Camellia\nArrange: GGalactigal",
+	"week": 6,
+	"difficulties": [
+		{
+			"name": "easy",
+			"chart": "fry-fry-party-easy",
+			"charter": "CoolStalker",
+			"displayName": "Easy"
+		},
+		{
+			"name": "normal",
+			"chart": "fry-fry-party",
+			"charter": "CoolStalker",
+			"displayName": "Normal"
+		},
+		{
+			"name": "hard",
+			"chart": "fry-fry-party-hard",
+			"charter": "CoolStalker",
+			"displayName": "Hard"
+		}
+	],
+	"initDifficulty": "normal",
+	"icon": "takamori",
+	"background": "takamori",
+	"colors": [
+		{
+			"r": 0.9607843,
+			"g": 0.6235294,
+			"b": 0.3882353,
+			"a": 1
+		},
+		{
+			"r": 0.9607843,
+			"g": 0.6235294,
+			"b": 0.3882353,
+			"a": 1
+		},
+		{
+			"r": 0.9607843,
+			"g": 0.6235294,
+			"b": 0.3882353,
+			"a": 1
+		},
+		{
+			"r": 0.9607843,
+			"g": 0.6235294,
+			"b": 0.3882353,
+			"a": 1
+		},
+		{
+			"r": 0.9607843,
+			"g": 0.6235294,
+			"b": 0.3882353,
+			"a": 1
+		},
+		{
+			"r": 0.9607843,
+			"g": 0.6235294,
+			"b": 0.3882353,
+			"a": 1
+		},
+		{
+			"r": 0.9607843,
+			"g": 0.6235294,
+			"b": 0.3882353,
+			"a": 1
+		},
+		{
+			"r": 0.9803922,
+			"g": 0.5019608,
+			"b": 0.4470588,
+			"a": 1
+		},
+		{
+			"r": 0.9803922,
+			"g": 0.5019608,
+			"b": 0.4470588,
+			"a": 1
+		},
+		{
+			"r": 0.9803922,
+			"g": 0.5019608,
+			"b": 0.4470588,
+			"a": 1
+		}
+	]
+}

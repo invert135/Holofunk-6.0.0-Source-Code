@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 285c375df5c032fd0b1b1358076ce4f9, type: 3}
+  m_Name: Trophies
+  m_EditorClassIdentifier:
+  _data:
+    _data:
+    - key: startAloe
+      value:
+        ID: 181960
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: startFubuki
+      value:
+        ID: 181961
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: week0Clear
+      value:
+        ID: 181962
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: week1Clear
+      value:
+        ID: 181963
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: week2Clear
+      value:
+        ID: 181965
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: week3Clear
+      value:
+        ID: 181967
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: weekcClear
+      value:
+        ID: 181969
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: week4Clear
+      value:
+        ID: 181971
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: week5Clear
+      value:
+        ID: 181973
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: weektakoClear
+      value:
+        ID: 181983
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: week6Clear
+      value:
+        ID: 181975
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: password
+      value:
+        ID: 181985
+        Icon: {fileID: 21300000, guid: f37f44367e056b24ea0adff7deb74e87, type: 2}
+        Border: {fileID: 0}
+    - key: week1FC
+      value:
+        ID: 181964
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: week2FC
+      value:
+        ID: 181966
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: week3FC
+      value:
+        ID: 181968
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: weekcFC
+      value:
+        ID: 181970
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: week4FC
+      value:
+        ID: 181972
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: week5FC
+      value:
+        ID: 181974
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: weektakoFC
+      value:
+        ID: 181984
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: week6FC
+      value:
+        ID: 181976
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: haachama_exClear
+      value:
+        ID: 181977
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: killer_screamClear
+      value:
+        ID: 181979
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: rantClear
+      value:
+        ID: 181981
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: bakaMitai
+      value:
+        ID: 181987
+        Icon: {fileID: 21300000, guid: 3a70eeca7479d324fa2c608101e6b359, type: 2}
+        Border: {fileID: 0}
+    - key: haachama_exFC
+      value:
+        ID: 181978
+        Icon: {fileID: 21300000, guid: d2e6e9d207868124bbec89bc4024b4ba, type: 2}
+        Border: {fileID: 0}
+    - key: killer_screamFC
+      value:
+        ID: 181980
+        Icon: {fileID: 21300000, guid: d2e6e9d207868124bbec89bc4024b4ba, type: 2}
+        Border: {fileID: 0}
+    - key: rantFC
+      value:
+        ID: 181982
+        Icon: {fileID: 21300000, guid: d2e6e9d207868124bbec89bc4024b4ba, type: 2}
+        Border: {fileID: 0}
+    - key: shinyFubuki
+      value:
+        ID: 186889
+        Icon: {fileID: 21300000, guid: d2e6e9d207868124bbec89bc4024b4ba, type: 2}
+        Border: {fileID: 0}
+  Sound: {fileID: 8300000, guid: 6cb0014857cb5db4a8baa8207642dd17, type: 3}

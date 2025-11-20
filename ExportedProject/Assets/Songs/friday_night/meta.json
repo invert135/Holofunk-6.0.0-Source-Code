@@ -1,0 +1,31 @@
+{
+	"name": "Friday Night",
+	"artist": "Original: Hidenori Shoji\nArrange: GGalactigal",
+	"week": 5,
+	"difficulties": [
+		{
+			"name": "easy",
+			"chart": "friday-night-easy",
+			"charter": "CoolStalker",
+			"displayName": "Easy"
+		},
+		{
+			"name": "normal",
+			"chart": "friday-night",
+			"charter": "CoolStalker",
+			"displayName": "Normal"
+		},
+		{
+			"name": "hard",
+			"chart": "friday-night-hard",
+			"charter": "CoolStalker",
+			"displayName": "Hard"
+		}
+	],
+	"initDifficulty": "normal",
+	"icon": "cocoa",
+	"background": "coco",
+	"colors": [
+		"0xFFFF7D1E"
+	]
+}

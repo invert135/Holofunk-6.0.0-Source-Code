@@ -1,0 +1,42 @@
+{
+	"name": "24-Hour Cinderella",
+	"artist": "Original: ZENTA\nArrange: GGalactigal",
+	"week": 5,
+	"difficulties": [
+		{
+			"name": "easy",
+			"chart": "cinderella-easy",
+			"charter": "CoolStalker",
+			"displayName": "Easy"
+		},
+		{
+			"name": "normal",
+			"chart": "cinderella",
+			"charter": "CoolStalker",
+			"displayName": "Normal"
+		},
+		{
+			"name": "hard",
+			"chart": "cinderella-hard",
+			"charter": "CoolStalker",
+			"displayName": "Hard"
+		}
+	],
+	"songOptions": [
+		{
+			"name": "Vocals",
+			"options": [
+				"Voice",
+				"Chromatic"
+			],
+			"target": "Main",
+			"field": "antiVoicesBonk"
+		}
+	],
+	"initDifficulty": "normal",
+	"icon": "cocoa",
+	"background": "coco",
+	"colors": [
+		"0xFFFF7D1E"
+	]
+}

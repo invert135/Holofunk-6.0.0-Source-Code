@@ -1,0 +1,98 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(week6room, 0)
+SetBGMEvent(dialogue/wind, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, Korone/MenacingTeeth)
+CreateSpriteEvent(1, -1920, 0, Reg_okayu_Portraits, OkayuHappy0000)
+CreateSpriteEvent(1, 250, 0, mio, mio_sus0000)
+CreateSpriteEvent(1, 500, 0, foob, foob_happy10000)
+
+#define chrKorone 0
+#define chrOkayu 1
+#define chrMio 2
+#define chrFubuki 3
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrMio, mio, mio_sus0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.end.0, mio)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, doog.foob.end.1, fubuki)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.end.2, mio)
+
+TweenSpriteEvent(chrKorone, false, -200, 0, 0.4, 0.6, OutQuint, false)
+TweenSpriteEvent(chrOkayu, false, -500, 0, 0, 0.6, OutQuint, false)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.foob.end.3, okayu)
+
+SetBGMEvent(dialogue/week6sallgood, 0, 0.01)
+ChangeSpriteEvent(chrKorone, Korone/Happy2,, true)
+SetSpritePositionEvent(chrKorone, -150, -25) // Have to offset this portrait
+ChangeSpriteFocusEvent(chrKorone)
+TextEvent(korone, doog.foob.end.4, korone)
+
+ChangeSpriteEvent(chrOkayu, Reg_okayu_Portraits, OkayuRegular0000)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.foob.end.5, okayu)
+
+SetSpritePositionEvent(chrKorone, -200, -0)
+TweenSpriteEvent(chrKorone, false, -1920, 0, 0, 0.6, InQuint, false) 
+ChangeSpriteEvent(chrKorone, Korone/Happy,, true)
+ChangeSpriteFocusEvent(chrKorone)
+TextEvent(korone, doog.foob.end.6, korone)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.end.7, mio)
+
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.foob.end.8, okayu)
+
+ChangeSpriteEvent(chrOkayu, Reg_okayu_Portraits, OkayuSad0000)
+TextEvent(okayu, doog.foob.end.9, okayu)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, doog.foob.end.10, fubuki)
+
+ChangeSpriteEvent(chrOkayu, Reg_okayu_Portraits, OkayuRegular0000)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.foob.end.11, okayu)
+
+ChangeSpriteEvent(chrMio, mio, mio_happy0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.end.12, mio)
+
+ChangeSpriteEvent(chrOkayu, Reg_okayu_Portraits, OkayuOh0000)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.foob.end.13, okayu)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_frown0000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, doog.foob.end.14, fubuki)
+
+ChangeSpriteEvent(chrMio, mio, mio_sus0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.end.15, mio)
+
+ChangeSpriteEvent(chrOkayu, Reg_okayu_Portraits, OkayuHappy0000)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.foob.end.16, okayu)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, doog.foob.end.17, mio)
+
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+TextEvent(mio, doog.foob.end.18, mio)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, doog.foob.end.19, fubuki)

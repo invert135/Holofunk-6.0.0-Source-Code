@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1030779691191605
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4728642445805730}
+  - component: {fileID: 114438167740993449}
+  m_Layer: 0
+  m_Name: HaatoNoteHandler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4728642445805730
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030779691191605}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114438167740993449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030779691191605}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8383150d3f51c4b57c8af64ef8e25fa8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  noteSprites:
+  - {fileID: 21300000, guid: 52d1bd4242c339340ae359f7a8d9bc81, type: 2}
+  - {fileID: 21300000, guid: 22561f626f3072645a8b2614d6c4c155, type: 2}
+  - {fileID: 21300000, guid: 928dd8a5449147a458e16cfd27d78d72, type: 2}
+  - {fileID: 21300000, guid: 1dc5c6cbc9e680145b0da3215e0f8b3f, type: 2}
+  tailSprites:
+  - {fileID: 21300000, guid: 0588a529668eed84f9aaabd5be7a0aad, type: 2}
+  - {fileID: 21300000, guid: 70eb5fcea97b5f74692aa25db44e2944, type: 2}
+  - {fileID: 21300000, guid: 36fb324a0bdcb7a4192e1c41c1ae0b8f, type: 2}
+  - {fileID: 21300000, guid: 7a2ad099c381ee046bdc6e46e781e8fb, type: 2}
+  endSprites:
+  - {fileID: 21300000, guid: 822a6ba07346b9c46a8e32abe0a35a10, type: 2}
+  - {fileID: 21300000, guid: 6b7c30979f1aa5f4d9de8f90ebdb0207, type: 2}
+  - {fileID: 21300000, guid: 7a53b6c4e66475842a93552a63c5ba91, type: 2}
+  - {fileID: 21300000, guid: 230e19021f0ff9e49b6937dcb5f014e5, type: 2}
+  noteSplashes:
+  - {fileID: 1149941606060250, guid: 5972dd998aa382e43a3280ff935787d5, type: 2}
+  - {fileID: 1484558182621959, guid: d193288de13ac9140b2d46012d046c51, type: 2}
+  - {fileID: 1271478493079508, guid: 32fa70108f0e0994587c54614387bdba, type: 2}
+  - {fileID: 1038427325901534, guid: 9304c600f82941b4d8359cb76c1e1f8b, type: 2}
+  hitSound: {fileID: 8300000, guid: 69b005a883a2dfd45991dbd48fa30053, type: 3}
+  HitDamage: 0.25
+  HitHealthReduction: 0.45
+  HoldDamage: 0.025
+  HoldHealthReduction: 0.045

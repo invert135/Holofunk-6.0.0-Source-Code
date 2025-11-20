@@ -1,0 +1,71 @@
+{
+	"atlas": "Roberu",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "SonIdle",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP",
+			"prefix": "SonUp",
+			"frameRate": 24,
+			"offsets": {
+				"x": 2,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "SonRight",
+			"frameRate": 24,
+			"offsets": {
+				"x": -29,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "SonDown",
+			"frameRate": 24,
+			"offsets": {
+				"x": -11,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "SonLeft",
+			"frameRate": 24,
+			"offsets": {
+				"x": 27,
+				"y": 0
+			}
+		},
+		{
+			"atlas": "SonDies",
+			"name": "yoink",
+			"prefix": "SonDies",
+			"interrupt": false,
+			"frameRate": 24,
+			"offsets": {
+				"x": 373,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"opponentPos": {
+		"x": 50,
+		"y": 50
+	},
+	"healthColors": [
+		"0xFFF9A26E"
+	],
+	"leftFacing": false,
+	"initAnim": "idle"
+}

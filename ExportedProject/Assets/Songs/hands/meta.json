@@ -1,0 +1,31 @@
+{
+	"name": "Hands",
+	"artist": "Original: ZENTA\nArrange: GGalactigal",
+	"week": 5,
+	"difficulties": [
+		{
+			"name": "easy",
+			"chart": "hands-easy",
+			"charter": "CoolStalker",
+			"displayName": "Easy"
+		},
+		{
+			"name": "normal",
+			"chart": "hands",
+			"charter": "CoolStalker",
+			"displayName": "Normal"
+		},
+		{
+			"name": "hard",
+			"chart": "hands-hard",
+			"charter": "CoolStalker",
+			"displayName": "Hard"
+		}
+	],
+	"initDifficulty": "normal",
+	"icon": "cocoa",
+	"background": "coco",
+	"colors": [
+		"0xFFFF7D1E"
+	]
+}

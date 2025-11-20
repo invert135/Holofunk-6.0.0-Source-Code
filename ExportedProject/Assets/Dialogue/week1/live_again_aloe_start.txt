@@ -1,0 +1,94 @@
+#prefab Persona
+
+ChangeBackgroundEvent(stage1, 0)
+SetBGMEvent(dialogue/p3_iwatodaidorm, 0, 1.5)
+
+CreateSpriteEvent(1, 500, 0, aloe2, AloeLeaning Shocked0000)
+CreateSpriteEvent(1, -500, 0, nene, NeneDefault Cheery0000)
+CreateSpriteEvent(1, -1920, 0, calli, Calli Normal0000)
+
+CreateOverlayEvent(0,0,p3_week1evening)
+
+#define chrCalliope 2
+#define chrAloe 0
+#define chrNene 1
+
+TweenSpriteAlphaEvent(chrCalliope, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.2, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.2, Linear, false)
+TweenSpriteAlphaEvent(chrCalliope, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrCalliope, false, -500, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrNene, false, -300, 0, 0.2, 0.7, OutQuint, true)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, live_again.aloe.start.0, calli)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.2, Linear, false)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, live_again.aloe.start.1, boyfriend)
+
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, live_again.aloe.start.2, calli)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Grin0000)
+TextEvent(calliope_long, live_again.aloe.start.3, calli)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, live_again.aloe.start.4, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Normal0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, live_again.aloe.start.5, calli)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Grin0000)
+TextEvent(calliope_long, live_again.aloe.start.6, calli)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Grin0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, live_again.aloe.start.7, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Normal0000)
+ChangeSpriteEvent(chrAloe, aloe2, AloeSidetilt Flattered0000)
+TextEvent(aloe_long, live_again.aloe.start.8, boyfriend)
+
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, live_again.aloe.start.9, calli)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Grin0000)
+TextEvent(calliope_long, live_again.aloe.start.10, calli)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway AreYouSure0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, live_again.aloe.start.11, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli, Calli Normal0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope_long, live_again.aloe.start.12, calli)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway ShySmile0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe_long, live_again.aloe.start.13, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Grin0000)
+TextEvent(aloe_long, live_again.aloe.start.14, boyfriend)
+
+ChangeSpriteFocusEvent(chrCalliope, false, false)
+TweenSpriteAlphaEvent(chrCalliope, 0, 0, 0.2, Linear, false)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TweenSpriteEvent(chrNene, false, -500, 0, 0, 0.4, OutQuint, true)
+TextEvent(nene_long, live_again.aloe.start.15, gf)
+
+TextEvent(nene_long, live_again.aloe.start.16, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeSidetilt Boast0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe_long, live_again.aloe.start.17, boyfriend)

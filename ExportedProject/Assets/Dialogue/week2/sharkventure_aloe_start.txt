@@ -1,0 +1,144 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stage2, 0)
+
+CreateSpriteEvent(1, -1920, 0, nene, NeneDefault Grin0000)
+CreateSpriteEvent(1, -1920, 0, aloe2, AloeDefault Neutral0000)
+CreateSpriteEvent(1, -1920, 0, gura, GuraWhat0000)
+CreateSpriteEvent(1, -1920, 0, ame, AmeAnnoyed0000)
+
+#define chrNene 0
+#define chrAloe 1
+#define chrGura 2
+#define chrWatson 3
+
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrAloe, false, 500, 0, 0.5, 1.3, OutQuint, true)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sharkventure.aloe.start.0, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLeaning Tired0000)
+TextEvent(aloe, sharkventure.aloe.start.1, boyfriend)
+
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrNene, false, -500, 0, 0, 0.8, OutQuint, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, sharkventure.aloe.start.2, gf)
+TextEvent(nene, sharkventure.aloe.start.3, gf)
+
+SoundEvent(dialogue/sounds/thunder, 0.6, false)
+
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sharkventure.aloe.start.4, boyfriend)
+
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Spooked0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, sharkventure.aloe.start.5, gf)
+
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway ShySmile0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sharkventure.aloe.start.6, boyfriend)
+
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrNene, nene, NeneForward Pout0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, sharkventure.aloe.start.7, gf)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sharkventure.aloe.start.8, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault ObliviousFlip0000, true)
+SoundEvent(dialogue/sounds/creaking, 1.0, true)
+SetBGMEvent(dialogue/amesame, 0, 0.4)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+TweenSpriteEvent(chrNene, false, 250, 0, 0, 0.7, OutQuint, false)
+
+TweenSpriteAlphaEvent(chrWatson, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrWatson, false, -250, 0, 0, 0.8, OutQuint, false)
+ChangeSpriteFocusEvent(chrWatson)
+TextEvent(amelia, sharkventure.aloe.start.9, ame)
+
+TweenSpriteAlphaEvent(chrGura, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrGura, false, -550, 0, 0, 0.8, OutQuint, false)
+ChangeSpriteEvent(chrGura, gura, GuraTease0000)
+ChangeSpriteFocusEvent(chrGura)
+TextEvent(gura, sharkventure.aloe.start.10, gura)
+
+ChangeSpriteEvent(chrGura, gura, GuraNormal0000)
+TextEvent(gura, sharkventure.aloe.start.11, gura)
+
+ChangeSpriteEvent(chrWatson, ame, AmeNormal0000)
+ChangeSpriteFocusEvent(chrWatson)
+TextEvent(amelia, sharkventure.aloe.start.12, ame)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sharkventure.aloe.start.13, boyfriend)
+TextEvent(aloe, sharkventure.aloe.start.14, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, sharkventure.aloe.start.15, gf)
+
+ChangeSpriteFocusEvent(chrWatson)
+TextEvent(amelia, sharkventure.aloe.start.16, ame)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sharkventure.aloe.start.17, boyfriend)
+
+ChangeSpriteFocusEvent(chrWatson)
+TextEvent(amelia, sharkventure.aloe.start.18, ame)
+TextEvent(amelia, sharkventure.aloe.start.19, ame)
+
+ChangeSpriteEvent(chrGura, gura, GuraTease0000)
+ChangeSpriteFocusEvent(chrGura)
+TextEvent(gura, sharkventure.aloe.start.20, gura)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault ObliviousFlip0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, sharkventure.aloe.start.21, gf)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, sharkventure.aloe.start.22, boyfriend)
+
+ChangeSpriteEvent(chrWatson, ame, AmeAnnoyed0000)
+ChangeSpriteFocusEvent(chrWatson, true, true)
+TextEvent(amelia, sharkventure.aloe.start.23, ame)
+
+ChangeSpriteEvent(chrWatson, ame, AmeNormal0000)
+TextEvent(amelia, sharkventure.aloe.start.24, ame)
+TextEvent(amelia, sharkventure.aloe.start.25, ame)
+
+ChangeSpriteEvent(chrGura, gura, GuraNani0000)
+ChangeSpriteFocusEvent(chrGura)
+TextEvent(gura, sharkventure.aloe.start.26, gura)
+
+ChangeSpriteEvent(chrWatson, ame, AmeSmug LookingAtGura0000)
+ChangeSpriteFocusEvent(chrWatson)
+TextEvent(amelia, sharkventure.aloe.start.27, ame)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeSidetilt Boast0000)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrAloe, true, true)
+TextEvent(aloe, sharkventure.aloe.start.28, boyfriend)
+
+ChangeSpriteEvent(chrGura, gura, GuraHyped0000)
+ChangeSpriteEvent(chrWatson, ame, AmeHyped0000)
+ChangeSpriteFocusEvent(chrWatson)
+TextEvent(amelia, sharkventure.aloe.start.29, ame)

@@ -1,0 +1,133 @@
+{
+	"atlas": "Rushia",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "Roosh Idle",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "Roosh Up",
+			"frameRate": 24,
+			"offsets": [
+				-39,
+				66
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "Roosh Right",
+			"frameRate": 24,
+			"offsets": [
+				-20,
+				-33
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "Roosh Down",
+			"frameRate": 24,
+			"offsets": [
+				43,
+				-25
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "Roosh Left",
+			"frameRate": 24,
+			"offsets": [
+				34,
+				-23
+			]
+		},
+		{
+			"name": "idle-calm",
+			"prefix": "calm idle",
+			"frameRate": 24,
+			"offsets": [
+				-54,
+				9
+			]
+		},
+		{
+			"name": "singUP-scream",
+			"prefix": "Roosh Scream Up",
+			"frameRate": 24,
+			"offsets": [
+				73,
+				83
+			]
+		},
+		{
+			"name": "singLEFT-scream",
+			"prefix": "Roosh Scream Left",
+			"frameRate": 24,
+			"offsets": [
+				85,
+				87
+			]
+		},
+		{
+			"name": "singDOWN-scream",
+			"prefix": "Roosh Scream Down",
+			"frameRate": 24,
+			"offsets": [
+				60,
+				-18
+			]
+		},
+		{
+			"name": "singRIGHT-scream",
+			"prefix": "Roosh Scream Right",
+			"frameRate": 24,
+			"offsets": [
+				-23,
+				-35
+			]
+		},
+		{
+			"name": "singUP-calm",
+			"prefix": "Roosh Calm Up",
+			"frameRate": 24,
+			"offsets": [-23, 37]
+		},
+		{
+			"name": "singRIGHT-calm",
+			"prefix": "Roosh Calm Right",
+			"frameRate": 24,
+			"offsets": [-67, 3]
+		},
+		{
+			"name": "singDOWN-calm",
+			"prefix": "Roosh Calm Down",
+			"frameRate": 24,
+			"offsets": [-55, -14]
+		},
+		{
+			"name": "singLEFT-calm",
+			"prefix": "Roosh Calm Left",
+			"frameRate": 24,
+			"offsets": [79, 8]
+		}
+	],
+	"scale": 0.78,
+	"playerPos": {
+		"x": 760,
+		"y": 410
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 310
+	},
+	"healthColors": [
+		"0xFF54FFA9"
+	],
+	"leftFacing": false,
+	"idleAnim": ["idle"]
+}

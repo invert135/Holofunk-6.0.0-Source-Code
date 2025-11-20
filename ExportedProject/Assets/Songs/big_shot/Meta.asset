@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: BIG SHOT
+  artist: "Original: Toby Fox\nArrange: GGalactigal"
+  week: 5
+  useVocals: 1
+  isEx: 0
+  freeplayDialogue: 0
+  IgnoreCharacter: 1
+  DisallowPlayOpponent: 0
+  RequireUnlock: 1
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 0
+  NewTag: 1
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: 1032ce8835edd3b44839f209348a4250
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Chompo
+    displayName: '[SPECIL]'
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: legacy
+    chart:
+      m_AssetGUID: c1b12bd431408024c9410e43377db7fd
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Legacy
+    color: {r: 0.16470589, g: 0.85490197, b: 0.84705883, a: 1}
+  initDifficulty: hard
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: cocoa-spangtong_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: cocoa-spangtong_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: 43c389fa7441d424a8ef699e357c088d
+    m_SubObjectName: coco_spamton
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 1, g: 1, b: 1, a: 1}
+  loadingScreen:
+    m_AssetGUID: db6a32625feaaed44a4c2ee4e39cccc0
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 0}
+  PostSongDialogue: {fileID: 0}

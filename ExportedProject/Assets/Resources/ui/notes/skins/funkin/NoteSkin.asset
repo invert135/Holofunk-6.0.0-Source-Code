@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 851c856639bb3de16f1505b7e01b3427, type: 3}
+  m_Name: NoteSkin
+  m_EditorClassIdentifier:
+  Name: funkin
+  DisplayName: Funkin'
+  LaneWidth: 160
+  Lanes:
+  - Prefab: {fileID: 1525117369494984, guid: 1d4c08214899f5947a80eb208a5fd88a, type: 2}
+    Note: {fileID: 21300000, guid: 9a57f37556c3ebd4e84136869a0a05d1, type: 2}
+    Hold: {fileID: 21300000, guid: e4189b27541e0fe4e952e4c2470d664c, type: 2}
+    End: {fileID: 21300000, guid: 1852d6b9eefe0ae46af7b73291349ca2, type: 2}
+    TiledHold: 0
+    HitParticles:
+    - {fileID: 1451245370430374, guid: cbc48ed9073a5f54fb15a1c6fb74a94f, type: 2}
+  - Prefab: {fileID: 1745675708157057, guid: 5b32c1b2b7ec8fc4ba7680f648fcea46, type: 2}
+    Note: {fileID: 21300000, guid: f726286cb0849f240b95561a6732c0bf, type: 2}
+    Hold: {fileID: 21300000, guid: 4a924c54150c988439924303848b937b, type: 2}
+    End: {fileID: 21300000, guid: 055721201ef64ac499b163214369f417, type: 2}
+    TiledHold: 0
+    HitParticles:
+    - {fileID: 1142959178204567, guid: f962aea55533da84e8b77bc46460ed97, type: 2}
+  - Prefab: {fileID: 1408917880867447, guid: 6dfb6cc1f5c7af94b80b56f055df3a51, type: 2}
+    Note: {fileID: 21300000, guid: dc5691740fe18d54b97232a4a88ca13a, type: 2}
+    Hold: {fileID: 21300000, guid: da914c2fd49a9624880dd9b410741c91, type: 2}
+    End: {fileID: 21300000, guid: 63c07d814b607a94990a1fdc1ac1222c, type: 2}
+    TiledHold: 0
+    HitParticles:
+    - {fileID: 1030385405327863, guid: baa93f9606b03dd4e95e607507601be9, type: 2}
+  - Prefab: {fileID: 1003734487169866, guid: 50587ed3ef169c04998df4df811c3782, type: 2}
+    Note: {fileID: 21300000, guid: c5190586f4193c0469c25b322ff48125, type: 2}
+    Hold: {fileID: 21300000, guid: 244423f571e5588428510d6d90d524a3, type: 2}
+    End: {fileID: 21300000, guid: 548dc5464fdecfb47863f931d8f08d18, type: 2}
+    TiledHold: 0
+    HitParticles:
+    - {fileID: 1798560226945379, guid: 5a5c83d6ed17a0444a2a639979eb9aa9, type: 2}

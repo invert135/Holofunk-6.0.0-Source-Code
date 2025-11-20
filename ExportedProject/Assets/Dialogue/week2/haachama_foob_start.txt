@@ -1,0 +1,153 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(stage2, 0)
+SetBGMEvent(dialogue/amesame, 0, 0.4)
+
+CreateSpriteEvent(1, 250, 0, mio, mio_sus0000)
+CreateSpriteEvent(1, 550, 0, foob, foob_happy10000)
+CreateSpriteEvent(1, -1920, 0, haato, HCMNeutral0000)
+CreateSpriteEvent(1, -550, 0, gura, GuraNani0000)
+CreateSpriteEvent(1, -250, 0, ame, AmeNormal0000)
+
+#define chrMio 0
+#define chrFubuki 1
+#define chrHaachama 2
+#define chrGura 3
+#define chrWatson 4
+
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrFubuki, true, true)
+TextEvent(fubuki, haachama.foob.start.0, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, haachama.foob.start.1, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, haachama.foob.start.2, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+SetBGMEvent(dialogue/silence, 0.4, 0)
+ChangeSpriteEvent(chrGura, gura, GuraSpooked0000)
+ChangeSpriteEvent(chrWatson, ame, AmeSpooked0000)
+SoundEvent(dialogue/sounds/creaking, 0.7, true)
+
+TextEvent(haachama, haachama.foob.start.3, haato)
+
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, haachama.foob.start.4, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+TweenSpriteAlphaEvent(chrHaachama, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrHaachama, false, -500, 0, 0, 0.8, OutQuint, false)
+
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0.4, Linear, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraSpooked0000, true)
+ChangeSpriteEvent(chrWatson, ame, AmeSpooked0000, true)
+TweenSpriteEvent(chrGura, false, 550, 0, 0, 1.3, OutQuint, false)
+TweenSpriteEvent(chrWatson, false, 250, 0, 0, 1.3, OutQuint, false)
+
+SetBGMEvent(dialogue/haachama, 0, 0.4)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMHandsTogether0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.foob.start.5, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, haachama.foob.start.6, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteEvent(chrWatson, ame, AmeSpooked0000)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TweenSpriteEvent(chrWatson, false, 1920, 0, 0.4, 0.8, InQuint, false)
+TweenSpriteAlphaEvent(chrWatson, 0, 0.4, 0.4, Linear, false)
+TextEvent(amelia, haachama.foob.start.7, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraSpooked0000)
+ChangeSpriteFocusEvent(chrGura, false, true)
+TweenSpriteEvent(chrGura, false, 1920, 0, 0.4, 0.8, InQuint, false)
+TweenSpriteAlphaEvent(chrGura, 0, 0.4, 0.4, Linear, false)
+TextEvent(gura, haachama.foob.start.8, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMCurious0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.foob.start.9, haato)
+ChangeSpriteEvent(chrHaachama, haato, HCMHandsTogether0000)
+TextEvent(haachama, haachama.foob.start.10, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, haachama.foob.start.11, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMSmile0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.foob.start.12, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, haachama.foob.start.13, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.start.14, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+TweenSpriteEvent(chrMio, false, 100, 0, 0, 1.3, OutQuint, false)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, haachama.foob.start.15, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.start.16, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMCurious0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.foob.start.17, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.start.18, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, haachama.foob.start.19, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000)
+ChangeSpriteEvent(chrHaachama, haato, HCMUnSmile0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.foob.start.20, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+TweenSpriteEvent(chrMio, false, 250, 0, 0, 1.3, OutQuint, false)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, haachama.foob.start.21, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.start.22, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, haachama.foob.start.23, gf)

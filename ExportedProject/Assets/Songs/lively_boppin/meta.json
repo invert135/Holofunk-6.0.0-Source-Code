@@ -1,0 +1,40 @@
+{
+	"name": "Lively Boppin'",
+	"artist": "Original: Camellia\nArrange: C013 Huff",
+	"week": 6,
+	"difficulties": [
+		{
+			"name": "easy",
+			"chart": "lively-boppin-easy",
+			"charter": "CoolStalker",
+			"displayName": "Easy"
+		},
+		{
+			"name": "normal",
+			"chart": "lively-boppin",
+			"charter": "CoolStalker",
+			"displayName": "Normal"
+		},
+		{
+			"name": "hard",
+			"chart": "lively-boppin-hard",
+			"charter": "CoolStalker",
+			"displayName": "Hard"
+		}
+	],
+	"initDifficulty": "normal",
+	"icon": "takamori",
+	"background": "takamori",
+	"colors": [
+		"0xFFF59F63",
+		"0xFFF59F63",
+		"0xFFF59F63",
+		"0xFFF59F63",
+		"0xFFF59F63",
+		"0xFFF59F63",
+		"0xFFF59F63",
+		"0xFFFA8072",
+		"0xFFFA8072",
+		"0xFFFA8072"
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"name": "Fantasy",
+	"lanes": [
+		{
+			"prefab": "arrowLEFT",
+			"note": "NoteLeft",
+			"hold": "purple hold0000",
+			"end": "purple tail0000"
+		},
+		{
+			"prefab": "arrowDOWN",
+			"note": "NoteDown",
+			"hold": "blue hold0000",
+			"end": "blue tail0000"
+		},
+		{
+			"prefab": "arrowUP",
+			"note": "NoteUp",
+			"hold": "green hold0000",
+			"end": "green tail0000"
+		},
+		{
+			"prefab": "arrowRIGHT",
+			"note": "NoteRight",
+			"hold": "red hold0000",
+			"end": "red tail0000"
+		}
+	]
+}

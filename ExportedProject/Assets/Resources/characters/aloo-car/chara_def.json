@@ -1,0 +1,263 @@
+{
+	"atlas": "AlooCar",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"next": "idleLoop",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"next": "singUPLoop",
+			"frameRate": 24,
+			"offsets": [
+				-17,
+				29
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"next": "singRIGHTLoop",
+			"frameRate": 24,
+			"offsets": [
+				-7,
+				-1
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"next": "singDOWNLoop",
+			"frameRate": 24,
+			"offsets": [
+				29,
+				-55
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"next": "singLEFTLoop",
+			"frameRate": 24,
+			"offsets": [
+				10,
+				-9
+			]
+		},
+		{
+			"name": "singUPLoop",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": [
+				-17,
+				29
+			],
+			"indices": [
+				6,
+				7,
+				8,
+				9
+			],
+			"loop": true
+		},
+		{
+			"name": "singRIGHTLoop",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": [
+				-7,
+				-1
+			],
+			"indices": [
+				6,
+				7,
+				8,
+				9
+			],
+			"loop": true
+		},
+		{
+			"name": "singDOWNLoop",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": [
+				29,
+				-55
+			],
+			"indices": [
+				6,
+				7,
+				8,
+				9
+			],
+			"loop": true
+		},
+		{
+			"name": "singLEFTLoop",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": [
+				10,
+				-9
+			],
+			"indices": [
+				6,
+				7,
+				8,
+				9
+			],
+			"loop": true
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": [
+				-17,
+				30
+			]
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": [
+				-8,
+				12
+			]
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": [
+				30,
+				-32
+			]
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": [
+				10,
+				-1
+			]
+		},
+		{
+			"name": "idle-fard",
+			"prefix": "BF idle fard",
+			"next":  "idleLoop-fard",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP-fard",
+			"prefix": "BF NOTE UP alt",
+			"frameRate": 24,
+			"offsets": [
+				-17,
+				29
+			]
+		},
+		{
+			"name": "singRIGHT-fard",
+			"prefix": "BF NOTE RIGHT alt",
+			"frameRate": 24,
+			"offsets": [
+				-7,
+				-1
+			]
+		},
+		{
+			"name": "singDOWN-fard",
+			"prefix": "BF NOTE DOWN alt",
+			"frameRate": 24,
+			"offsets": [
+				29,
+				-55
+			]
+		},
+		{
+			"name": "singLEFT-fard",
+			"prefix": "BF NOTE LEFT alt",
+			"frameRate": 24,
+			"offsets": [
+				10,
+				-9
+			]
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24
+		},
+		{
+			"name": "idleLoop",
+			"prefix": "BF idle dance",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "idleLoop-fard",
+			"prefix": "BF idle fard",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 430
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 305
+	},
+	"icon": "aloo",
+	"altIcon": "aloo_alt",
+	"playerIcon": "aloo_player",
+	"healthColors": [
+		{
+			"r": 0.93725490196078431372549019607843,
+			"g": 0.44313725490196078431372549019608,
+			"b": 0.69411764705882352941176470588235,
+			"a": 1
+		}
+	],
+	"trailColor": "0xFFEF71B1",
+	"leftFacing": true,
+	"hasLosing": true,	
+	"initAnim": "idle",
+	"deathChar": "aloo"
+}

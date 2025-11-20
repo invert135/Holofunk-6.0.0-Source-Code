@@ -1,0 +1,207 @@
+{
+	"atlas": "SpeakerNaeNae",
+	"animations": [
+		{
+			"name": "cheer",
+			"prefix": "GF Cheer",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				33
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "GF left note",
+			"interrupt": false,
+			"frameRate": 24,
+			"offsets": [
+				0,
+				16
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "GF Right Note",
+			"interrupt": false,
+			"frameRate": 24,
+			"offsets": [
+				0,
+				27
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "GF Up Note",
+			"interrupt": false,
+			"frameRate": 24,
+			"offsets": [
+				0,
+				46
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "GF Down Note",
+			"interrupt": false,
+			"frameRate": 24,
+			"offsets": [
+				0,
+				21
+			]
+		},
+		{
+			"name": "sad",
+			"prefix": "gf sad",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"frameRate": 24,
+			"offsets": [
+				-2,
+				13
+			]
+		},
+		{
+			"name": "danceLeft",
+			"prefix": "GF Dancing Beat",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"frameRate": 24,
+			"offsets": [
+				0,
+				31
+			],
+			"useBPMSpeed": true
+		},
+		{
+			"name": "danceRight",
+			"prefix": "GF Dancing Beat",
+			"indices": [
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29
+			],
+			"frameRate": 24,
+			"offsets": [
+				0,
+				31
+			],
+			"useBPMSpeed": true
+		},
+		{
+			"name": "hairBlow",
+			"prefix": "GF Dancing Beat Hair blowing",
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			],
+			"frameRate": 24,
+			"loop": true,
+			"interrupt": false,
+			"offsets": [
+				45,
+				31
+			]
+		},
+		{
+			"name": "hairFall",
+			"prefix": "GF Dancing Beat Hair Landing",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			],
+			"frameRate": 24,
+			"interrupt": false,
+			"danced": true,
+			"next": "danceRight",
+			"offsets": [
+				0,
+				31
+			]
+		},
+		{
+			"name": "scared",
+			"prefix": "GF FEAR ",
+			"frameRate": 24,
+			"loop": true,
+			"interrupt": false,
+			"offsets": [
+				-2,
+				28
+			]
+		}
+	],
+	"scale": 1.0,
+	"speakerPos": {
+		"x": 400,
+		"y": 130
+	},
+	"speakerChar": true,
+	"holdLength": 4.1,
+	"icon": "naenae",
+	"playerIcon": "naenae_player",
+	"healthColors": [
+		{
+			"r": 1,
+			"g": 0.94901960784313725490196078431373,
+			"b": 0.61960784313725490196078431372549,
+			"a": 1
+		}
+	],
+	"leftFacing": false,
+	"idleAnim": ["danceRight", "danceLeft"],
+	"idleBeat": 1,
+	"reflectionOffset": -50.0
+}

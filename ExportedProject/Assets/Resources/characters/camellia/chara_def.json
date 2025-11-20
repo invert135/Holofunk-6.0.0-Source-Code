@@ -1,0 +1,122 @@
+{
+	"atlas": "Camellia",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "Camellia_Idle",
+			"frameRate": 24,
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "Camellia_Up",
+			"frameRate": 24,
+			"offsets": {
+				"x": -2.5,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "Camellia_Right",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				-3
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "Camellia_Down",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				92
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "Camellia_Left",
+			"frameRate": 24,
+			"offsets": {
+				"x": 37,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "Camellia_Up_MISS",
+			"frameRate": 24,
+			"offsets": [
+				4,
+				125
+			]
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "Camellia_Right_MISS",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				23
+			]
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "Camellia_Down_MISS",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				93
+			]
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "Camellia_Left_MISS",
+			"frameRate": 24,
+			"offsets": [
+				93,
+				13
+			]
+		},
+		{
+			"name": "firstDeath",
+			"prefix": "Camellia_DEATH",
+			"frameRate": 24,
+			"offsets": [
+				5,
+				-12
+			]
+		},
+		{
+			"name": "deathLoop",
+			"prefix": "Camellia_DEATHLoop",
+			"frameRate": 24,
+			"offsets": [
+				5,
+				-12
+			]
+		}
+	],
+	"scale": 0.85,
+	"playerPos": {
+		"x": 895,
+		"y": 80
+	},
+	"opponentPos": {
+		"x": -500,
+		"y": -9
+	},
+	"holdLength": 10.8,
+	"healthColors": [
+		"0xFFD55F56"
+	],
+	"leftFacing": false,
+	"noteSkin": "step",
+	"initAnim": "idle",
+	"reflectionOffset": -180
+}

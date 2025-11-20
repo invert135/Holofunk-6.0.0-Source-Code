@@ -1,0 +1,322 @@
+{
+	"atlas": "NEWAloeDRIP",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": {
+				"x": -27,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": {
+				"x": 29,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			},
+			"overrideAnim": "singUP",
+			"miss": true
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -31,
+				"y": 0
+			},
+			"overrideAnim": "singRIGHT",
+			"miss": true
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			},
+			"overrideAnim": "singDOWN",
+			"miss": true
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			},
+			"overrideAnim": "singLEFT",
+			"miss": true
+		},
+		{
+			"name": "idle-fard",
+			"prefix": "BF idle fard",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP-fard",
+			"prefix": "BF NOTE UP alt",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT-fard",
+			"prefix": "BF NOTE RIGHT alt",
+			"frameRate": 24,
+			"offsets": {
+				"x": -27,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN-fard",
+			"prefix": "BF NOTE DOWN alt",
+			"frameRate": 24,
+			"offsets": {
+				"x": 29,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT-fard",
+			"prefix": "BF NOTE LEFT alt",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			}
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": {
+				"x": -10,
+				"y": 0
+			}
+		},
+		{
+			"name": "firstDeath",
+			"prefix": "BF dies",
+			"frameRate": 24,
+			"offsets": {
+				"x": 28,
+				"y": 34
+			}
+		},
+		{
+			"name": "deathLoop",
+			"prefix": "BF Dead Loop",
+			"frameRate": 24,
+			"offsets": {
+				"x": 30,
+				"y": 28
+			}
+		},
+		{
+			"name": "deathConfirm",
+			"prefix": "BF Dead confirm",
+			"frameRate": 24,
+			"offsets": {
+				"x": 30,
+				"y": 28
+			}
+		},
+		{
+			"name": "scared",
+			"prefix": "BF idle shaking",
+			"frameRate": 24,
+			"loop": true,
+			"interrupt": false,
+			"offsets": {
+				"x": -15,
+				"y": 0
+			}
+		},
+		{
+			"name": "dodge",
+			"prefix": "boyfriend dodge",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarIdle",
+			"prefix": "AloeGuitarIdle",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarSingLEFT",
+			"prefix": "AloeGuitarSingLeft",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarSingDOWN",
+			"prefix": "AloeGuitarSingDown",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarSingUP",
+			"prefix": "AloeGuitarSingUp",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarSingRIGHT",
+			"prefix": "AloeGuitarSingRight",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarLEFT",
+			"prefix": "AloeGuitarLeft",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarDOWN",
+			"prefix": "AloeGuitarDown",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarMIDDLE",
+			"prefix": "AloeGuitarMiddle",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarUP",
+			"prefix": "AloeGuitarUp",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarRIGHT",
+			"prefix": "AloeGuitarRight",
+			"frameRate": 24
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarLEFTmiss",
+			"prefix": "AloeGuitarMissLeft",
+			"frameRate": 24,
+			"miss": true,
+			"overrideAnim": "guitarLEFT"
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarDOWNmiss",
+			"prefix": "AloeGuitarMissDown",
+			"frameRate": 24,
+			"miss": true,
+			"overrideAnim": "guitarDOWN"
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarMIDDLEmiss",
+			"prefix": "AloeGuitarMissMiddle",
+			"frameRate": 24,
+			"miss": true,
+			"overrideAnim": "guitarMIDDLE"
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarUPmiss",
+			"prefix": "AloeGuitarMissUp",
+			"frameRate": 24,
+			"miss": true,
+			"overrideAnim": "guitarUP"
+		},
+		{
+			"atlas": "CoolGuitar_Aloe_Assets2",
+			"name": "guitarRIGHTmiss",
+			"prefix": "AloeGuitarMissRight",
+			"frameRate": 24,
+			"miss": true,
+			"overrideAnim": "guitarRIGHT"
+		},
+		{
+			"atlas": "Transition",
+			"name": "guitarPickup",
+			"prefix": "Guitar Transition",
+			"frameRate": 24
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 430
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 369
+	},		
+	"icon": "aloo",
+	"altIcon": "aloo_alt",
+	"playerIcon": "aloo_player",
+	"healthColors": [
+		{
+			"r": 0.93725490196078431372549019607843,
+			"g": 0.44313725490196078431372549019608,
+			"b": 0.69411764705882352941176470588235,
+			"a": 1
+		}
+	],
+	"trailColor": "0xFFEF71B1",
+	"leftFacing": true,
+	"hasLosing": true,	
+	"idleAnim": ["idle"],
+	"reflectionOffset": -50.0
+}

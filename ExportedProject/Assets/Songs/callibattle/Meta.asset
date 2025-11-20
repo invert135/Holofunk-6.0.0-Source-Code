@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: Off With Their Heads
+  artist: "Original: Calliope Mori\nArrange: GGalactigal"
+  week: 1
+  useVocals: 1
+  isEx: 0
+  freeplayDialogue: 0
+  IgnoreCharacter: 0
+  DisallowPlayOpponent: 0
+  RequireUnlock: 0
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 0
+  NewTag: 0
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: easy
+    chart:
+      m_AssetGUID: e8a937ed9fc506d4db83262beee4da34
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Easy
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: normal
+    chart:
+      m_AssetGUID: 6f54be25be571bb418562971beaae769
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Normal
+    color: {r: 0, g: 0, b: 0, a: 1}
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: 5dc9d0380171d1744a31211016224a1c
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: Kodapop
+    displayName: Hard
+    color: {r: 0, g: 0, b: 0, a: 1}
+  initDifficulty: normal
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: calli_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: calli_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: 3df88762c47222741995b31eb2ebb3f0
+    m_SubObjectName: calli
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 1, g: 0.59607846, b: 0.7411765, a: 7.224108E+28}
+  loadingScreen:
+    m_AssetGUID: 4bb5208e0122c63449a2492d10e61948
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 0}
+  PostSongDialogue: {fileID: 0}

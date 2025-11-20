@@ -1,0 +1,123 @@
+{
+	"atlas": "CocoaCar",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "Mom Idle",
+			"frameRate": 24,
+			"next": "idleLoop",
+			"offsets": [
+				0,
+				15
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "Mom Up Pose",
+			"frameRate": 24,
+			"offsets": [
+				35,
+				52
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "Mom Pose Left",
+			"frameRate": 24,
+			"offsets": [
+				-30,
+				-80
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "MOM DOWN POSE",
+			"frameRate": 24,
+			"offsets": [
+				20,
+				-200
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "Mom Left Pose",
+			"frameRate": 24,
+			"offsets": [
+				61,
+				-52
+			]
+		},
+		{
+			"name": "singUP-alt",
+			"prefix": "Coco Laugh Up",
+			"frameRate": 24,
+			"offsets": [
+				35,
+				52
+			]
+		},
+		{
+			"name": "singRIGHT-alt",
+			"prefix": "Coco Laugh Right",
+			"frameRate": 24,
+			"offsets": [
+				-30,
+				-89
+			]
+		},
+		{
+			"name": "singDOWN-alt",
+			"prefix": "Coco Laugh Down",
+			"frameRate": 24,
+			"offsets": [
+				20,
+				-200
+			]
+		},
+		{
+			"name": "singLEFT-alt",
+			"prefix": "Coco Laugh Left",
+			"frameRate": 24,
+			"offsets": [
+				61,
+				-52
+			]
+		},
+		{
+			"name": "idleLoop",
+			"prefix": "Mom Idle",
+			"loop": true,
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			],
+			"frameRate": 24,
+			"offsets": [
+				0,
+				15
+			]
+		}
+	],
+	"scale": 1.0,
+	"opponentPos": {
+		"x": 20,
+		"y": -50
+	},
+	"camPos": {
+		"x": 0,
+		"y": 135
+	},
+	"icon": "cocoa",
+	"healthColors": [
+		{
+			"r": 0.9137255,
+			"g": 0.4784314,
+			"b": 0.2392157,
+			"a": 1
+		}
+	],
+	"leftFacing": false,
+	"initAnim": "idle"
+}

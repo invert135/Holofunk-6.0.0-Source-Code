@@ -1,0 +1,44 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stagec, 0)
+SetBGMEvent(dialogue/camellia, 0, 1.5)
+
+CreateSpriteEvent(1, 500, 0, botan, Smile1.png)
+CreateSpriteEvent(1, -500, 0, camellia, camellia2.png)
+
+#define chrBotan 0
+#define chrCamellia 1
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrCamellia)
+TextEvent(camellia, lioness_pride.end.0, camellia)
+
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, lioness_pride.end.1, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Smile2.png)
+TextEvent(botan, lioness_pride.end.2, botan)
+
+ChangeSpriteEvent(chrCamellia, camellia, camellia1.png)
+ChangeSpriteFocusEvent(chrCamellia)
+TextEvent(camellia, lioness_pride.end.3, camellia)
+
+ChangeSpriteEvent(chrBotan, botan, Smile1.png)
+TextEvent(camellia, lioness_pride.end.4, camellia)
+TextEvent(camellia, lioness_pride.end.5, camellia)
+
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, lioness_pride.end.6, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Smile2.png)
+TweenSpriteEvent(chrBotan, false, 1920, 0, 0.2, 0.9, InQuint, false)
+TextEvent(botan, lioness_pride.end.7, botan)
+
+ChangeSpriteFocusEvent(chrCamellia)
+TextEvent(camellia, lioness_pride.end.8, camellia)
+TextEvent(camellia, lioness_pride.end.9, camellia)
+
+ChangeSpriteEvent(chrCamellia, camellia, camellia2.png)
+TextEvent(camellia, lioness_pride.end.10, camellia)

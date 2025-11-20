@@ -1,0 +1,53 @@
+{
+	"name": "Lioness' Pride",
+	"artist": "Original: Camellia\nArrange: GGalactigal",
+	"week": 4,
+	"difficulties": [
+		{
+			"name": "easy",
+			"chart": "lioness-pride-easy",
+			"charter": "CoolStalker",
+			"displayName": "Easy"
+		},
+		{
+			"name": "normal",
+			"chart": "lioness-pride",
+			"charter": "CoolStalker",
+			"displayName": "Normal"
+		},
+		{
+			"name": "hard",
+			"chart": "lioness-pride-hard",
+			"charter": "CoolStalker",
+			"displayName": "Hard"
+		},
+		{
+			"hidden": true,
+			"name": "easy-alt",
+			"chart": "lioness-pride-easy-alt",
+			"charter": "CoolStalker",
+			"displayName": "Easy (Camellia)"
+		},
+		{
+			"hidden": true,
+			"name": "normal-alt",
+			"chart": "lioness-pride-alt",
+			"charter": "CoolStalker",
+			"displayName": "Normal (Camellia)"
+		},
+		{
+			"hidden": true,
+			"name": "hard-alt",
+			"chart": "lioness-pride-hard-alt",
+			"charter": "CoolStalker",
+			"displayName": "Hard (Camellia)"
+		}
+	],
+	"initDifficulty": "normal",
+	"hasExtraDifficulties": true,
+	"icon": "camellia",
+	"background": "camellia",
+	"colors": [
+		"0xFFD55F56"
+	]
+}

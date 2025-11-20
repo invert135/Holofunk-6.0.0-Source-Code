@@ -1,0 +1,51 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(stage1, 0)
+SetBGMEvent(pause_fubuki, 0, 1.5)
+
+CreateSpriteEvent(1, 1920, 0, foob, foob_neutral0000)
+CreateSpriteEvent(1, -1920, 0, mio, mio_frown0000)
+
+#define chrFubuki 0
+#define chrMio 1
+
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrFubuki, false, 500, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrMio, false, -500, 0, 0, 1.3, OutQuint, false)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, tutorial.foob.start.0, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, tutorial.foob.start.1, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, tutorial.foob.start.2, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_sus0000)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, tutorial.foob.start.3, gf)
+TextEvent(mio, tutorial.foob.start.4, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, tutorial.foob.start.5, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, tutorial.foob.start.6, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_frown0000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, tutorial.foob.start.7, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+TextEvent(fubuki, tutorial.foob.start.8, boyfriend)

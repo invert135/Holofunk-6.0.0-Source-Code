@@ -1,0 +1,100 @@
+#prefab Yakuza
+
+ChangeBackgroundEvent(stage4night, 0)
+SetBGMEvent(dialogue/yakuza_start, 0, 0.4)
+
+CreateSpriteEvent(1, 1920, 0, botan2, Botan.png0000)
+CreateSpriteEvent(1, -500, 0, aloe4, AloeLeaning Shocked0000)
+CreateSpriteEvent(1, 500, 0, nene2, NeneDefault Cheery0000)
+CreateSpriteEvent(1, 500, 0, lamy, Lamy.png)
+CreateSpriteEvent(1, 500, 0, polka, Polka.png)
+CreateSpriteEvent(1, -500, 0, coco, DripGrin.png)
+
+#define chrBotan 0
+#define chrAloe 1
+#define chrNene 2
+#define chrLamy 3
+#define chrPolka 4
+#define chrCoco 5
+
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrLamy, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrPolka, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+DialogueBoxAnimationEvent(2, RightSplash, true)
+TweenSpriteAlphaEvent(chrBotan, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrBotan, false, 500, 0, 0, 2, OutQuint, false)
+SoundEvent(dialogue/sounds/shopping, 0.6, true)
+TextEvent(botan, bakamitai.aloe.start.0, botan)
+ChangeSpriteFocusEvent(chrBotan, false, false)
+
+DialogueBoxAnimationEvent(1, LeftSplash, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning Shocked0000, true)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, bakamitai.aloe.start.1, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrBotan, false, true)
+TextEvent(botan, bakamitai.aloe.start.2, botan)
+ChangeSpriteFocusEvent(chrBotan, false, false)
+
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0.2, Linear, true)
+TweenSpriteAlphaEvent(chrLamy, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrLamy, false, true)
+TextEvent(lamy, bakamitai.aloe.start.3, lamy)
+ChangeSpriteFocusEvent(chrLamy, false, false)
+
+TweenSpriteAlphaEvent(chrLamy, 0, 0, 0.2, Linear, true)
+TweenSpriteAlphaEvent(chrPolka, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrPolka, false, true)
+TextEvent(polka, bakamitai.aloe.start.4, polka)
+ChangeSpriteFocusEvent(chrPolka, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, bakamitai.aloe.start.5, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrNene, nene2, NeneDefault Cheery0000, true)
+TweenSpriteAlphaEvent(chrPolka, 0, 0, 0.2, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TextEvent(nene, bakamitai.aloe.start.6, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.2, Linear, true)
+TextEvent(aloe, bakamitai.aloe.start.7, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrNene, nene2, NeneDefault Determined0000, true)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TextEvent(nene, bakamitai.aloe.start.8, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning Teary0000, true)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, bakamitai.aloe.start.9, boyfriend)
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning TearySmile0000, true)
+TextEvent(aloe, bakamitai.aloe.start.10, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0.2, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0.2, Linear, true)
+SetSpritePositionEvent(chrAloe, 500, 0)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.2, Linear, false)
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, bakamitai.aloe.start.11, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe4, AloeSidetilt Boast0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, bakamitai.aloe.start.12, boyfriend)

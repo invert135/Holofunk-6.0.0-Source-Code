@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a950379df39ad54dd5b4a12b1d429fe8, type: 3}
+  m_Name: sinner_aloe_start
+  m_EditorClassIdentifier:
+  DialogueBox: {fileID: 1283611274843590, guid: 43438c5bc2f836346a0f3922aacbca9d, type: 2}
+  Events:
+  - {fileID: 11400000, guid: 870fba61fc44b79418662d4b13da034f, type: 2}
+  - {fileID: 11400000, guid: 16f67d00bcf470c4ba9a9586130875c8, type: 2}
+  - {fileID: 11400000, guid: 22c5d27daec07a04584c5e847f930eb4, type: 2}
+  - {fileID: 11400000, guid: 58cb8cb1d3ac77c4991415ca052be264, type: 2}
+  - {fileID: 11400000, guid: 6e3bb11d559d32846972035e3a886d1d, type: 2}
+  - {fileID: 11400000, guid: 9e4b91efd82024c43b110aca71206840, type: 2}
+  - {fileID: 11400000, guid: 2ea7b3307f29fe94aba4d373c78e1402, type: 2}
+  - {fileID: 11400000, guid: d3a89a205da96d04eb19444a622a0195, type: 2}
+  - {fileID: 11400000, guid: ac8e0ba55ff78944190289069886eaf6, type: 2}
+  - {fileID: 11400000, guid: 3317c2909bba32641b8cd15154bca38a, type: 2}
+  - {fileID: 11400000, guid: 5d99bab2522ffff47bd5760884b67e63, type: 2}
+  - {fileID: 11400000, guid: 20d7c7c3b69f7274d995837464177fc9, type: 2}
+  - {fileID: 11400000, guid: ea72a9c4ba286964cb02c4d2c37fe3ba, type: 2}
+  - {fileID: 11400000, guid: 85802a9d970e3b442b742196c10dae5d, type: 2}
+  - {fileID: 11400000, guid: 2c03531e81f30de4db70cfd79612df52, type: 2}
+  - {fileID: 11400000, guid: aca602c1e308c574b9d27345be27a457, type: 2}
+  - {fileID: 11400000, guid: 96a7437fb88a1bf44bb2484feb478644, type: 2}
+  - {fileID: 11400000, guid: 86e5e177d95532c448f52cf5168d83b0, type: 2}
+  - {fileID: 11400000, guid: 985ceb7e3c93985418fe869b897d9765, type: 2}
+  - {fileID: 11400000, guid: b69c316a622973049a0a3b0aacae5de8, type: 2}
+  - {fileID: 11400000, guid: 810179957a151104197a15f623c77095, type: 2}
+  - {fileID: 11400000, guid: 90005bd99cf33a1488f0117cd3cc16ea, type: 2}
+  - {fileID: 11400000, guid: 80c85349b02bc3e4d8b0c2a1580ac77f, type: 2}
+  - {fileID: 11400000, guid: 75694bd114fe2aa489afffda78f0e91b, type: 2}
+  - {fileID: 11400000, guid: 01997bb233c737c489efbdc650b73af4, type: 2}
+  - {fileID: 11400000, guid: 4a088350f5a134d4fb6221a5c68e0408, type: 2}
+  - {fileID: 11400000, guid: 615f283c2218fa54497ec10408f82729, type: 2}
+  - {fileID: 11400000, guid: 7486c319de4a9514282bbdbf73565cd2, type: 2}
+  - {fileID: 11400000, guid: 5a01c02aa31f85a4c909e7340192fd8e, type: 2}
+  - {fileID: 11400000, guid: b7e3fb3a8a3a59047bfda0ca0df405ec, type: 2}
+  - {fileID: 11400000, guid: 2ba28b0da7d867d41bbf416ed631d961, type: 2}
+  - {fileID: 11400000, guid: 8ee883d1ef61d294bbd3ed1188519156, type: 2}
+  - {fileID: 11400000, guid: d10551a60b4ce4a4d93f22e2cbdc6845, type: 2}
+  - {fileID: 11400000, guid: f6dbbe182c6571c48adefd38c52da908, type: 2}
+  - {fileID: 11400000, guid: a0fcf8257d8901042abd654521a04812, type: 2}
+  - {fileID: 11400000, guid: 02d734a808a1e264c8fed1c4a3b7e256, type: 2}
+  - {fileID: 11400000, guid: ed313c54d8e517845aef1e0fa4456d7a, type: 2}
+  - {fileID: 11400000, guid: 47a6cfa52c3503b4d9cbd5392db15c77, type: 2}
+  - {fileID: 11400000, guid: d11fe99f944297242be6b82f4f855c09, type: 2}
+  - {fileID: 11400000, guid: 5f7b410a2663b9a40b5f193805ae8e7c, type: 2}
+  - {fileID: 11400000, guid: 8699585c89d861243920d362889c8ed4, type: 2}
+  - {fileID: 11400000, guid: 4aa2d46ff6a51734b9d5d1fa00519967, type: 2}
+  - {fileID: 11400000, guid: 50b113ee93a8ea54da24058dcf328ca4, type: 2}
+  - {fileID: 11400000, guid: 68bcc37f33b229449ade74f9309d4661, type: 2}
+  - {fileID: 11400000, guid: 136516410d562dd43bfbfcb640a73f8d, type: 2}
+  - {fileID: 11400000, guid: fbbb75272656b394e9bc0de6e909ea23, type: 2}
+  - {fileID: 11400000, guid: aaa5580af0fa2ad41b6fe1b35594fec0, type: 2}
+  - {fileID: 11400000, guid: 213fb7f70a8101d4d85384825a72f69c, type: 2}
+  - {fileID: 11400000, guid: 6a98eb64b9d3cd84bb99de0a9c6101f2, type: 2}

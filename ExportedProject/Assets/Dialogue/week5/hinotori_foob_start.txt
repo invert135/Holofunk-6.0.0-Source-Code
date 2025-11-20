@@ -1,0 +1,217 @@
+#prefab HololivePersonaFubuki
+
+ChangeBackgroundEvent(stage5mall, 0)
+SetBGMEvent(dialogue/p3_palownianmall, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, mio, mio_frown0000)
+CreateSpriteEvent(1, 500, 0, foob, foob_neutral0000)
+CreateSpriteEvent(1, -1920, 0, ina, Smile.png)
+CreateSpriteEvent(1, -1920, 0, calli5, Casual Smug0000)
+CreateSpriteEvent(1, -1920, 0, irys, irys)
+CreateSpriteEvent(1, -1920, 0, kiara, CasualWorry.png)
+
+#define chrMio 0
+#define chrFubuki 1
+#define chrIna 2
+#define chrCalliope 3
+#define chrIrys 4
+#define chrKiara 5
+
+CreateOverlayEvent(0,0,p3_week5evening_fubuki)
+TweenSpriteAlphaEvent(0, 0, 0, 0, Linear, false, true)
+
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrCalliope, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrIrys, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrKiara, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, hinotori.foob.start.0, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, hinotori.foob.start.1, gf)
+
+ChangeSpriteEvent(chrMio, mio, mio_smile0000)
+TextEvent(mio, hinotori.foob.start.2, gf)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, hinotori.foob.start.3, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+TextEvent(fubuki, hinotori.foob.start.4, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+ChangeSpriteEvent(chrMio, mio, mio_blush0000)
+TextEvent(mio, hinotori.foob.start.5, gf)
+
+ChangeSpriteEvent(chrMio, mio, mio_frown0000)
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+TextEvent(mio, hinotori.foob.start.6, gf)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, hinotori.foob.start.7, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+ChangeSpriteEvent(chrMio, mio, mio_sus0000)
+TextEvent(mio, hinotori.foob.start.8, gf)
+
+TweenSpriteEvent(chrIna, false, -500, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 550, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrMio, false, 250, 0, 0, 0.8, OutQuint, false)
+ChangeSpriteEvent(chrMio, mio, mio_sus0000, true)
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, hinotori.foob.start.9, ina)
+
+ChangeSpriteFocusEvent(chrMio)
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+TextEvent(mio, hinotori.foob.start.10, gf)
+
+ChangeSpriteFocusEvent(chrIna)
+ChangeSpriteEvent(chrIna, ina, Scared.png)
+TextEvent(ina, hinotori.foob.start.11, ina)
+
+ChangeSpriteFocusEvent(chrFubuki)
+ChangeSpriteEvent(chrFubuki, foob, foob_yes10000)
+TextEvent(fubuki, hinotori.foob.start.12, boyfriend)
+
+ChangeSpriteFocusEvent(chrIna)
+ChangeSpriteEvent(chrIna, ina, Normal.png)
+TextEvent(ina, hinotori.foob.start.13, ina)
+
+ChangeSpriteEvent(chrIna, ina, Smile.png)
+TextEvent(ina, hinotori.foob.start.14, ina)
+
+ChangeSpriteFocusEvent(chrFubuki)
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000)
+TextEvent(fubuki, hinotori.foob.start.15, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+TextEvent(mio, hinotori.foob.start.16, gf)
+
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+TextEvent(mio, hinotori.foob.start.17, gf)
+
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, hinotori.foob.start.18, ina)
+TweenSpriteEvent(chrMio, false, 500, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 1800, 0, 0, 0.4, OutQuint, false)
+
+TweenSpriteEvent(chrIna, false, 50, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrCalliope, false, -600, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrCalliope, 1, 0, 0.4, Linear, true)
+TweenSpriteAlphaEvent(0, 1, 0, 0.4, Linear, false, true)
+ChangeDialogueBoxSetEvent(1)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope, hinotori.foob.start.19, calli)
+
+ChangeSpriteFocusEvent(chrIna)
+ChangeSpriteEvent(chrIna, ina, Ded.png, true)
+TextEvent(ina, hinotori.foob.start.20, ina)
+
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope, hinotori.foob.start.21, calli)
+
+TweenSpriteEvent(chrCalliope, false, -300, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrIrys, false, -700, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrIrys, 1, 0, 0.6, Linear, true)
+TextEvent(calliope, hinotori.foob.start.22, calli)
+
+ChangeSpriteFocusEvent(chrIrys)
+TextEvent(irys, hinotori.foob.start.23, irys)
+
+ChangeSpriteFocusEvent(chrIna)
+ChangeSpriteEvent(chrIna, ina, Scared.png, true)
+TextEvent(ina, hinotori.foob.start.24, ina)
+
+TweenSpriteEvent(chrIrys, false, -1920, 0, 0, 0.4, InQuint, false)
+TweenSpriteEvent(chrCalliope, false, -600, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope, hinotori.foob.start.25, calli)
+
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, hinotori.foob.start.26, ina)
+
+TweenSpriteEvent(chrCalliope, false, -400, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrKiara, false, -650, 0, 0, 0.4, OutQuint, false)
+TweenSpriteAlphaEvent(chrKiara, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrKiara)
+TextEvent(kiara, hinotori.foob.start.27, kiara)
+
+ChangeSpriteFocusEvent(chrCalliope)
+ChangeSpriteEvent(chrCalliope, calli5, Casual Grin0000)
+TextEvent(calliope, hinotori.foob.start.28, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, Casual Normal0000)
+TextEvent(calliope, hinotori.foob.start.29, calli)
+
+ChangeSpriteEvent(chrCalliope, calli5, CasualGun Angry0000)
+ChangeSpriteEvent(chrKiara, kiara, CasualShocked.png)
+ChangeSpriteEvent(chrIna, ina, Scared.png, true)
+TextEvent(calliope, hinotori.foob.start.30, calli)
+
+ChangeSpriteFocusEvent(chrKiara)
+TextEvent(kiara, hinotori.foob.start.31, kiara)
+
+ChangeSpriteFocusEvent(chrCalliope)
+ChangeSpriteEvent(chrCalliope, calli5, Casual Grin0000)
+TextEvent(calliope, hinotori.foob.start.32, calli)
+
+ChangeSpriteFocusEvent(chrKiara)
+ChangeSpriteEvent(chrKiara, kiara, CasualLovestruck.png)
+TweenSpriteEvent(chrCalliope, false, -600, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrKiara, false, -350, 0, 0, 0.4, OutQuint, false)
+TextEvent(kiara, hinotori.foob.start.33, kiara)
+
+ChangeSpriteEvent(chrKiara, kiara, CasualAngry.png)
+TextEvent(kiara, hinotori.foob.start.34, kiara)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_neutral0000)
+ChangeSpriteEvent(chrMio, mio, mio_shock0000, true)
+TweenSpriteEvent(chrMio, false, 350, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 650, 0, 0, 0.4, OutQuint, false)
+TweenSpriteEvent(chrIna, false, 0, 0, 0, 0.4, OutQuint, false)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, hinotori.foob.start.35, gf)
+
+ChangeSpriteFocusEvent(chrFubuki)
+ChangeSpriteEvent(chrFubuki, foob5, foob_frown0000)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.6, Linear, false)
+TextEvent(fubuki, hinotori.foob.start.36, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob5, foob_happy20000)
+TextEvent(fubuki, hinotori.foob.start.37, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli5, Casual Normal0000)
+ChangeSpriteEvent(chrKiara, kiara, CasualNormal.png)
+TextEvent(fubuki, hinotori.foob.start.38, boyfriend)
+
+ChangeSpriteEvent(chrCalliope, calli5, Casual Grin0000)
+ChangeSpriteFocusEvent(chrCalliope)
+TextEvent(calliope, hinotori.foob.start.39, calli)
+
+ChangeSpriteFocusEvent(chrFubuki)
+ChangeSpriteEvent(chrFubuki, foob5, foob_neutral0000)
+TextEvent(fubuki, hinotori.foob.start.40, boyfriend)
+
+ChangeSpriteFocusEvent(chrCalliope)
+ChangeSpriteEvent(chrCalliope, calli5, Casual Uh0000)
+TextEvent(calliope, hinotori.foob.start.41, calli)
+
+ChangeSpriteFocusEvent(chrKiara)
+TextEvent(kiara, hinotori.foob.start.42, kiara)
+
+ChangeSpriteEvent(chrIna, ina, Scared.png, true)
+ChangeSpriteFocusEvent(chrIna)
+TweenSpriteAlphaEvent(chrIna, 0, 1, 2.5, Linear, false)
+TextEvent(ina, hinotori.foob.start.43, ina)

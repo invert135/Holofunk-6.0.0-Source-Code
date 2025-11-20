@@ -1,0 +1,93 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(week6room, 0)
+SetBGMEvent(dialogue/wind, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, Korone/MenacingTeeth)
+CreateSpriteEvent(1, -1920, 0, Reg_Okayu_Portraits, OkayuHappy0000)
+CreateSpriteEvent(1, 250, 0, nene, NeneDefault Cheery0000)
+CreateSpriteEvent(1, 500, 0, aloe, AloeSidetilt Flattered0000)
+
+#define chrKorone 0
+#define chrOkayu 1
+#define chrNene 2
+#define chrAloe 3
+
+TweenSpriteAlphaEvent(chrKorone, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+TweenSpriteAlphaEvent(chrKorone, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, doog.aloe.end.0, nene)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, doog.aloe.end.1, aloe)
+
+ChangeSpriteEvent(chrKorone, Korone/UrDead,)
+ChangeSpriteFocusEvent(chrKorone)
+TextEvent(korone, doog.aloe.end.2, korone)
+
+TweenSpriteEvent(chrKorone, false, -200, 0, 0.4, 0.6, OutQuint, false)
+TweenSpriteEvent(chrOkayu, false, -500, 0, 0, 0.6, OutQuint, true)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.aloe.end.3, okayu)
+
+SetBGMEvent(dialogue/week6sallgood, 0, 0.01)
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+ChangeSpriteEvent(chrKorone, Korone/Happy2,, true)
+TweenSpriteEvent(chrKorone, false, -100, -25, 0, 0, Linear, true) // Have to offset this portrait
+ChangeSpriteFocusEvent(chrKorone)
+TextEvent(korone, doog.aloe.end.4, korone)
+
+ChangeSpriteEvent(chrOkayu, Reg_Okayu_Portraits, OkayuRegular0000)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.aloe.end.5, okayu)
+
+ChangeSpriteEvent(chrKorone, Korone/Happy,, true)
+ChangeSpriteFocusEvent(chrKorone)
+TextEvent(korone, doog.aloe.end.6, korone)
+// TextEvent([tween], doog.aloe.end.7, )
+
+TweenSpriteEvent(chrKorone, false, -1920, 0, 0, 0.6, InQuint, true)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+ChangeSpriteEvent(chrOkayu, Reg_Okayu_Portraits, OkayuHappy0000)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.aloe.end.8, okayu)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Grin0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, doog.aloe.end.9, aloe)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, doog.aloe.end.10, nene)
+
+ChangeSpriteEvent(chrOkayu, Reg_Okayu_Portraits, OkayuRegular0000)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.aloe.end.11, okayu)
+
+ChangeSpriteEvent(chrOkayu, Reg_Okayu_Portraits, OkayuOh0000)
+TextEvent(okayu, doog.aloe.end.12, okayu)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning SoDone0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, doog.aloe.end.13, aloe)
+
+ChangeSpriteEvent(chrOkayu, Reg_Okayu_Portraits, OkayuRegular0000)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.aloe.end.14, okayu)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Grin0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, doog.aloe.end.15, aloe)
+
+ChangeSpriteEvent(chrOkayu, Reg_Okayu_Portraits, OkayuHappy0000)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, doog.aloe.end.16, okayu)

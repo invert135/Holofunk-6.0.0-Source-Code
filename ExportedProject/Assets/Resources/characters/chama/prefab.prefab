@@ -1,0 +1,261 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1086724828503716
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4759804185804504}
+  - component: {fileID: 212922241740301506}
+  - component: {fileID: 95679583730392517}
+  - component: {fileID: 114896026419770264}
+  m_Layer: 0
+  m_Name: prefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4759804185804504
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1086724828503716}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!212 &212922241740301506
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1086724828503716}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a3d3d52d388bc1446a63d80ef0834417, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 0
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -432952393
+  m_SortingLayer: 1
+  m_SortingOrder: 2
+  m_Sprite: {fileID: 21300000, guid: ecac005b67b0f2741be923642a49a021, type: 2}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 3.92, y: 5.77}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &95679583730392517
+Animator:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1086724828503716}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 2793853209e21804eaf6ff615866ffb3, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorControllerStateOnDisable: 0
+--- !u!114 &114896026419770264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1086724828503716}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69961dbbdcf3331bcd9c6f5555b7d067, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  chartFocus: 1
+  noteHeld: 0
+  missed: 0
+  data:
+    atlas: Chama
+    animations:
+    - name: idle
+      atlas:
+      prefix: monster idle
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    - name: singUP
+      atlas:
+      prefix: monster up note
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    - name: singRIGHT
+      atlas:
+      prefix: Monster Right note
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    - name: singDOWN
+      atlas:
+      prefix: monster down
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    - name: singLEFT
+      atlas:
+      prefix: Monster left note
+      indices:
+      frameRate: 24
+      offsets: {x: 0, y: 0}
+      holdStart: 0
+      holdEnd: 3
+      loop: 0
+      useBPMSpeed: 0
+      idleInterrupt: 0
+      noteInterrupt: 1
+      losing: 0
+      winning: 0
+      miss: 0
+      overrideAnim:
+      flipXOverride:
+      next:
+    maxAnimFrame: 20
+    speakerChar: 0
+    icon:
+      losing: {fileID: 21300000, guid: cba429a5d4ff15447a66a724075c4115, type: 2}
+      neutral: {fileID: 21300000, guid: ee4607e76f733bc4986ba8752355939d, type: 2}
+      winning: {fileID: 21300000, guid: a95a1c51bec10f441a6587f0781a0a34, type: 2}
+    altIcon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    playerIcon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    playerAltIcon:
+      losing: {fileID: 0}
+      neutral: {fileID: 0}
+      winning: {fileID: 0}
+    idleAnim:
+    - idle
+    idleBeat: 2
+    noteAnims:
+    - singLEFT
+    - singDOWN
+    - singUP
+    - singRIGHT
+    leftFacing: 0
+    healthColors:
+    - {r: 0.9529412, g: 1, b: 0.43137255, a: 88}
+    deathCharacter: {fileID: 0}
+    deathSound: {fileID: 0}
+    deathMusicBPM: 100
+    deathMusic: {fileID: 0}
+    deathConfirm: {fileID: 0}
+  type: 1
+  CanIdle: 1
+  NoteAnimLocked: 0
+  currentAnim:
+  currentState:
+  animSuffix:
+  lastBeat: 0
+  losing: 0
+  winning: 0
+  forceWinning: 0
+  forceLosing: 0

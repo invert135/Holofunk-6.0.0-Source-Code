@@ -1,0 +1,41 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stage3, 0)
+SetBGMEvent(dialogue/rooshbotanbgm, 0, 0.5)
+
+CreateSpriteEvent(1, -500, 0, botan, Smile1.png)
+CreateSpriteEvent(1, 0, 0, mio, mio_smile0000)
+CreateSpriteEvent(1, 500, 0, foob, foob_neutral0000)
+
+#define chrBotan 0
+#define chrMio 1
+#define chrFubuki 2
+
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+TweenSpriteAlphaEvent(chrBotan, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, false)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, lioness_pride.foob.start.0, gf)
+
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, lioness_pride.foob.start.1, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Smile2.png, true)
+TextEvent(botan, lioness_pride.foob.start.2, botan)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000) 
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, lioness_pride.foob.start.3, boyfriend)
+
+ChangeSpriteEvent(chrMio, mio, mio_blush0000, true) 
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, lioness_pride.foob.start.4, gf)

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1013918705600052
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4406663016221836}
+  - component: {fileID: 114528195887252213}
+  m_Layer: 0
+  m_Name: DeltaruneGameOver
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4406663016221836
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1013918705600052}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114528195887252213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1013918705600052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4aa2e58f73d67c627a4371c348c9db10, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  Deltarune: 1
+  GameOverText: {fileID: 1540835513900103, guid: f0c93ca866b9bc74dbd60f3a3c5282a5, type: 2}
+  SoulPrefab: {fileID: 1889228159951687, guid: 4de69caa782fd704c8f8c7069f2d758c, type: 2}
+  ShardPrefab: {fileID: 1695709220596340, guid: f2d149dad4ca51543b736809c5625e38, type: 2}
+  BreakSound: {fileID: 8300000, guid: ce045d2a6ace340488d1dcc891876136, type: 3}
+  ShatterSound: {fileID: 8300000, guid: ab640cedaec7d2c42a87f1dd5d878d78, type: 3}
+  ContinueSound: {fileID: 8300000, guid: a9f9710714ae2d1408521bb2364a534a, type: 3}
+  Music: {fileID: 8300000, guid: 5ce34462746430a43a4cd162a4600214, type: 3}
+  Monsters:
+  - sans

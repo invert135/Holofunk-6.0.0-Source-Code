@@ -1,0 +1,112 @@
+{
+	"atlas": "Kone_Sus",
+	"animations": [
+		{
+			"name": "idle",
+			"loop": true,
+			"prefix": "KoroneIdle",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"next": "singUP-loop",
+			"prefix": "KoroneUp",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP-loop",
+			"prefix": "KoroneUp",
+			"indices": [8, 9, 10, 11],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"next": "singRIGHT-loop",
+			"prefix": "KoroneRight",
+			"frameRate": 24,
+			"offsets": {
+				"x": -5,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT-loop",
+			"prefix": "KoroneRight",
+			"indices": [8, 9, 10, 11],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": {
+				"x": -5,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"next": "singDOWN-loop",
+			"prefix": "KoroneDown",
+			"frameRate": 24,
+			"offsets": {
+				"x": -4,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN-loop",
+			"prefix": "KoroneDown",
+			"indices": [8, 9, 10, 11],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": {
+				"x": -4,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"next": "singLEFT-loop",
+			"prefix": "KoroneLeft",
+			"frameRate": 24,
+			"offsets": {
+				"x": 52,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT-loop",
+			"prefix": "KoroneLeft",
+			"indices": [8, 9, 10, 11],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": {
+				"x": 52,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"holdLength": 4.1,
+	"opponentPos": {
+		"x": 0,
+		"y": 50
+	},
+	"icon": "doog",
+	"healthColors": [
+		"0xFFFFD351"
+	],
+	"trailColor": "0xFFFFD15E",
+	"leftFacing": false,
+	"initAnim": "idle"
+}

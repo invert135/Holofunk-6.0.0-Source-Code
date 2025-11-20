@@ -1,0 +1,155 @@
+{
+	"atlas": "NaeNae",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": {
+				"x": -34,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 40,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -34,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 38,
+				"y": 0
+			}
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": {
+				"x": -11,
+				"y": 0
+			}
+		},
+		{
+			"name": "firstDeath",
+			"prefix": "BF dies",
+			"frameRate": 24,
+			"offsets": {
+				"x": 5,
+				"y": 26
+			}
+		},
+		{
+			"name": "deathLoop",
+			"prefix": "BF Dead Loop",
+			"frameRate": 24,
+			"offsets": {
+				"x": -28,
+				"y": 22
+			}
+		},
+		{
+			"name": "deathConfirm",
+			"prefix": "BF Dead confirm",
+			"frameRate": 24,
+			"offsets": {
+				"x": 2,
+				"y": 22
+			}
+		},
+		{
+			"name": "scared",
+			"prefix": "BF idle shaking",
+			"frameRate": 24,
+			"loop": true,
+			"interrupt": false,
+			"offsets": {
+				"x": -5,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 710,
+		"y": 390
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 300
+	},
+	"icon": "naenae-player",
+	"healthColors": [
+		{
+			"r": 1,
+			"g": 0.9490196,
+			"b": 0.6196079,
+			"a": 1
+		}
+	],
+	"trailColor": "0xFFFFE9AE",
+	"leftFacing": true,
+	"idleAnim": ["idle"],
+	"reflectionOffset": -80.0
+}

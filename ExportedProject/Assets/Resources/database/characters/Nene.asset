@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc042e88a499bf5e0426c1ac149bf239, type: 3}
+  m_Name: Nene
+  m_EditorClassIdentifier:
+  Name: nene
+  RequireUnlock: 0
+  AllowInStory: 0
+  Icon: {fileID: 21300000, guid: 8b16906c9b7647f46a3d5162d4bb59b2, type: 2}
+  IconSelected: {fileID: 21300000, guid: 4852c76e6e4830047864be8e22c70f16, type: 2}
+  Sound: {fileID: 8300000, guid: 2be787bd51f52714c9725c9bb84dd491, type: 3}
+  Overrides:
+  - Type: 0
+    Target: aloo
+    Replacement: naenae
+  - Type: 0
+    Target: aloo-tutorial
+    Replacement: naenae
+  - Type: 0
+    Target: aloo-no-necklace
+    Replacement: naenae
+  - Type: 0
+    Target: aloo-car
+    Replacement: naenae-car
+  - Type: 0
+    Target: aloo-4
+    Replacement: naenae
+  - Type: 0
+    Target: aloo-christmas
+    Replacement: naenae
+  - Type: 0
+    Target: naenae-speaker
+    Replacement: aloo-speaker
+  - Type: 0
+    Target: naenae-speaker-christmas
+    Replacement: aloo-speaker-christmas
+  - Type: 0
+    Target: nepolabo-car
+    Replacement: blap-car
+  - Type: 0
+    Target: naenae-speaker-barstool
+    Replacement: aloo-speaker
+  SongOverrides: []

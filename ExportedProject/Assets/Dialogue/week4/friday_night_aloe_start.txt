@@ -1,0 +1,253 @@
+#prefab Yakuza
+
+ChangeBackgroundEvent(week4HQ, 0)
+SetBGMEvent(dialogue/wind, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, grunt, grunt1.png)
+CreateSpriteEvent(1, 500, 0, aloe4, AloeDefault Neutral0000)
+CreateSpriteEvent(1, -1800, 0, officer, officer1.png)
+CreateSpriteEvent(1, -500, 0, coco, Silhouette.png)
+CreateSpriteEvent(1, -1800, 0, kanata, Kanata.png0000)
+CreateSpriteEvent(1, 1800, 0, grunt, grunt3.png)
+CreateSpriteEvent(1, 1800, 0, coco, Normal.png)
+
+CreateOverlayEvent(0, 0, Week4Coco)
+CreateOverlayEvent(0, 0, Week4CocoGray)
+CreateOverlayEvent(0, -240, cocoappears)
+
+TweenSpriteAlphaEvent(0, 0, 0, 0, Linear, true, true)
+TweenSpriteAlphaEvent(1, 0, 0, 0, Linear, true, true)
+TweenSpriteAlphaEvent(2, 0, 0, 0, Linear, true, true)
+
+#define chrAloe 1
+#define chrGrunt 0
+#define chrOfficer 2
+#define chrCoco 3
+#define chrKanata 4
+#define chrGruntRight 5
+#define chrCocoRight 6
+#define aloeEnglishGag 7
+
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrGrunt, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrOfficer, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrKanata, 0, 0, 0, Linear, false)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+DialogueBoxAnimationEvent(2, RightSplash, true)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.1, Linear, true)
+TextEvent(aloe, friday_night.aloe.start.0, boyfriend)
+
+TextEvent(aloe, friday_night.aloe.start.1, boyfriend)
+
+TextEvent(aloe, friday_night.aloe.start.2, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe4, AloeDefault Grin0000)
+TextEvent(aloe, friday_night.aloe.start.3, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe4, AloeSidetilt Determined0000)
+TextEvent(aloe, friday_night.aloe.start.4, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+DialogueBoxAnimationEvent(1, LeftSplash, true)
+ChangeSpriteFocusEvent(chrGrunt, false, true)
+TweenSpriteAlphaEvent(chrGrunt, 1, 0, 0.2, Linear, true)
+TextEvent(grunt, friday_night.aloe.start.5, grunt)
+
+TextEvent(grunt, friday_night.aloe.start.6, grunt)
+ChangeSpriteFocusEvent(chrGrunt, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeSidetiltsideGlance10000)
+TextEvent(aloe, friday_night.aloe.start.7, boyfriend, 2, 0.025, true)
+
+CreateSpriteEvent(1, 500, 0, aloe4, AloeSidetiltsideGlance20000, 0)
+TweenSpriteAlphaEvent(chrAloe, 0, 1.5, 2, Linear, false)
+TweenSpriteAlphaEvent(aloeEnglishGag, 1, 1.5, 2, Linear, true)
+
+WaitForInputEvent()
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(aloeEnglishGag, 0, 0, 0, Linear, true)
+
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning Tired0000)
+TextEvent(aloe, friday_night.aloe.start.8, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe4, AloeSidetilt Determined0000)
+TextEvent(aloe, friday_night.aloe.start.9, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrGrunt, false, true)
+ChangeSpriteEvent(chrGrunt, grunt, grunt2.png)
+TextEvent(grunt, friday_night.aloe.start.10, grunt)
+ChangeSpriteFocusEvent(chrGrunt, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.5, Linear, false)
+ChangeSpriteEvent(chrGrunt, grunt, grunt3.png)
+TweenSpriteEvent(chrGrunt, false, -700, 0, 0, 1, OutQuint, false)
+TextEvent(coco, friday_night.aloe.start.11, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+//Coco CG's here respectively while the dialouge box changes to yakuza
+// kk gotcha
+
+SoundEvent(dialogue/sounds/cocoAppears, 0.7)
+
+TweenSpriteAlphaEvent(0, 1, 0, 0.25, Linear, false, true)
+TweenSpriteAlphaEvent(1, 1, 0.25, 0.5, Linear, false, true)
+TweenSpriteAlphaEvent(2, 1, 0.75, 0.5, Linear, false, true)
+
+WaitForSecondsEvent(5)
+WaitForInputEvent()
+
+TweenSpriteAlphaEvent(0, 0, 0, 0.5, Linear, false, true)
+TweenSpriteAlphaEvent(1, 0, 0, 0.5, Linear, false, true)
+TweenSpriteAlphaEvent(2, 0, 0, 0.5, Linear, false, true)
+
+WaitForSecondsEvent(0.5)
+
+ChangeSpriteFocusEvent(chrGruntRight, false, true)
+SetBGMEvent(dialogue/yakuza_start, 0, 1.5)
+ChangeSpriteEvent(chrCoco, coco, Curious.png)
+
+TweenSpriteEvent(chrAloe, false, 1800, 0, 0, 1, OutQuint, false)
+ChangeSpriteEvent(chrGrunt, grunt, grunt3.png, true)
+ChangeSpriteEvent(chrGruntRight, grunt, grunt3.png, true)
+TweenSpriteEvent(chrGrunt, false, -1800, 0, 0, 1, OutQuint, false)
+TweenSpriteEvent(chrGruntRight, false, 500, 0, 0, 1, OutQuint, false)
+
+TextEvent(grunt, friday_night.aloe.start.12, grunt)
+ChangeSpriteFocusEvent(chrGruntRight, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, Grin.png)
+TextEvent(coco, friday_night.aloe.start.13, coco)
+
+ChangeSpriteEvent(chrCoco, coco, Normal.png)
+TextEvent(coco, friday_night.aloe.start.14, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeLookingAway Unsure0000)
+TweenSpriteEvent(chrAloe, false, 700, 0, 0, 1, OutQuint, false)
+//TweenSpriteEvent(chrGrunt, false, 200, 0, 0, 1, OutQuint, false)
+TextEvent(aloe, friday_night.aloe.start.15, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrGrunt, false, true)
+ChangeSpriteEvent(chrGrunt, grunt, grunt2.png, true)
+TweenSpriteEvent(chrGruntRight, false, 1800, 0, 0, 2, OutQuint, false)
+TweenSpriteEvent(chrAloe, false, 500, 0, 0, 1, OutQuint, false)
+TextEvent(grunt, friday_night.aloe.start.16, grunt)
+ChangeSpriteFocusEvent(chrGruntRight, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, Curious.png)
+ChangeSpriteEvent(chrAloe, aloe4, AloeLookingAway AreYouSure0000)
+TextEvent(coco, friday_night.aloe.start.17, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning Tired0000)
+TextEvent(aloe, friday_night.aloe.start.18, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+//TweenSpriteAlphaEvent(chrAloe, 0, 0, 1.5, Linear, false)
+//TweenSpriteAlphaEvent(chrCoco, 0, 0, 1.5, Linear, false)
+//TextEvent(aloe, friday_night.aloe.start.19, [action])
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, Grin.png)
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.2, Linear, true)
+TextEvent(coco, friday_night.aloe.start.20, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeDefault Neutral0000)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.2, Linear, true)
+TextEvent(aloe, friday_night.aloe.start.21, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, Curious.png)
+TextEvent(coco, friday_night.aloe.start.22, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeSidetilt Determined0000)
+TextEvent(aloe, friday_night.aloe.start.23, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, Grin.png)
+TextEvent(coco, friday_night.aloe.start.24, coco)
+
+ChangeSpriteEvent(chrCoco, coco, Wide Grin.png)
+TextEvent(coco, friday_night.aloe.start.25, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeSidetilt Boast0000)
+TextEvent(aloe, friday_night.aloe.start.26, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, Grin.png)
+TextEvent(coco, friday_night.aloe.start.27, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeLeaning Flustered0000)
+TextEvent(aloe, friday_night.aloe.start.28, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+ChangeSpriteEvent(chrCoco, coco, Wide Grin.png)
+TextEvent(coco, friday_night.aloe.start.29, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+ChangeSpriteEvent(chrAloe, aloe4, AloeSidetilt Boast0000)
+TextEvent(aloe, friday_night.aloe.start.30, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, friday_night.aloe.start.31, coco)
+
+ChangeSpriteEvent(chrCoco, coco, Normal.png, true)
+ChangeSpriteEvent(chrCocoRight, coco, Normal.png, true)
+TweenSpriteEvent(chrAloe, false, 1800, 0, 0, 1, OutQuint, false)
+TweenSpriteEvent(chrCoco, false, -1800, 0, 0, 1, OutQuint, false)
+TweenSpriteEvent(chrCocoRight, false, 500, 0, 0, 1, OutQuint, false)
+TextEvent(coco, friday_night.aloe.start.32, coco)
+ChangeSpriteFocusEvent(chrCocoRight, false, false)
+
+ChangeSpriteFocusEvent(chrKanata, false, true)
+//TweenSpriteAlphaEvent(chrCocoRight, 0, 0, 0.2, Linear, true)
+TweenSpriteEvent(chrGrunt, false, -1800, 0, 0, 2, OutQuint, false)
+TweenSpriteAlphaEvent(chrKanata, 1, 0, 0.2, Linear, true)
+TweenSpriteEvent(chrKanata, false, -500, 0, 0, 1, OutQuint, false)
+TextEvent(kanata, friday_night.aloe.start.33, kanata)
+ChangeSpriteFocusEvent(chrKanata, false, false)
+
+ChangeSpriteFocusEvent(chrOfficer, false, true)
+TweenSpriteAlphaEvent(chrKanata, 0, 0, 0.2, Linear, true)
+ChangeSpriteEvent(chrGrunt, grunt, fourkaigainikis.png)
+ChangeSpriteEvent(chrOfficer, officer, officer2.png)
+TweenSpriteAlphaEvent(chrOfficer, 1, 0, 0.2, Linear, true)
+TweenSpriteAlphaEvent(chrGrunt, 1, 0, 0.2, Linear, true)
+TweenSpriteEvent(chrGrunt, false, -900, 0, 0, 2, OutQuint, false)
+TweenSpriteEvent(chrOfficer, false, -500, 0, 0, 2, OutQuint, false)
+TextEvent(grunt, friday_night.aloe.start.34, grunt)
+ChangeSpriteFocusEvent(chrOfficer, false, true)
+
+ChangeSpriteFocusEvent(chrCocoRight, false, true)
+ChangeSpriteEvent(chrCocoRight, coco, Annoyed.png, true)
+TextEvent(coco, friday_night.aloe.start.35, coco)
+ChangeSpriteFocusEvent(chrCocoRight, false, false)

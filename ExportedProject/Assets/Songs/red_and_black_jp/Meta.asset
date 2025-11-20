@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ab011823bb4f040f6a1985f9516963, type: 3}
+  m_Name: Meta
+  m_EditorClassIdentifier:
+  name: Red and Black (JP Mix)
+  artist: "Original: Atsushi Kitajoh\nArrange: SiIvaGunner"
+  week: 6
+  useVocals: 1
+  isEx: 0
+  freeplayDialogue: 0
+  IgnoreCharacter: 0
+  DisallowPlayOpponent: 0
+  RequireUnlock: 0
+  SwitchLosingAndWinningInPlayOpponentMode: 0
+  HolomemDisable: 1
+  NewTag: 1
+  ClearFlags: []
+  difficulties:
+  - hidden: 0
+    name: hard
+    chart:
+      m_AssetGUID: 5603b40673078ce479f89b90b7ec5428
+      m_SubObjectName:
+      m_SubObjectType:
+    charter: SiIvaGunner
+    displayName: Q2
+    color: {r: 1, g: 0, b: 0, a: 1}
+  initDifficulty: hard
+  icon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: chama_neutral
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  selectedIcon:
+    m_AssetGUID: 9e4dcb5c1e4b4a0498e3fd24947a55a1
+    m_SubObjectName: chama_winning
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  background:
+    m_AssetGUID: 81bc84a7a9a0dbf48b5342748629cb21
+    m_SubObjectName: haachama
+    m_SubObjectType: UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  colors:
+  - {r: 0.64705884, g: 0.06666667, b: 0.14901961, a: 4.5988064E+24}
+  - {r: 0.18039216, g: 0.14509805, b: 0.16078432, a: 1.1257208E+24}
+  loadingScreen:
+    m_AssetGUID: a5765ee3499ce6249af30b81f0e43eba
+    m_SubObjectName:
+    m_SubObjectType:
+  PreSongDialogue: {fileID: 0}
+  PostSongDialogue: {fileID: 0}

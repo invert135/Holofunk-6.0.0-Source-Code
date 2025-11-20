@@ -1,0 +1,49 @@
+#prefab Yakuza
+
+ChangeBackgroundEvent(stage4night, 0)
+SetBGMEvent(dialogue/yakuza_start, 0, 0.4)
+
+CreateSpriteEvent(1, 500, 0, botan2, ButtonNeutral0000)
+CreateSpriteEvent(1, -500, 0, foob, foob_glass0000)
+CreateSpriteEvent(1, -500, 0, coco, DripGrin.png)
+
+#define chrBotan 0
+#define chrFubuki 1
+#define chrCoco 2
+
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+DialogueBoxAnimationEvent(2, RightSplash, true)
+
+TweenSpriteAlphaEvent(chrBotan, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrBotan, false, true)
+TextEvent(botan, bakamitai.foob.start.0, botan)
+ChangeSpriteFocusEvent(chrBotan, false, false)
+
+DialogueBoxAnimationEvent(1, LeftSplash, true)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_glass0000, true)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, bakamitai.foob.start.1, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0.2, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0.2, Linear, true)
+SetSpritePositionEvent(chrFubuki, 500, 0)
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.2, Linear, false)
+
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, bakamitai.foob.start.2, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, bakamitai.foob.start.3, boyfriend)

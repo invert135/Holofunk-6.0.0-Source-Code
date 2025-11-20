@@ -1,0 +1,250 @@
+{
+	"atlas": "mion",
+	"animations": [
+		{
+			"condition": "player",
+			"name": "danceLeft",
+			"prefix": "BF idle dance",
+			"indices": [0, 2, 4, 6, 8],
+			"frameRate": 12,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"flipXOverride": "danceLeft-flip"
+		},
+		{
+			"condition": "player",
+			"name": "danceRight",
+			"prefix": "BF idle dance",
+			"indices": [14, 16, 18, 20, 22],
+			"frameRate": 12,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"flipXOverride": "danceRight-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": {
+				"x": -42,
+				"y": 0
+			},
+			"flipXOverride": "singUP-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": {
+				"x": -56,
+				"y": 0
+			},
+			"flipXOverride": "singRIGHT-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": {
+				"x": -34,
+				"y": 0
+			},
+			"flipXOverride": "singDOWN-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 15,
+				"y": 0
+			},
+			"flipXOverride": "singLEFT-flip"
+		},
+		{
+			"condition": "player",
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -39,
+				"y": 0
+			}
+		},
+		{
+			"condition": "player",
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -53,
+				"y": 0
+			}
+		},
+		{
+			"condition": "player",
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -27,
+				"y": 0
+			}
+		},
+		{
+			"condition": "player",
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 16,
+				"y": 0
+			}
+		},
+		{
+			"condition": "player",
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": {
+				"x": -36,
+				"y": 0
+			}
+		},
+		{
+			"condition": "player",
+			"name": "firstDeath",
+			"prefix": "BF dies",
+			"frameRate": 24,
+			"offsets": {
+				"x": -9,
+				"y": 0
+			}
+		},
+		{
+			"condition": "player",
+			"name": "deathLoop",
+			"prefix": "BF Dead Loop",
+			"frameRate": 24,
+			"offsets": {
+				"x": -8,
+				"y": 0
+			}
+		},
+		{
+			"condition": "player",
+			"name": "deathConfirm",
+			"prefix": "BF Dead confirm",
+			"frameRate": 24,
+			"offsets": {
+				"x": -14,
+				"y": 0
+			}
+		},
+		{
+			"condition": "player",
+			"name": "scared",
+			"prefix": "BF idle shaking",
+			"frameRate": 24,
+			"loop": true,
+			"interrupt":false,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"condition": "opponent",
+			"name": "danceLeft-flip",
+			"prefix": "OP idle dance",
+			"indices": [0, 2, 4, 6, 8],
+			"frameRate": 12,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"condition": "opponent",
+			"name": "danceRight-flip",
+			"prefix": "OP idle dance",
+			"indices": [14, 16, 18, 20, 22],
+			"frameRate": 12,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"condition": "opponent",
+			"name": "singUP-flip",
+			"prefix": "OP NOTE UP",
+			"frameRate": 24,
+			"offsets": {
+				"x": -42,
+				"y": 0
+			}
+		},
+		{
+			"condition": "opponent",
+			"name": "singRIGHT-flip",
+			"prefix": "OP NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": {
+				"x": -56,
+				"y": 0
+			}
+		},
+		{
+			"condition": "opponent",
+			"name": "singDOWN-flip",
+			"prefix": "OP NOTE DOWN",
+			"frameRate": 24,
+			"offsets": {
+				"x": -34,
+				"y": 0
+			}
+		},
+		{
+			"condition": "opponent",
+			"name": "singLEFT-flip",
+			"prefix": "OP NOTE LEFT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 15,
+				"y": 0
+			}
+		}
+	],
+	"scale": 0.9,
+	"playerPos": {
+		"x": 710,
+		"y": 320
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 300
+	},
+	"icon": "mion",
+	"healthColors": [
+		{
+			"r": 0.627451,
+			"g": 0.1176471,
+			"b": 0.1176471,
+			"a": 1
+		}
+	],
+	"trailColor": "0xFFA01E1E",
+	"leftFacing": true,
+	"idleBeat": 1,
+	"idleAnim": ["danceLeft", "danceRight"],
+	"reflectionOffset": -125.0
+}

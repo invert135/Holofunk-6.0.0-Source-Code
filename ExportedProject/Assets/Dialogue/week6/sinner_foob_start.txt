@@ -1,0 +1,59 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(week6dusk, 0)
+SetBGMEvent(dialogue/wind, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, OnigiriOgayu/angy_okayu pest)
+CreateSpriteEvent(1, 200, 0, Mio/Neutral)
+CreateSpriteEvent(1, 500, 0, Foob/Happy2)
+
+#define chrOkayu 0
+#define chrMio 1
+#define chrFubuki 2
+
+TweenSpriteAlphaEvent(chrOkayu, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrMio, Mio/Neutral,,true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, false)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, sinner.foob.start.0, fubuki)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, sinner.foob.start.1, mio)
+
+ChangeSpriteEvent(chrFubuki, Foob/Neutral,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, sinner.foob.start.2, fubuki)
+
+TweenSpriteAlphaEvent(chrOkayu, 1, 0, 0.4, Linear, false)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, sinner.foob.start.3, okayu)
+
+SetBGMEvent(dialogue/week6datingmad, 0, 0.01)
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/angy_okayu base,)
+TextEvent(okayu, sinner.foob.start.4, okayu)
+
+ChangeSpriteEvent(chrFubuki, Foob/Smug,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, sinner.foob.start.5, fubuki)
+
+ChangeSpriteEvent(chrMio, Mio/Unamused,,true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, sinner.foob.start.6, mio)
+TextEvent(mio, sinner.foob.start.7, mio)
+
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, sinner.foob.start.8, okayu)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/angy_okayu two kids gonna die tonight,)
+TextEvent(okayu, sinner.foob.start.9, okayu)
+
+ChangeSpriteEvent(chrFubuki, Foob/Smug2,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, sinner.foob.start.10, fubuki)

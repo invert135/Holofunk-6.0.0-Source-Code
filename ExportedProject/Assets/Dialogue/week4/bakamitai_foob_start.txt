@@ -1,0 +1,104 @@
+#prefab Yakuza
+ 
+ChangeBackgroundEvent(stage4day, 0)
+SetBGMEvent(dialogue/yakuza_start, 0, 0.4)
+
+CreateSpriteEvent(1, -500, 0, coco, DripNormal.png)
+CreateSpriteEvent(1, 500, 0, foob, foob_yes10000)
+CreateSpriteEvent(1, 1920, 0, botan2, Botan.png0000)
+CreateSpriteEvent(1, 500, 0, polka, Polka.png)
+ 
+#define chrCoco 0
+#define chrFubuki 1
+#define chrBotan 2
+#define chrPolka 3
+
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrPolka, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+DialogueBoxAnimationEvent(1, LeftSplash, true)
+
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, gangimari.foob.start.0, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+DialogueBoxAnimationEvent(2, RightSplash, true)
+
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, gangimari.foob.start.1, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrCoco, coco, DripSomber.png)
+TweenSpriteAlphaEvent(chrCoco, 1, 0, 0, Linear, false)
+ChangeSpriteFocusEvent(chrCoco, false, true)
+TextEvent(coco, gangimari.foob.start.2, coco)
+ChangeSpriteFocusEvent(chrCoco, false, false)
+
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0.2, Linear, false)
+TweenSpriteAlphaEvent(chrCoco, 0, 0, 0.2, Linear, true)
+
+TweenSpriteAlphaEvent(chrBotan, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrBotan, false, 500, 0, 0, 2, OutQuint, false)
+SoundEvent(dialogue/sounds/shopping, 0.6, true)
+ChangeSpriteFocusEvent(chrBotan, false, true)
+//TextEvent(botan, gangimari.foob.start.3, botan)
+TextEvent(botan, gangimari.foob.start.4, botan)
+ChangeSpriteFocusEvent(chrBotan, false, false)
+
+SetSpritePositionEvent(chrFubuki, -500, 0)
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000, true)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.2, Linear, false)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, gangimari.foob.start.5, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteFocusEvent(chrBotan, false, true)
+TextEvent(botan, gangimari.foob.start.6, botan)
+ChangeSpriteFocusEvent(chrBotan, false, false)
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0.2, Linear, true)
+
+TweenSpriteAlphaEvent(chrPolka, 1, 0, 0.2, Linear, true)
+ChangeSpriteFocusEvent(chrPolka, false, true)
+TextEvent(polka, gangimari.foob.start.7, polka)
+ChangeSpriteFocusEvent(chrPolka, false, false)
+TweenSpriteEvent(chrPolka, false, 1200, 0, 0, 1, InQuart, false)
+TweenSpriteAlphaEvent(chrPolka, 0, 0.2, 0.5, Linear, false)
+
+SoundEvent(dialogue/polka, 1)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 1)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 1)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 1)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 1)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 0.9)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 0.8)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 0.5)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 0.5)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 0.3)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 0.3)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 0.25)
+WaitForSecondsEvent(0.05)
+SoundEvent(dialogue/polka, 0.1)
+WaitForSecondsEvent(0.05)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000, true)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.2, Linear, false)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, gangimari.foob.start.8, boyfriend)

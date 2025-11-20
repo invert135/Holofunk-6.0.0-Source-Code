@@ -1,0 +1,222 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stage2, 0)
+SetBGMEvent(dialogue/amesame, 0, 0.4)
+
+CreateSpriteEvent(1, 500, 0, aloe2, AloeDefault Grin0000)
+CreateSpriteEvent(1, -550, 0, gura, GuraHyped0000)
+CreateSpriteEvent(1, -250, 0, ame, AmeHyped0000)
+CreateSpriteEvent(1, -1920, 0, haato, HCMSmileSlight0000)
+CreateSpriteEvent(1, 500, 0, nene, NeneDefault ObliviousFlip0000)
+
+#define chrAloe 0
+#define chrGura 1
+#define chrWatson 2
+#define chrHaachama 3
+#define chrNene 4
+
+//TweenSpriteAlphaEvent(chrGura, 0, 0, 0, Linear, true)
+//TweenSpriteAlphaEvent(chrWatson, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrHaachama, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, haachama.aloe.start.0, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrWatson)
+TextEvent(amelia, haachama.aloe.start.1, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, haachama.aloe.start.2, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraWhat0000)
+ChangeSpriteEvent(chrWatson, ame, AmeAnnoyed0000)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, haachama.aloe.start.3, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault BruhMoment0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, haachama.aloe.start.4, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraNormal0000)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, haachama.aloe.start.5, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, haachama.aloe.start.6, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteEvent(chrWatson, ame, AmeNormal0000)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, haachama.aloe.start.7, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, haachama.aloe.start.8, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, haachama.aloe.start.9, gura)
+TextEvent(gura, haachama.aloe.start.10, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+
+ChangeSpriteEvent(chrWatson, ame, AmeAnnoyed0000, true)
+TweenSpriteEvent(chrWatson, false, 250, 0, 0, 1.3, OutQuint, false)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, haachama.aloe.start.11, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraTease0000, true)
+TweenSpriteEvent(chrGura, false, 550, 0, 0, 1.3, OutQuint, false)
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, haachama.aloe.start.12, gura)
+TextEvent(gura, haachama.aloe.start.13, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+SetBGMEvent(dialogue/amesame, 0.4, 0)
+
+TweenSpriteAlphaEvent(chrHaachama, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrHaachama, false, -500, 0, 0, 0.8, OutQuint, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraSpooked0000, true)
+ChangeSpriteEvent(chrWatson, ame, AmeSpooked0000, true)
+
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.aloe.start.14, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, haachama.aloe.start.15, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+SetBGMEvent(dialogue/haachama, 0, 0.4)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMHandsTogether0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.aloe.start.16, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, haachama.aloe.start.17, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMSmile0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.aloe.start.18, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+TweenSpriteAlphaEvent(chrGura, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrWatson, 0, 0, 0, Linear, true)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault ObliviousFlip0000, true)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0, Linear, false)
+ChangeSpriteFocusEvent(chrNene, false, true)
+TextEvent(nene, haachama.aloe.start.19, gf)
+ChangeSpriteFocusEvent(chrNene, false, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMSmileSlight0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.aloe.start.20, haato)
+ChangeSpriteEvent(chrHaachama, haato, HCMNeutral0000)
+TextEvent(haachama, haachama.aloe.start.21, haato)
+ChangeSpriteEvent(chrHaachama, haato, HCMSmile0000)
+TextEvent(haachama, haachama.aloe.start.22, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+
+TweenSpriteAlphaEvent(chrGura, 1, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrWatson, 1, 0, 0, Linear, false)
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, haachama.aloe.start.23, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMSmileSlight0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.aloe.start.24, haato)
+ChangeSpriteEvent(chrHaachama, haato, HCMSmile0000)
+TextEvent(haachama, haachama.aloe.start.25, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+TweenSpriteAlphaEvent(chrGura, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrWatson, 0, 0, 0, Linear, true)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0, Linear, false)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, haachama.aloe.start.26, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMHandsTogether0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.aloe.start.27, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, haachama.aloe.start.28, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.aloe.start.29, haato)
+ChangeSpriteEvent(chrHaachama, haato, HCMSmile0000)
+TextEvent(haachama, haachama.aloe.start.30, haato)
+ChangeSpriteEvent(chrHaachama, haato, HCMUnSmile0000)
+
+SetBGMEvent(dialogue/haachama, 0.4, 0)
+
+TextEvent(haachama, haachama.aloe.start.31, haato, 1, 0.5)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, haachama.aloe.start.32, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+SetBGMEvent(dialogue/haachama, 0, 0.4)
+
+TweenSpriteAlphaEvent(chrHaachama, 0, 0, 0, Linear, true)
+
+SetSpritePositionEvent(chrGura, -550, 0)
+SetSpritePositionEvent(chrWatson, -250, 0)
+ChangeSpriteEvent(chrGura, gura, GuraHyped0000, false)
+ChangeSpriteEvent(chrWatson, ame, AmeHyped0000, false)
+TweenSpriteAlphaEvent(chrGura, 1, 0, 0, Linear, false)
+TweenSpriteAlphaEvent(chrWatson, 1, 0, 0, Linear, false)
+
+ChangeSpriteFocusEvent(chrWatson, false, true)
+TextEvent(amelia, haachama.aloe.start.33, ame)
+ChangeSpriteFocusEvent(chrWatson, false, false)
+
+ChangeSpriteEvent(chrGura, gura, GuraSpooked0000)
+ChangeSpriteEvent(chrWatson, ame, AmeSpooked0000)
+ChangeSpriteFocusEvent(chrGura, false, true)
+TextEvent(gura, haachama.aloe.start.34, gura)
+ChangeSpriteFocusEvent(chrGura, false, false)
+
+TweenSpriteAlphaEvent(chrGura, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrWatson, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrHaachama, 1, 0, 0, Linear, false)
+
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault BruhMoment0000)
+ChangeSpriteFocusEvent(chrAloe, false, true)
+TextEvent(aloe, haachama.aloe.start.35, boyfriend)
+ChangeSpriteFocusEvent(chrAloe, false, false)
+
+SetBGMEvent(dialogue/haachama, 0.4, 0)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMSmile0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.aloe.start.36, haato)
+ChangeSpriteEvent(chrHaachama, haato, HCMUnSmile0000)
+TextEvent(haachama, haachama.aloe.start.37, haato)

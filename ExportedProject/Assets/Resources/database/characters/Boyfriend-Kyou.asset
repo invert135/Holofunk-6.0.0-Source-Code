@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc042e88a499bf5e0426c1ac149bf239, type: 3}
+  m_Name: Boyfriend-Kyou
+  m_EditorClassIdentifier:
+  Name: boyfriend_kyou
+  RequireUnlock: 1
+  AllowInStory: 0
+  Icon: {fileID: 21300000, guid: 4b8cbc829110f354097ba2ca630a1bcd, type: 2}
+  IconSelected: {fileID: 21300000, guid: 1fab549f14749dc4ab42adbf3c2507b4, type: 2}
+  Sound: {fileID: 8300000, guid: da8d0e03c6dba4f438ac240086ea405a, type: 3}
+  Overrides:
+  - Type: 0
+    Target: aloo
+    Replacement: bf-kyou
+  - Type: 0
+    Target: aloo-tutorial
+    Replacement: bf-kyou
+  - Type: 0
+    Target: aloo-no-necklace
+    Replacement: bf-kyou
+  - Type: 0
+    Target: aloo-car
+    Replacement: bf-kyou
+  - Type: 0
+    Target: aloo-christmas
+    Replacement: bf-kyou
+  - Type: 0
+    Target: aloo-4
+    Replacement: bf-kyou
+  - Type: 0
+    Target: naenae-speaker
+    Replacement: gf-kyou
+  - Type: 0
+    Target: naenae-speaker-christmas
+    Replacement: gf-kyou
+  - Type: 0
+    Target: aloo-speaker
+    Replacement: gf-kyou
+  - Type: 0
+    Target: aloo-speaker-christmas
+    Replacement: gf-kyou
+  - Type: 0
+    Target: aloo-speaker-barstool
+    Replacement: gf-kyou
+  - Type: 0
+    Target: naenae-speaker-barstool
+    Replacement: gf-kyou
+  SongOverrides: []

@@ -1,0 +1,113 @@
+{
+	"atlas": "FoobChristmas",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": [
+				4,
+				13
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": [
+				3,
+				-1
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": [
+				5,
+				1
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": [
+				28,
+				11
+			]
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": [
+				3,
+				11
+			]
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": [
+				2,
+				0
+			]
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": [
+				4,
+				1
+			]
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": [
+				37,
+				18
+			]
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY",
+			"frameRate": 24,
+			"offsets": [
+				-10,
+				-2
+			]
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 710,
+		"y": 390
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 280
+	},	
+	"icon": "foob",
+	"altIcon": "foob-old",
+	"healthColors": [
+		"0xFF37C0FD"
+	],
+	"trailColor": "0xFF5FC8F3",
+	"leftFacing": true,
+	"initAnim": "idle",
+	"deathChar": "foob"
+}

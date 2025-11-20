@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NOTE_taiko.png">
+	<!-- Created with Adobe Animate version 22.0.4.185 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="BEEG don0000" x="1460" y="400" width="161" height="164"/>
+	<SubTexture name="BEEG don0001" x="1622" y="400" width="161" height="164"/>
+	<SubTexture name="BEEG don confirm0000" x="1" y="1" width="230" height="234"/>
+	<SubTexture name="BEEG don confirm0001" x="232" y="1" width="230" height="234"/>
+	<SubTexture name="BEEG don confirm0002" x="925" y="1" width="217" height="222" frameX="-6" frameY="-6" frameWidth="230" frameHeight="234"/>
+	<SubTexture name="BEEG don confirm0003" x="925" y="1" width="217" height="222" frameX="-6" frameY="-6" frameWidth="230" frameHeight="234"/>
+	<SubTexture name="BEEG ka0000" x="1784" y="400" width="161" height="164"/>
+	<SubTexture name="BEEG ka0001" x="822" y="409" width="161" height="164"/>
+	<SubTexture name="BEEG ka confirm0000" x="463" y="1" width="230" height="234"/>
+	<SubTexture name="BEEG ka confirm0001" x="694" y="1" width="230" height="234"/>
+	<SubTexture name="BEEG ka confirm0002" x="1143" y="1" width="217" height="222" frameX="-6" frameY="-6" frameWidth="230" frameHeight="234"/>
+	<SubTexture name="BEEG ka confirm0003" x="1143" y="1" width="217" height="222" frameX="-6" frameY="-6" frameWidth="230" frameHeight="234"/>
+	<SubTexture name="BEEG roll0000" x="984" y="409" width="161" height="164"/>
+	<SubTexture name="BEEG roll0001" x="649" y="411" width="161" height="164"/>
+	<SubTexture name="BEEG roll hold end0000" x="1287" y="224" width="57" height="139"/>
+	<SubTexture name="BEEG roll hold piece0000" x="1088" y="574" width="54" height="141"/>
+	<SubTexture name="balloon0000" x="1361" y="1" width="286" height="163"/>
+	<SubTexture name="balloon0001" x="1648" y="1" width="286" height="163"/>
+	<SubTexture name="inner left0000" x="1397" y="575" width="61" height="117"/>
+	<SubTexture name="inner left confirm0000" x="1146" y="409" width="124" height="183"/>
+	<SubTexture name="inner left confirm0001" x="1" y="421" width="124" height="183"/>
+	<SubTexture name="inner left confirm0002" x="376" y="457" width="118" height="174" frameX="-3" frameY="-4" frameWidth="124" frameHeight="183"/>
+	<SubTexture name="inner left confirm0003" x="376" y="457" width="118" height="174" frameX="-3" frameY="-4" frameWidth="124" frameHeight="183"/>
+	<SubTexture name="inner left press0000" x="736" y="576" width="58" height="111" frameX="-3" frameY="-3" frameWidth="61" frameHeight="117"/>
+	<SubTexture name="inner left press0001" x="736" y="576" width="58" height="111" frameX="-3" frameY="-3" frameWidth="61" frameHeight="117"/>
+	<SubTexture name="inner left press0002" x="614" y="576" width="61" height="117"/>
+	<SubTexture name="inner left press0003" x="614" y="576" width="61" height="117"/>
+	<SubTexture name="inner right0000" x="1334" y="575" width="62" height="116"/>
+	<SubTexture name="inner right confirm0000" x="126" y="421" width="124" height="182"/>
+	<SubTexture name="inner right confirm0001" x="251" y="457" width="124" height="182"/>
+	<SubTexture name="inner right confirm0002" x="495" y="459" width="118" height="174" frameX="-3" frameY="-4" frameWidth="124" frameHeight="182"/>
+	<SubTexture name="inner right confirm0003" x="495" y="459" width="118" height="174" frameX="-3" frameY="-4" frameWidth="124" frameHeight="182"/>
+	<SubTexture name="inner right press0000" x="676" y="576" width="59" height="111" frameX="0" frameY="-3" frameWidth="62" frameHeight="117"/>
+	<SubTexture name="inner right press0001" x="676" y="576" width="59" height="111" frameX="0" frameY="-3" frameWidth="62" frameHeight="117"/>
+	<SubTexture name="inner right press0002" x="1271" y="575" width="62" height="117"/>
+	<SubTexture name="inner right press0003" x="1271" y="575" width="62" height="117"/>
+	<SubTexture name="outer left0000" x="1935" y="1" width="88" height="163"/>
+	<SubTexture name="outer left confirm0000" x="1361" y="165" width="152" height="234"/>
+	<SubTexture name="outer left confirm0001" x="1514" y="165" width="152" height="234"/>
+	<SubTexture name="outer left confirm0002" x="363" y="236" width="144" height="220" frameX="-4" frameY="-7" frameWidth="152" frameHeight="234"/>
+	<SubTexture name="outer left confirm0003" x="363" y="236" width="144" height="220" frameX="-4" frameY="-7" frameWidth="152" frameHeight="234"/>
+	<SubTexture name="outer left press0000" x="926" y="574" width="82" height="155" frameX="-5" frameY="-4" frameWidth="87" frameHeight="163"/>
+	<SubTexture name="outer left press0001" x="926" y="574" width="82" height="155" frameX="-5" frameY="-4" frameWidth="87" frameHeight="163"/>
+	<SubTexture name="outer left press0002" x="822" y="236" width="87" height="163"/>
+	<SubTexture name="outer left press0003" x="822" y="236" width="87" height="163"/>
+	<SubTexture name="outer right0000" x="1961" y="165" width="83" height="164"/>
+	<SubTexture name="outer right confirm0000" x="1667" y="165" width="146" height="234"/>
+	<SubTexture name="outer right confirm0001" x="1814" y="165" width="146" height="234"/>
+	<SubTexture name="outer right confirm0002" x="508" y="236" width="140" height="222" frameX="-3" frameY="-6" frameWidth="146" frameHeight="234"/>
+	<SubTexture name="outer right confirm0003" x="508" y="236" width="140" height="222" frameX="-3" frameY="-6" frameWidth="146" frameHeight="234"/>
+	<SubTexture name="outer right press0000" x="1009" y="574" width="78" height="156" frameX="0" frameY="-4" frameWidth="83" frameHeight="164"/>
+	<SubTexture name="outer right press0001" x="1009" y="574" width="78" height="156" frameX="0" frameY="-4" frameWidth="83" frameHeight="164"/>
+	<SubTexture name="outer right press0002" x="1961" y="330" width="83" height="164"/>
+	<SubTexture name="outer right press0003" x="1961" y="330" width="83" height="164"/>
+	<SubTexture name="smol don0000" x="1460" y="565" width="114" height="116"/>
+	<SubTexture name="smol don0001" x="1575" y="565" width="114" height="116"/>
+	<SubTexture name="smol don confirm0000" x="925" y="224" width="180" height="184"/>
+	<SubTexture name="smol don confirm0001" x="1106" y="224" width="180" height="184"/>
+	<SubTexture name="smol don confirm0002" x="649" y="236" width="172" height="174" frameX="-4" frameY="-5" frameWidth="180" frameHeight="184"/>
+	<SubTexture name="smol don confirm0003" x="649" y="236" width="172" height="174" frameX="-4" frameY="-5" frameWidth="180" frameHeight="184"/>
+	<SubTexture name="smol ka0000" x="1690" y="565" width="114" height="116"/>
+	<SubTexture name="smol ka0001" x="1805" y="565" width="114" height="116"/>
+	<SubTexture name="smol ka confirm0000" x="1" y="236" width="180" height="184"/>
+	<SubTexture name="smol ka confirm0001" x="182" y="236" width="180" height="184"/>
+	<SubTexture name="smol ka confirm0002" x="1287" y="400" width="172" height="174" frameX="-4" frameY="-5" frameWidth="180" frameHeight="184"/>
+	<SubTexture name="smol ka confirm0003" x="1287" y="400" width="172" height="174" frameX="-4" frameY="-5" frameWidth="180" frameHeight="184"/>
+	<SubTexture name="smol roll0000" x="1920" y="565" width="114" height="116"/>
+	<SubTexture name="smol roll0001" x="811" y="574" width="114" height="116"/>
+	<SubTexture name="smol roll hold end0000" x="1946" y="495" width="55" height="51"/>
+	<SubTexture name="smol roll hold piece0000" x="1143" y="593" width="53" height="51"/>
+</TextureAtlas>

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fbf6b8dcd80325c48237b707bb5f22, type: 3}
+  m_Name: Gallery
+  m_EditorClassIdentifier:
+  Resources:
+    _data:
+    - key: '#FreeTanner'
+      value: {fileID: 21300000, guid: f20c5e638b406234bac102540c6af317, type: 2}
+    - key: amongusgamenightwhen
+      value: {fileID: 2800000, guid: 2604a9aef4d49f64da728769d1fdc377, type: 3}
+    - key: blazed
+      value: {fileID: 2800000, guid: f903723ad3145b74a84cddb52a2f1571, type: 3}
+    - key: cat
+      value: {fileID: 2800000, guid: 855da45901fb4ea42b58f0e96e479d59, type: 3}
+    - key: farded
+      value: {fileID: 2800000, guid: f9d8ef2e86a3dac44bf3ca9ccfad8066, type: 3}
+    - key: fooball
+      value: {fileID: 2800000, guid: 40b2e7fda7962ec44b427d991619280a, type: 3}
+    - key: FUCK_YOU
+      value: {fileID: 2800000, guid: ee76e4b1c29b3a24b8116e0817c88e4c, type: 3}
+    - key: glasses
+      value: {fileID: 2800000, guid: 550adc44fee7b6d4b8d6463612c3ab8d, type: 3}
+    - key: hmmmbsbattle
+      value: {fileID: 2800000, guid: 6473183c4f876ef4187c912d02ebd048, type: 3}
+    - key: important video
+      value: {fileID: 2800000, guid: 7bb82e31885827147a2284513a67ab6c, type: 3}
+    - key: secret
+      value: {fileID: 2800000, guid: 5fd6e0172b6c59040b3dc834d1ec5dc2, type: 3}
+    - key: spaghetticode
+      value: {fileID: 2800000, guid: 72ffa9e3b309ae246a8b679baab380e9, type: 3}
+    - key: sus
+      value: {fileID: 2800000, guid: cb554d5ac1948804e92e6c82e60257a9, type: 3}
+    - key: unknown
+      value: {fileID: 2800000, guid: 8e8989f28afb2f4498ce48f890d0b3ff, type: 3}
+    - key: yeah aight
+      value: {fileID: 2800000, guid: 92de5010358928949a9cbf8a6591e724, type: 3}
+    - key: he said rex
+      value: {fileID: 8300000, guid: d5c564f6cfe98694c88f3c8aabbbaeef, type: 3}

@@ -1,0 +1,129 @@
+{
+	"atlas": "Aloe_DRIP_Week4",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"useBPMSpeed": true
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": {
+				"x": -27,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": {
+				"x": 29,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			},
+			"overrideAnim": "singUP",
+			"miss": true
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -31,
+				"y": 0
+			},
+			"overrideAnim": "singRIGHT",
+			"miss": true
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			},
+			"overrideAnim": "singDOWN",
+			"miss": true
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			},
+			"overrideAnim": "singLEFT",
+			"miss": true
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": {
+				"x": -10,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 430
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 369
+	},		
+	"icon": "aloo",
+	"altIcon": "aloo_alt",
+	"playerIcon": "aloo_player",
+	"healthColors": [
+		{
+			"r": 0.93725490196078431372549019607843,
+			"g": 0.44313725490196078431372549019608,
+			"b": 0.69411764705882352941176470588235,
+			"a": 1
+		}
+	],
+	"trailColor": "0xFFEF71B1",
+	"leftFacing": true,
+	"hasLosing": true,	
+	"idleAnim": ["idle"],
+	"reflectionOffset": -50.0
+}

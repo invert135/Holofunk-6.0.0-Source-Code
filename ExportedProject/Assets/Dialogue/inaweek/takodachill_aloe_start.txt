@@ -1,0 +1,172 @@
+#prefab Ina
+
+ChangeBackgroundEvent(House_Day, 0)
+SetBGMEvent(dialogue/inaweek, 0, 1.5)
+
+CreateSpriteEvent(1, -1920, -200, inaDrip, Ina_Talk.png)
+CreateSpriteEvent(1, 1920, 0, nene, NeneDefault Cheery0000)
+CreateSpriteEvent(1, 1920, 0, aloe, AloeDefault Neutral0000)
+
+#define chrIna 0
+#define chrNene 1
+#define chrAloe 2
+
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrNene, false, 0, 0, 0, 0.9, OutQuint, false)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, takodachill.aloe.start.0, gf)
+
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrIna, false, -500, -200, 0, 0.9, OutQuint, false)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.aloe.start.1, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TextEvent(ina, takodachill.aloe.start.2, ina)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000, true)
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Happy.png)
+TweenSpriteEvent(chrIna, false, -1920, -200, 0.2, 0.9, InQuint, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrAloe, false, 500, 0, 0, 0.8, OutQuint, true)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, takodachill.aloe.start.3, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Oblivious0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, takodachill.aloe.start.4, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeAsideGlance10000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, takodachill.aloe.start.5, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TweenSpriteEvent(chrIna, false, -500, -200, 0, 0.9, OutQuint, false)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.aloe.start.6, ina)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, takodachill.aloe.start.7, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Happy.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.aloe.start.8, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+TextEvent(ina, takodachill.aloe.start.9, ina)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000, true)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, takodachill.aloe.start.10, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Grin0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, takodachill.aloe.start.11, boyfriend)
+
+ChangeBackgroundEvent(black, 0.8)
+TweenSpriteAlphaEvent(chrIna, 0, 0, 0.8, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0.8, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0.8, Linear, false)
+WaitForSecondsEvent(0.8)
+TextEvent(blank, takodachill.aloe.start.12, pixel, 5)
+
+ChangeBackgroundEvent(House_Day, 0.6)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning SoDone0000)
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TweenSpriteAlphaEvent(chrIna, 1, 0, 0.6, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.6, Linear, false)
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.6, Linear, false)
+WaitForSecondsEvent(0.6)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, takodachill.aloe.start.13, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning Shocked0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, takodachill.aloe.start.14, boyfriend)
+TextEvent(aloe, takodachill.aloe.start.15, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Happy.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.aloe.start.16, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TextEvent(ina, takodachill.aloe.start.17, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Talk.png)
+TextEvent(ina, takodachill.aloe.start.18, ina)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, aloe, AloeAsideGlance10000)
+TextEvent(aloe, takodachill.aloe.start.19, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault DontWorry0000)
+TextEvent(aloe, takodachill.aloe.start.20, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Heh.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.aloe.start.21, ina)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TextEvent(ina, takodachill.aloe.start.22, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Wink1.png)
+TextEvent(ina, takodachill.aloe.start.23, ina)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, takodachill.aloe.start.24, gf)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault BruhMoment0000)
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, takodachill.aloe.start.25, boyfriend)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Oblivious0000)
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, takodachill.aloe.start.26, gf)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, takodachill.aloe.start.27, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeLeaning SoDone0000)
+TextEvent(aloe, takodachill.aloe.start.28, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Happy.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.aloe.start.29, ina)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Bliss0000)
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Neutral0000)
+TextEvent(ina, takodachill.aloe.start.30, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Wink1.png)
+TextEvent(ina, takodachill.aloe.start.31, ina)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, takodachill.aloe.start.32, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeAsideGlance10000)
+TextEvent(aloe, takodachill.aloe.start.33, boyfriend)
+
+ChangeSpriteEvent(chrAloe, aloe, AloeDefault Grin0000)
+TextEvent(aloe, takodachill.aloe.start.34, boyfriend)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Happy.png)
+ChangeSpriteFocusEvent(chrIna)
+TextEvent(ina, takodachill.aloe.start.35, ina)
+
+ChangeSpriteEvent(chrIna, inaDrip, Ina_Default.png)
+TextEvent(ina, takodachill.aloe.start.36, ina)

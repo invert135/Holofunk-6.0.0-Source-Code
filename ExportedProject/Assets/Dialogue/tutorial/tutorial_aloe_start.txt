@@ -1,0 +1,121 @@
+//Use two slashes for comments!
+//Completely empty lines are ignored
+//Spaces around arguments are trimmed off
+
+//Format event calls like:
+//NameEvent(arg0, arg1, arg2)
+
+//If a position tween is currently active while a new one is ran, they will run in sequence
+//Setting the WaitForCompletion field to true will cause the dialogue system to wait for the entire tween to finish playing before advancing the script
+
+//Use #prefab to set the dialogue box prefab the script will use
+//This is only ever accessed by the StoryModeController
+#prefab Hololive
+
+ChangeBackgroundEvent(stage1, 0)
+SetBGMEvent(pause, 0, 1.5)
+
+CreateSpriteEvent(1, -1920, 0, aloe, AloeAsideGlance10000)   //Aloe: Sprite 0 (This renders her behind Nene for the first entrance)
+CreateSpriteEvent(1, -1920, 0, nene, NeneDefault Cheery0000) //Nene: Sprite 1
+
+//You can use defines to set a string to equal something else
+//This won't affect how the arguments are parsed, but can be helpful without having to remember certain strings while scripting
+//Defining a define that already exists will overwrite the original value; which is useful when changing sprite orders and keeping the IDs correct in the script
+#define chrAloe 0
+#define chrNene 1
+
+TweenSpriteAlphaEvent(chrAloe, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrNene, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrAloe, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrNene, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrAloe, false, 500, 0, 0.5, 1.3, OutQuint, false)
+TweenSpriteEvent(chrNene, false, -500, 0, 0, 0.8, OutQuint, false)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, tutorial.aloe.start.0, gf)
+
+ChangeSpriteFocusEvent(chrNene)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+TextEvent(nene, tutorial.aloe.start.1, gf)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, aloe2, AloeDefault Neutral0000)
+TextEvent(aloe, tutorial.aloe.start.2, boyfriend)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway AreYouSure0000)
+TextEvent(aloe, tutorial.aloe.start.3, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+TextEvent(nene, tutorial.aloe.start.4, gf)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway Unsure0000)
+TextEvent(aloe, tutorial.aloe.start.5, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Worried0000)
+TextEvent(nene, tutorial.aloe.start.6, gf)
+
+//ChangeDialogueBoxSetEvent(1)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway AreYouSure0000)
+TextEvent(aloe, tutorial.aloe.start.7, boyfriend)
+TextEvent(aloe, tutorial.aloe.start.8, boyfriend)
+TextEvent(aloe, tutorial.aloe.start.9, boyfriend)
+TextEvent(aloe, tutorial.aloe.start.10, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+TextEvent(nene, tutorial.aloe.start.11, gf)
+
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+TextEvent(nene, tutorial.aloe.start.12, gf)
+
+ChangeSpriteFocusEvent(chrAloe)
+TextEvent(aloe, tutorial.aloe.start.13, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+TweenSpriteEvent(chrNene, true, 250, 0, 0.1, 0.8, OutQuint, false)
+TweenSpriteEvent(chrNene, false, -500, 0, 0.25, 0.5, OutQuint, false)
+TextEvent(nene, tutorial.aloe.start.14, gf)
+
+//ChangeDialogueBoxSetEvent(0)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, aloe2, AloeLeaning Flustered0000)
+TextEvent(aloe, tutorial.aloe.start.15, boyfriend)
+TextEvent(aloe, tutorial.aloe.start.16, boyfriend)
+TextEvent(aloe, tutorial.aloe.start.17, boyfriend)
+TextEvent(aloe, tutorial.aloe.start.18, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+TextEvent(nene, tutorial.aloe.start.19, boyfriend)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, aloe2, AloeLookingAway ShySmile0000)
+TextEvent(aloe, tutorial.aloe.start.20, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Grin0000)
+TextEvent(nene, tutorial.aloe.start.21, gf)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, aloe2, AloeSidetilt Flattered0000)
+TextEvent(aloe, tutorial.aloe.start.22, boyfriend)
+
+ChangeSpriteFocusEvent(chrNene)
+ChangeSpriteEvent(chrNene, nene, NeneDefault Cheery0000)
+TextEvent(nene, tutorial.aloe.start.23, gf)
+
+ChangeSpriteFocusEvent(chrAloe)
+ChangeSpriteEvent(chrAloe, aloe2, AloeSidetilt Boast0000)
+TextEvent(aloe, tutorial.aloe.start.24, boyfriend)
+
+//End of events

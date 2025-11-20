@@ -1,0 +1,86 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(week6day, 0)
+SetBGMEvent(dialogue/week6datingsim, 0, 1.5)
+
+CreateSpriteEvent(1, -1920, 0, Rob/roberuBase)
+CreateSpriteEvent(1, 1920, 0, Mio/Unamused)
+CreateSpriteEvent(1, 1920, 0, Foob/Happy)
+
+#define chrRoberu 0
+#define chrMio 1
+#define chrFubuki 2
+
+TweenSpriteAlphaEvent(chrRoberu, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+
+TweenSpriteAlphaEvent(chrRoberu, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrRoberu, false, -400, 0, 0, 0.6, OutQuint, false)
+TweenSpriteEvent(chrFubuki, false, 500, 0, 0, 0.6, OutQuint, false)
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.foob.start.0, roberu)
+
+ChangeSpriteEvent(chrFubuki, Foob/Happy2,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, son.foob.start.1, fubuki)
+
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.foob.start.2, roberu)
+
+ChangeSpriteEvent(chrFubuki, Foob/Happy,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, son.foob.start.3, fubuki)
+
+ChangeSpriteEvent(chrRoberu, Rob/roberuHuh,)
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.foob.start.4, roberu)
+
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrMio, false, 200, 0, 0, 0.6, OutQuint, false)
+ChangeSpriteEvent(chrMio, Mio/Unamused,, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, son.foob.start.5, mio)
+
+ChangeSpriteEvent(chrFubuki, Foob/Neutral,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, son.foob.start.6, fubuki)
+
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.foob.start.7, roberu)
+
+ChangeSpriteEvent(chrFubuki, Foob/Happy2,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, son.foob.start.8, fubuki)
+
+ChangeSpriteEvent(chrFubuki, Foob/Smug2,)
+TextEvent(fubuki, son.foob.start.9, fubuki)
+
+ChangeSpriteEvent(chrMio, Mio/Shock1,, true)
+ChangeSpriteEvent(chrRoberu, Rob/roberuScared,)
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.foob.start.10, roberu)
+
+ChangeSpriteEvent(chrFubuki, Foob/Happy2,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, son.foob.start.11, fubuki)
+
+ChangeSpriteEvent(chrMio, Mio/Unamused,, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, son.foob.start.12, mio)
+
+ChangeSpriteEvent(chrRoberu, Rob/roberuBase,)
+ChangeSpriteFocusEvent(chrRoberu)
+TextEvent(roberu, son.foob.start.13, roberu)
+TextEvent(roberu, son.foob.start.14, roberu)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, son.foob.start.15, mio)
+
+ChangeSpriteEvent(chrMio, Mio/Neutral,, true)
+TextEvent(mio, son.foob.start.16, mio)

@@ -1,0 +1,116 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(stage2, 0)
+SetBGMEvent(dialogue/amesame, 0, 0.4)
+
+CreateSpriteEvent(1, 250, 0, mio, mio_smile0000)
+CreateSpriteEvent(1, 550, 0, foob, foob_happy10000)
+CreateSpriteEvent(1, -500, 0, haato, HCMCurious0000)
+
+#define chrMio 0
+#define chrFubuki 1
+#define chrHaachama 2
+
+ChangeSpriteEvent(chrMio, mio, mio_smile0000, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+ChangeSpriteFocusEvent(chrHaachama, true, true)
+TextEvent(haachama, haachama.foob.end.0, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.end.1, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMNeutral0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.foob.end.2, haato)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMSmile0000)
+TextEvent(haachama, haachama.foob.end.3, haato)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMUnSmile0000)
+TextEvent(haachama, haachama.foob.end.4, haato)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMSmileSlight0000)
+TextEvent(haachama, haachama.foob.end.5, haato)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMNeutral0000)
+TextEvent(haachama, haachama.foob.end.6, haato)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMSmile0000)
+TextEvent(haachama, haachama.foob.end.7, haato)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_glass0000)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.end.8, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMNeutral0000)
+TextEvent(haachama, haachama.foob.end.9, haato)
+ChangeSpriteFocusEvent(chrHaachama, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.end.10, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+TextEvent(fubuki, haachama.foob.end.11, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrMio, mio, mio_sus0000)
+TweenSpriteEvent(chrMio, false, 100, 0, 0, 1.3, OutQuint, false)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, haachama.foob.end.12, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.end.13, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_frown0000)
+TextEvent(fubuki, haachama.foob.end.14, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+TextEvent(fubuki, haachama.foob.end.15, boyfriend)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+TextEvent(fubuki, haachama.foob.end.16, boyfriend)
+
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrMio, mio, mio_sus0000)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, haachama.foob.end.17, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_happy20000)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.end.18, boyfriend)
+ChangeSpriteEvent(chrFubuki, foob, foob_happy10000)
+TextEvent(fubuki, haachama.foob.end.19, boyfriend)
+ChangeSpriteFocusEvent(chrFubuki, false, false)
+
+ChangeSpriteEvent(chrMio, mio, mio_smile0000)
+ChangeSpriteFocusEvent(chrMio, false, true)
+TextEvent(mio, haachama.foob.end.20, gf)
+ChangeSpriteFocusEvent(chrMio, false, false)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000)
+ChangeSpriteFocusEvent(chrFubuki, false, true)
+TextEvent(fubuki, haachama.foob.end.21, boyfriend)
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000, true)
+TweenSpriteEvent(chrFubuki, false, 1920, 0, 0, 0.8, InQuint, false)
+TweenSpriteEvent(chrMio, false, 1920, 0, 0, 0.8, InQuint, false)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0.2, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 0, 0.2, 0.4, Linear, false)
+
+SetBGMEvent(dialogue/silence, 0.4, 0)
+TweenSpriteAlphaEvent(chrHaachama, 1, 0, 0, Linear, false)
+
+ChangeSpriteEvent(chrHaachama, haato, HCMSmile0000)
+ChangeSpriteFocusEvent(chrHaachama, false, true)
+TextEvent(haachama, haachama.foob.end.22, haato)
+TextEvent(haachama, haachama.foob.end.23, haato)
+ChangeSpriteEvent(chrHaachama, haato, HCMUnSmile0000)
+TextEvent(haachama, haachama.foob.end.24, haato)

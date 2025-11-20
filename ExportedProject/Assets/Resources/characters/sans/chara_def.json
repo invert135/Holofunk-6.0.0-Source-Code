@@ -1,0 +1,125 @@
+{
+	"atlas": "Sans Underpant",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"loop": true,
+			"frameRate": 24,
+			"offsets": [-25, -30]
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": [-52, -13]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": [-21, -31]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": [-54, -47]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": [31, -37]
+		},
+		{
+			"name": "idle-fard",
+			"prefix": "BF idle fard",
+			"frameRate": 24,
+			"offsets": [
+				-41,
+				-34
+			],
+			"loop": true
+		},
+		{
+			"name": "singUP-fard",
+			"prefix": "BF NOTE UP alt",
+			"frameRate": 24,
+			"offsets": [
+				-72, -13
+			]
+		},
+		{
+			"name": "singRIGHT-fard",
+			"prefix": "BF NOTE RIGHT alt",
+			"frameRate": 24,
+			"offsets": [
+				-21, -31
+			]
+		},
+		{
+			"name": "singDOWN-fard",
+			"prefix": "BF NOTE DOWN alt",
+			"frameRate": 24,
+			"offsets": [
+				-54, -47
+			]
+		},
+		{
+			"name": "singLEFT-fard",
+			"prefix": "BF NOTE LEFT alt",
+			"frameRate": 24,
+			"offsets": [
+				31, -37
+			]
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": [
+				-49,
+				-13
+			]
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": [
+				28,
+				-36
+			]
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": [
+				-54,
+				-44
+			]
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": [
+				-15,
+				-23
+			]
+		}
+	],
+	"icon": "sans",
+	"scale": 1.05,
+	"playerPos": { "x": 760, "y": 390 },
+	"healthColors": [ 
+		"0xFF5D7FB4" 
+	],
+	"trailColor": "0xFF5D7FB4",
+	"deathCharacter": "sans",
+	"leftFacing": true,
+	"hasLosing": true,
+	"initAnim": "idle"
+}

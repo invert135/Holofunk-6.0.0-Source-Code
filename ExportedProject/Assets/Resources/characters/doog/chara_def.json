@@ -1,0 +1,163 @@
+{
+	"atlas": "Kone",
+	"animations": [
+		{
+			"name": "idle",
+			"next": "idleLoop",
+			"prefix": "KoroneIdle",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "idleLoop",
+			"prefix": "KoroneIdle",
+			"frameRate": 24,
+			"loop": true,
+			"indices": [8, 9, 10, 11],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"next": "singUP-loop",
+			"prefix": "KoroneUp",
+			"frameRate": 24,
+			"offsets": [
+				-5,
+				41
+			]
+		},
+		{
+			"name": "singUP-loop",
+			"prefix": "KoroneUp",
+			"indices": [8, 9, 10, 11],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": [
+				-5,
+				41
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"next": "singRIGHT-loop",
+			"prefix": "KoroneRight",
+			"frameRate": 24,
+			"offsets": [
+				-5,
+				8
+			]
+		},
+		{
+			"name": "singRIGHT-loop",
+			"prefix": "KoroneRight",
+			"indices": [8, 9, 10, 11],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": [
+				-5,
+				8
+			]
+		},
+		{
+			"name": "singDOWN",
+			"next": "singDOWN-loop",
+			"prefix": "KoroneDown",
+			"frameRate": 24,
+			"offsets": [
+				-4,
+				-69
+			]
+		},
+		{
+			"name": "singDOWN-loop",
+			"prefix": "KoroneDown",
+			"indices": [8, 9, 10, 11],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": [
+				-4,
+				-69
+			]
+		},
+		{
+			"name": "singLEFT",
+			"next": "singLEFT-loop",
+			"prefix": "KoroneLeft",
+			"frameRate": 24,
+			"offsets": [
+				13,
+				5
+			]
+		},
+		{
+			"name": "singLEFT-loop",
+			"prefix": "KoroneLeft",
+			"indices": [8, 9, 10, 11],
+			"frameRate": 24,
+			"loop": true,
+			"offsets": [
+				13,
+				5
+			]
+		},
+		{
+			"name": "prePunch",
+			"prefix": "KoronePrePunch",
+			"next": "53frameStartup",
+			"frameRate": 24,
+			"interrupt": false,
+			"offsets": [
+				197,
+				32
+			]
+		},
+		{
+			"name": "53frameStartup",
+			"prefix": "KoronePunchWindUp",
+			"loop": true,
+			"frameRate": 24,
+			"interrupt": false,
+			"offsets": [
+				275,
+				31
+			]
+		},
+		{
+			"name": "falconPunch",
+			"prefix": "KoroneFalconPunch",
+			"frameRate": 24,
+			"interrupt": false,
+			"offsets": [
+				275,
+				28
+			]
+		},
+		{
+			"name": "chainsawAttack",
+			"prefix": "KoroneChainsawAttack",
+			"frameRate": 24,
+			"offsets": [
+				131,
+				209
+			]
+		}
+	],
+	"scale": 1.0,
+	"holdLength": 4.1,
+	"opponentPos": {
+		"x": 0,
+		"y": 110
+	},
+	"healthColors": [
+		"0xFFFFD351"
+	],
+	"leftFacing": false,
+	"initAnim": "idle",
+	"reflectionOffset": 60
+}

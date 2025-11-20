@@ -1,0 +1,29 @@
+{
+	"name": "Taiko No Funkin'",
+	"lanes": [
+		{
+			"prefab": "Left Outer Rim",
+			"note": "BEEG ka0000",
+			"hold": "BEEG roll hold piece0000",
+			"end": "BEEG roll hold end0000"
+		},
+		{
+			"prefab": "Left Center",
+			"note": "BEEG don0000",
+			"hold": "BEEG roll hold piece0000",
+			"end": "BEEG roll hold end0000"
+		},
+		{
+			"prefab": "Right Center",
+			"note": "smol don0000",
+			"hold": "smol roll hold piece0000",
+			"end": "smol roll hold end0000"
+		},
+		{
+			"prefab": "Right Outer Rim",
+			"note": "smol ka0000",
+			"hold": "smol roll hold piece0000",
+			"end": "smol roll hold end0000"
+		}
+	]
+}

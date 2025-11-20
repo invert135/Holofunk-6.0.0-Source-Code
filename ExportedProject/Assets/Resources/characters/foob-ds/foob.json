@@ -1,0 +1,168 @@
+{
+	"atlas": "foobdswip",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 10
+			},
+			"loop": true,
+			"useBPMSpeed": true
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": {
+				"x": 4,
+				"y": 10
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 3,
+				"y": 10
+			},
+			"flipXOverride": "singLEFT"
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": {
+				"x": 5,
+				"y": 10
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 28,
+				"y": 10
+			},
+			"flipXOverride": "singRIGHT"
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 3,
+				"y": 10
+			},
+			"miss": true,
+			"overrideAnim": "singUP"
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 2,
+				"y": 10
+			},
+			"miss": true,
+			"overrideAnim": "singRIGHT"
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 4,
+				"y": 10
+			},
+			"miss": true,
+			"overrideAnim": "singDOWN"
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 37,
+				"y": 10
+			},
+			"miss": true,
+			"overrideAnim": "singLEFT"
+		},
+		{
+			"name": "guitarUP",
+			"prefix": "Foob Guitar Up",
+			"frameRate": 24
+		},
+		{
+			"name": "guitarRIGHT",
+			"prefix": "Foob Guitar Right",
+			"frameRate": 24,
+			"flipXOverride": "guitarLEFT"
+		},
+		{
+			"name": "guitarMIDDLE",
+			"prefix": "Foob Guitar Middle",
+			"frameRate": 24
+		},
+		{
+			"name": "guitarDOWN",
+			"prefix": "Fobb Guitar Down",
+			"frameRate": 24
+		},
+		{
+			"name": "guitarLEFT",
+			"prefix": "Foob Guitar Left",
+			"frameRate": 24,
+			"flipXOverride": "guitarRIGHT"
+		},
+		{
+			"name": "damage",
+			"prefix": "BF hit",
+			"frameRate": 24
+		},
+		{
+			"name": "dodge",
+			"prefix": "boyfriend dodge",
+			"frameRate": 24
+		},
+		{
+			"name": "scared",
+			"prefix": "BF idle shaking",
+			"frameRate": 24,
+			"loop": true,
+			"interrupt": false,
+			"offsets": {
+				"x": 0,
+				"y": 10
+			}
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 758,
+		"y": 390
+	},
+	"altIcon": "foob_alt",
+	"opponentPos": {
+		"x": 0,
+		"y": 280
+	},
+	"healthColors": [
+		{
+			"r": 0.21568627450980392156862745098039,
+			"g": 0.75294117647058823529411764705882,
+			"b": 0.9921568627450980392156862745098,
+			"a": 1
+		}
+	],
+	"trailColor": "0xFF5FC8F3",
+	"leftFacing": true,
+	"idleAnim": ["idle"],
+	"reflectionOffset": -125.0
+}

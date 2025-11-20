@@ -1,0 +1,119 @@
+Event classes are in Scripts/Fantasy/Dialogue
+Text parser is in ImportDialogue() in Scripts/Fantasy/Editor/FantasyEditorUtil.cs
+
+==EVENTS==
+
+DialogueBoxAnimationEvent(Layer, AnimName, (optional) WaitForCompletion)
+- Plays an animation through the dialogue box's DialogueBoxAnimator on the specified layer
+  - Layer: The Animator layer ID to play on
+  - AnimName: The animation state name to play
+  - WaitForCompletion: When enabled, pauses the dialogue script execution until the animation is completed (Default: true)
+
+ChangeBackgroundEvent(Background, Fade)
+- Changes the cutscene background
+  - Background: Background sprite filename; Make sure the Texture2D has a sprite inside of it with the same name!
+  - Fade: Time to fade between backgrounds; Set to 0 for an instant transition
+
+ChangeDialogueBoxSetEvent(BoxSet)
+- Changes the active Box Set of the dialogue box. Use in between messages!!
+  - BoxSet: Index of the box set to change to
+  
+ChangeSpriteEvent(Index, Texture, Sprite, (optional) Flipped)
+- Changes the sprite of an active sprite in the scene
+  - Index: Index of the sprite to change
+  - Texture: Filename of the texture to lookup
+  - Sprite: Sprite name within the file; Leave blank to use the first sprite in the file
+  - Flipped: If set, flips the sprite horizontally. (Default: false)
+
+ChangeSpriteFocusEvent(SpriteID, (optional) UpdateAll, (optional) Focus)
+- Focuses a sprite as the speaker by darkening or undarkening their color.
+  - SpriteID: Index of the active sprite to update
+  - UpdateAll: Updates every other sprite's colors in the scene (Default: true)
+  - Focus: If UpdateAll is false, manually sets this sprite's focus. (Default: true)
+
+ChangeSpriteOrderEvent(SpriteID, Index)
+- Changes the index of an active sprite
+  - SpriteID: Index of the sprite to change
+  - Index: The index to move the sprite to
+
+CreateOverlayEvent(X, Y, Sprite)
+- Creates an overlay at position X, Y with a sprite contained within a texture with the same name
+  - X: X position
+  - Y: Y position
+  - Sprite: Filename of the texture to lookup AND the name of the sprite within the file; must be identical
+
+CreateSpriteEvent(Count, X, Y, Texture, Sprite, (optional) IsOverlay)
+- Creates an amount of sprites at position X, Y with a sprite contained in a texture
+  - Count: Amount to create
+  - X: X position
+  - Y: Y position
+  - Texture: Filename of the texture to lookup
+  - Sprite: Sprite name within the file
+  - IsOverlay: If enabled, targets an overlay sprite instead of a character sprite (Default: false)
+
+MoveSpriteEvent(SpriteID, X, Y)
+- Moves a sprite over a specified relative distance
+  - SpriteID: Index of the sprite to change
+  - X: X position
+  - Y: Y position
+
+SetBGMEvent(BGM, FadeOut, FadeIn)
+- Sets the cutscene BGM
+  - BGM: Music filename
+  - FadeOut: Time to fade out the last music
+  - FadeIn: Time to fade in the new music
+
+SetSpritePositionEvent(SpriteID, X, Y)
+- Sets the absolute position of a sprite
+  - SpriteID: Index of the sprite to change
+  - X: X position
+  - Y: Y position
+
+SoundEvent(Sound, Volume, (optional) WaitForCompletion)
+- Plays a sound effect
+  - Sound: Filename of the sound effect
+  - Volume: Volume
+  - WaitForCompletion: When enabled, pauses the dialogue script until the sound has finished playing (Default: false)
+
+TextEvent(Speaker, Text, TextSound, (optional) TextSoundInterval, (optional) TextSpeed)
+- Sets the speaker name and begins writing text to the text box
+  - Speaker: Text ID of the speaker
+  - Text: Text ID of the text to display
+  - TextSound: Filename of text sound
+  - TextSoundInterval: How many characters must be written before replaying the text sound (Default: 2)
+  - TextSpeed: Delay between writing characters (Default: 0.025)
+
+TweenSpriteAlphaEvent(SpriteID, Alpha, Delay, Time, Ease, (optional) WaitForCompletion, (optional) IsOverlay)
+- Tweens the alpha of a sprite. Executing this event while an alpha tween is active will play it after the current one has finished playing.
+  - SpriteID: Index of the target sprite
+  - Alpha: Target alpha
+  - Delay: Delay before the tween starts
+  - Time: Duration of the tween
+  - Ease: Ease to use (See DG.Tweening.Ease)
+  - WaitForCompletion: When enabled, pauses the dialogue script execution until the tween is completed (Default: false)
+  - IsOverlay: If enabled, targets an overlay sprite instead of a character sprite (Default: false)
+  
+TweenSpriteEvent(SpriteID, Relative, X, Y, Delay, Time, Ease, (optional) WaitForCompletion)
+- Tweens the position of a sprite. Executing this event while a position tween is active will play it after the current one has finished playing.
+  - SpriteID: Index of the target sprite
+  - Relative: Position is relative to the sprite's current position
+  - X: X position
+  - Y: Y position
+  - Delay: Delay before the tween starts
+  - Time: Duration of the tween
+  - Ease: Ease to use (See DG.Tweening.Ease)
+  - WaitForCompletion: When enabled, pauses the dialogue script execution until the tween is completed (Default: false)
+
+WaitForFramesEvent(Frames)
+- Pauses the dialogue script until the specified amount of frames has been drawn to the screen (this will differ based on framerate, use 1 if unsure). 
+  - Frames: Amount of frames to wait
+
+WaitForInputEvent()
+- Pauses the dialogue script until the Enter key has been pressed.
+
+WaitForLoadCompleteEvent()
+- Pauses the dialogue script until the game has finished loading and the active loading screen has been destroyed.
+
+WaitForSecondsEvent(Seconds)
+- Pauses the dialogue script until the specified time (in seconds) has passed.
+  - Seconds: Amount of seconds to wait

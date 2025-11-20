@@ -1,0 +1,167 @@
+{
+	"atlas": "KanjiAssets",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"useBPMSpeed": true
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF Up Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF Right Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF Down Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF Left Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF Bozo Alert Up",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"overrideAnim": "singUP",
+			"miss": true
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF Bozo Alert Right",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"overrideAnim": "singRIGHT",
+			"miss": true
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF Bozo Alert Down",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			},
+			"overrideAnim": "singDOWN",
+			"miss": true
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF Bozo Alert Left",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"overrideAnim": "singLEFT",
+			"miss": true
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "firstDeath",
+			"prefix": "BF Bozo Moment",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "deathLoop",
+			"prefix": "BF Bozo Loop",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "deathConfirm",
+			"prefix": "BF Unbozo",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "scared",
+			"prefix": "BF oh shit",
+			"frameRate": 24,
+			"loop": true,
+			"interrupt": false,
+			"offsets": {
+				"x": -15,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 430
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 369
+	},		
+	"icon": "aloo",
+	"altIcon": "aloo_alt",
+	"playerIcon": "aloo_player",
+	"healthColors": [
+		{
+			"r": 0.93725490196078431372549019607843,
+			"g": 0.44313725490196078431372549019608,
+			"b": 0.69411764705882352941176470588235,
+			"a": 1
+		}
+	],
+	"trailColor": "0xFFEF71B1",
+	"leftFacing": true,
+	"hasLosing": true,	
+	"idleAnim": ["idle"],
+	"reflectionOffset": -50.0
+}

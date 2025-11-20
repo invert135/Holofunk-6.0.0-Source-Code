@@ -1,0 +1,161 @@
+{
+	"atlas": "AlooTutorial",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": {
+				"x": -27,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": {
+				"x": 29,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -31,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			}
+		},
+		{
+			"name": "idle-win",
+			"prefix": "BF idle winning",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP-win",
+			"prefix": "BF NOTE UP winning",
+			"frameRate": 24,
+			"offsets": {
+				"x": -17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT-win",
+			"prefix": "BF NOTE RIGHT winning",
+			"frameRate": 24,
+			"offsets": {
+				"x": -27,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN-win",
+			"prefix": "BF NOTE DOWN winning",
+			"frameRate": 24,
+			"offsets": {
+				"x": 29,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT-win",
+			"prefix": "BF NOTE LEFT winning",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 0
+			}
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": {
+				"x": -10,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 430
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 369
+	},			
+	"icon": "aloo",
+	"altIcon": "aloo_alt",
+	"playerIcon": "aloo_player",
+	"healthColors": [
+		"0xFFEF71B1"
+	],
+	"trailColor": "0xFFEF71B1",
+	"leftFacing": true,
+	"hasWinning": true,	
+	"initAnim": "idle",
+	"deathChar": "aloo",
+	"reflectionOffset": -50.0
+}

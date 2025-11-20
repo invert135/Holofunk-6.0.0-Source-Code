@@ -1,0 +1,199 @@
+{
+	"atlas": "JaxxBoyfriendCar",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"useBPMSpeed": true,
+			"next": "idleLoop"
+		},
+		{
+			"name": "idleLoop",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"indices": [
+				11,
+				12,
+				13,
+				14,
+				15
+			],
+			"useBPMSpeed": true,
+			"loop": true
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF Up Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"next": "singUPLoop"
+		},
+		{
+			"name": "singUPLoop",
+			"prefix": "BF Up Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"indices": [
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"loop": true
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF Right Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"next": "singRIGHTLoop"
+		},
+		{
+			"name": "singRIGHTLoop",
+			"prefix": "BF Right Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"indices": [
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"loop": true
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF Down Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"next": "singDOWNLoop"
+		},
+		{
+			"name": "singDOWNLoop",
+			"prefix": "BF Down Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"indices": [
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"loop": true
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF Left Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"next": "singLEFTLoop"
+		},
+		{
+			"name": "singLEFTLoop",
+			"prefix": "BF Left Pose",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"indices": [
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"loop": true
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"next": "heyLoop"
+		},
+		{
+			"name": "heyLoop",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"indices": [
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"loop": true
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 430
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 369
+	},		
+	"icon": "aloo",
+	"altIcon": "aloo_alt",
+	"playerIcon": "aloo_player",
+	"healthColors": [
+		{
+			"r": 0.93725490196078431372549019607843,
+			"g": 0.44313725490196078431372549019608,
+			"b": 0.69411764705882352941176470588235,
+			"a": 1
+		}
+	],
+	"trailColor": "0xFFEF71B1",
+	"leftFacing": true,
+	"hasLosing": true,	
+	"idleAnim": ["idle"],
+	"reflectionOffset": -50.0
+}

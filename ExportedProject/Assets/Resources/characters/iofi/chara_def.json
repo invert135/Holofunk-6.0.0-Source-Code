@@ -1,0 +1,87 @@
+{
+	"atlas": "AiraniIofifteen",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "IofiIdle",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "singUP",
+			"prefix": "IofiUp",
+			"frameRate": 24,
+			"offsets": [
+				-14,
+				8
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "IofiRight",
+			"frameRate": 24,
+			"offsets": [
+				-42,
+				-4
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "IofiDown",
+			"frameRate": 24,
+			"offsets": [
+				20,
+				-63
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "IofiLeft",
+			"frameRate": 24,
+			"offsets": [
+				105,
+				-34
+			]
+		},
+		{
+			"name": "paint",
+			"next": "paintEnd",
+			"loop": false,
+			"interrupt": false,
+			"danced": false,
+			"prefix": "IofiPreAttack",
+			"frameRate": 48,
+			"offsets": [
+				8,
+				-64
+			]
+		},
+		{
+			"name": "paintEnd",
+			"prefix": "IofiAttack",
+			"loop": false,
+			"interrupt": false,
+			"danced": false,
+			"frameRate": 24,
+			"offsets": [
+				-39,
+				-3
+			]
+		}
+	],
+	"scale": 1.0,
+	"holdLength": 4.1,
+	"opponentPos": {
+		"x": 140,
+		"y": 90
+	},
+	"healthColors": [
+		"0xFFFF9CC9"
+	],
+	"reflectionOffset": -25,
+	"leftFacing": false,
+	"initAnim": "idle"
+}

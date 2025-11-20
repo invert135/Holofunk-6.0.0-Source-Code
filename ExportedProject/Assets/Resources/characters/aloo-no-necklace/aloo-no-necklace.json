@@ -1,0 +1,195 @@
+{
+	"atlas": "AlooNoNecklace",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "BF idle dance",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"useBPMSpeed": true
+		},
+		{
+			"name": "singUP",
+			"prefix": "BF NOTE UP",
+			"frameRate": 24,
+			"offsets": {
+				"x": 17,
+				"y": 29
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "BF NOTE RIGHT",
+			"frameRate": 24,
+			"offsets": {
+				"x": 27,
+				"y": -1
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "BF NOTE DOWN",
+			"frameRate": 24,
+			"offsets": {
+				"x": -29,
+				"y": -55
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "BF NOTE LEFT",
+			"frameRate": 24,
+			"offsets": {
+				"x": -10,
+				"y": -9
+			}
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "BF NOTE UP MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 17,
+				"y": 30
+			},
+			"overrideAnim": "singUP",
+			"miss": true
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "BF NOTE RIGHT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 31,
+				"y": 12
+			},
+			"overrideAnim": "singRIGHT",
+			"miss": true
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "BF NOTE DOWN MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": 32
+			},
+			"overrideAnim": "singDOWN",
+			"miss": true
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "BF NOTE LEFT MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": -10,
+				"y": -1
+			},
+			"overrideAnim": "singLEFT",
+			"miss": true
+		},
+		{
+			"name": "idle-fard",
+			"prefix": "BF idle fard",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			},
+			"overrideAnim": "idle",
+			"losing": true
+		},
+		{
+			"name": "singUP-fard",
+			"prefix": "BF NOTE UP alt",
+			"frameRate": 24,
+			"offsets": {
+				"x": 17,
+				"y": 29
+			},
+			"overrideAnim": "singUP",
+			"losing": true
+		},
+		{
+			"name": "singRIGHT-fard",
+			"prefix": "BF NOTE RIGHT alt",
+			"frameRate": 24,
+			"offsets": {
+				"x": 27,
+				"y": -1
+			},
+			"overrideAnim": "singRIGHT",
+			"losing": true
+		},
+		{
+			"name": "singDOWN-fard",
+			"prefix": "BF NOTE DOWN alt",
+			"frameRate": 24,
+			"offsets": {
+				"x": -29,
+				"y": -55
+			},
+			"overrideAnim": "singDOWN",
+			"losing": true
+		},
+		{
+			"name": "singLEFT-fard",
+			"prefix": "BF NOTE LEFT alt",
+			"frameRate": 24,
+			"offsets": {
+				"x": -10,
+				"y": -9
+			},
+			"overrideAnim": "singLEFT",
+			"losing": true
+		},
+		{
+			"name": "hey",
+			"prefix": "BF HEY!!",
+			"frameRate": 24,
+			"offsets": {
+				"x": 10,
+				"y": -2
+			}
+		},
+		{
+			"name": "scared",
+			"prefix": "BF idle shaking",
+			"frameRate": 24,
+			"loop": true,
+			"idleInterrupt": true,
+			"offsets": {
+				"x": 15,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"playerPos": {
+		"x": 760,
+		"y": 430
+	},
+	"opponentPos": {
+		"x": 0,
+		"y": 369
+	},			
+	"icon": "aloo",
+	"altIcon": "aloo_alt",
+	"playerIcon": "aloo_player",
+	"healthColors": [
+		{
+			"r": 0.93725490196078431372549019607843,
+			"g": 0.44313725490196078431372549019608,
+			"b": 0.69411764705882352941176470588235,
+			"a": 1
+		}
+	],
+	"leftFacing": true,
+	"hasLosing": true,
+	"idleAnim": ["idle"],
+	"deathChar": "aloo",
+	"reflectionOffset": -60.0
+}

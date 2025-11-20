@@ -1,0 +1,72 @@
+#prefab HololiveFubuki
+
+ChangeBackgroundEvent(week6day, 0)
+SetBGMEvent(dialogue/week6datingsim, 0, 1.5)
+
+CreateSpriteEvent(1, -500, 0, OnigiriOgayu/Okayu base)
+CreateSpriteEvent(1, 200, 0, Mio/Shock2)
+CreateSpriteEvent(1, 500, 0, Foob/Happy2)
+
+#define chrOkayu 0
+#define chrMio 1
+#define chrFubuki 2
+
+TweenSpriteAlphaEvent(chrOkayu, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+ChangeSpriteEvent(chrMio, Mio/Shock2,,true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrOkayu, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, false)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, yummy.foob.start.0, mio)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, yummy.foob.start.1, fubuki)
+
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, yummy.foob.start.2, okayu)
+
+ChangeSpriteEvent(chrMio, Mio/Sad,, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, yummy.foob.start.3, mio)
+
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, yummy.foob.start.4, okayu)
+
+ChangeSpriteEvent(chrFubuki, Foob/Neutral,)
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu wink,)
+TextEvent(okayu, yummy.foob.start.5, okayu)
+
+ChangeSpriteEvent(chrFubuki, Foob/Smug2,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, yummy.foob.start.6, fubuki)
+
+ChangeSpriteEvent(chrMio, Mio/Unamused,, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, yummy.foob.start.7, mio)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu base,)
+ChangeSpriteEvent(chrFubuki, Foob/Happy,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, yummy.foob.start.8, fubuki)
+
+ChangeSpriteEvent(chrOkayu, OnigiriOgayu/Okayu wink,)
+ChangeSpriteFocusEvent(chrOkayu)
+TextEvent(okayu, yummy.foob.start.9, okayu)
+
+ChangeSpriteEvent(chrMio, Mio/Shock2,, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, yummy.foob.start.10, mio)
+
+ChangeSpriteEvent(chrFubuki, Foob/Happy2,)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, yummy.foob.start.11, fubuki)
+
+ChangeSpriteEvent(chrMio, Mio/Facepalm,, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, yummy.foob.start.12, mio)

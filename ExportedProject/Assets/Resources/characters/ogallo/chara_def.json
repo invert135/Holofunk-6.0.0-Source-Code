@@ -1,0 +1,76 @@
+{
+	"atlas": "Okayu",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "OgalloIdle",
+			"frameRate": 24,
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"name": "danceLeft",
+			"prefix": "OgalloIdle",
+			"indices": [0, 2, 4, 6, 8],
+			"frameRate": 12,
+			"offsets": [0, 0]
+		},
+		{
+			"name": "danceRight",
+			"prefix": "OgalloIdle",
+			"indices": [14, 16, 18, 20, 22],
+			"frameRate": 12,
+			"offsets": [0, 0]
+		},
+		{
+			"name": "singUP",
+			"prefix": "OgalloUp",
+			"frameRate": 24,
+			"offsets": [
+				-14,
+				53
+			]
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "OgalloRight",
+			"frameRate": 24,
+			"offsets": [
+				-57,
+				12
+			]
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "OgalloDown ",
+			"frameRate": 24,
+			"offsets": [
+				16,
+				-6
+			]
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "OgalloLeft",
+			"frameRate": 24,
+			"offsets": [
+				55,
+				26
+			]
+		}
+	],
+	"scale": 1.0,
+	"holdLength": 4.1,
+	"opponentPos": {
+		"x": 0,
+		"y": 110
+	},
+	"healthColors": [
+		"0xFFDA8CD5"
+	],
+	"leftFacing": false,
+	"idleBeat": 1,
+	"idleAnim": ["danceRight", "danceLeft"]
+}

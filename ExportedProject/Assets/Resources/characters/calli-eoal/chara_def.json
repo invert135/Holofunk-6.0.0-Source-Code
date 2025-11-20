@@ -1,0 +1,112 @@
+{
+	"atlas": "Calliope_ENDOFALIFE",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "Calli Idle Bop",
+			"next": "idleLoop",
+			"frameRate": 24,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "idleLoop",
+			"prefix": "Calli Idle Bop",
+			"loop": true,
+			"indices": [
+				11,
+				12
+			],
+			"frameRate": 12,
+			"offsets": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUP",
+			"prefix": "Calli Note Up",
+			"frameRate": 24,
+			"offsets": {
+				"x": 17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHT",
+			"prefix": "Calli Note Right",
+			"frameRate": 24,
+			"offsets": {
+				"x": 3,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWN",
+			"prefix": "Calli Note Down",
+			"frameRate": 24,
+			"offsets": {
+				"x": 12,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFT",
+			"prefix": "Calli Note Left",
+			"frameRate": 24,
+			"offsets": {
+				"x": 28,
+				"y": 0
+			}
+		},
+		{
+			"name": "singUPmiss",
+			"prefix": "Calli Note Up MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 17,
+				"y": 0
+			}
+		},
+		{
+			"name": "singRIGHTmiss",
+			"prefix": "Calli Note Right MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 3,
+				"y": 0
+			}
+		},
+		{
+			"name": "singDOWNmiss",
+			"prefix": "Calli Note Down MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 12,
+				"y": 0
+			}
+		},
+		{
+			"name": "singLEFTmiss",
+			"prefix": "Calli Note Left MISS",
+			"frameRate": 24,
+			"offsets": {
+				"x": 28,
+				"y": 0
+			}
+		}
+	],
+	"scale": 1.0,
+	"holdLength": 6.1,
+	"playerPos": {
+		"x": -120,
+		"y": 140
+	},
+	"healthColors": [
+		"0xFFE5ACB6"
+	],
+	"leftFacing": true,
+	"initAnim": "idle"
+}

@@ -1,0 +1,77 @@
+#prefab Hololive
+
+ChangeBackgroundEvent(stage3, 0)
+SetBGMEvent(dialogue/rooshbotanbgm, 0, 0.5)
+
+CreateSpriteEvent(1, -1920, 0, botan, Neutral2.png)
+CreateSpriteEvent(1, -1920, 0, mio, mio_frown0000)
+CreateSpriteEvent(1, -1920, 0, foob, foob_glass0000)
+
+#define chrBotan 0
+#define chrMio 1
+#define chrFubuki 2
+
+ChangeSpriteEvent(chrBotan, botan, Neutral2.png, true)
+TweenSpriteAlphaEvent(chrBotan, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrMio, 0, 0, 0, Linear, true)
+TweenSpriteAlphaEvent(chrFubuki, 0, 0, 0, Linear, true)
+
+WaitForLoadCompleteEvent()
+WaitForSecondsEvent(0.2)
+
+TweenSpriteAlphaEvent(chrMio, 1, 0, 0.4, Linear, false)
+TweenSpriteAlphaEvent(chrFubuki, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrFubuki, false, 500, 0, 0, 0.8, OutQuint, false)
+TweenSpriteEvent(chrMio, false, 0, 0, 0.5, 1.3, OutQuint, false)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, run_and_gun.foob.start.0, boyfriend)
+
+TweenSpriteAlphaEvent(chrBotan, 1, 0, 0.4, Linear, false)
+TweenSpriteEvent(chrBotan, false, -500, 0, 0, 0.8, OutQuint, false) 
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, run_and_gun.foob.start.1, gf)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, run_and_gun.foob.start.2, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, run_and_gun.foob.start.3, gf)
+
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, run_and_gun.foob.start.4, boyfriend)
+
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.foob.start.5, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Neutral1.png, true)
+TextEvent(botan, run_and_gun.foob.start.6, botan)
+
+ChangeSpriteEvent(chrBotan, botan, Smile1.png, true)
+TextEvent(botan, run_and_gun.foob.start.7, botan)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_neutral0000)
+ChangeSpriteEvent(chrMio, mio, mio_frown0000, true)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, run_and_gun.foob.start.8, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, run_and_gun.foob.start.9, gf)
+
+ChangeSpriteEvent(chrBotan, botan, ConcernedGrin.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.foob.start.10, botan)
+
+ChangeSpriteEvent(chrFubuki, foob, foob_yes20000)
+ChangeSpriteFocusEvent(chrFubuki)
+TextEvent(fubuki, run_and_gun.foob.start.11, boyfriend)
+
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, run_and_gun.foob.start.12, gf)
+
+ChangeSpriteEvent(chrBotan, botan, Smile2.png, true)
+ChangeSpriteFocusEvent(chrBotan)
+TextEvent(botan, run_and_gun.foob.start.13, botan)
+
+ChangeSpriteEvent(chrMio, mio, mio_sus0000, true)
+ChangeSpriteFocusEvent(chrMio)
+TextEvent(mio, run_and_gun.foob.start.14, gf)
